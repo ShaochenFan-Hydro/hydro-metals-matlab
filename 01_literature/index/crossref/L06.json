@@ -1,0 +1,131 @@
+{
+  "source": "Crossref",
+  "checked_utc": "2026-12-27T14:27:12.120399+00:00",
+  "DOI": "10.1016/j.jes.2018.06.020",
+  "title": [
+    "Development of a model to simulate soil heavy metals lateral migration quantity based on SWAT in Huanjiang watershed, China"
+  ],
+  "author": [
+    {
+      "given": "Pengwei",
+      "family": "Qiao",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Mei",
+      "family": "Lei",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Sucai",
+      "family": "Yang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jun",
+      "family": "Yang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Xiaoyong",
+      "family": "Zhou",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Nan",
+      "family": "Dong",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Guanghui",
+      "family": "Guo",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "volume": "77",
+  "issue": null,
+  "page": "115-129",
+  "article-number": null,
+  "container-title": [
+    "Journal of Environmental Sciences"
+  ],
+  "publisher": "Elsevier BV",
+  "published-print": {
+    "date-parts": [
+      [
+        2019,
+        3
+      ]
+    ]
+  },
+  "published-online": null,
+  "published": {
+    "date-parts": [
+      [
+        2019,
+        3
+      ]
+    ]
+  },
+  "issued": {
+    "date-parts": [
+      [
+        2019,
+        3
+      ]
+    ]
+  },
+  "type": "journal-article",
+  "URL": "https://doi.org/10.1016/j.jes.2018.06.020",
+  "update-to": null,
+  "relation": {}
+}

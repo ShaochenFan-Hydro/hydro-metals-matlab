@@ -1,0 +1,8 @@
+{
+  "engine": "3.8.6-17100-x64",
+  "reference": "phreeqc3 v3.8.6 examples/ex8.sel",
+  "n_conditions": 26,
+  "n_species_comparisons": 78,
+  "max_relative_reference_error": 3.622192984109596e-05,
+  "max_relative_mass_error": 1.2159540041523087e-10
+}

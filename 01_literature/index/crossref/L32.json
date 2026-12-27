@@ -1,0 +1,107 @@
+{
+  "source": "Crossref",
+  "checked_utc": "2026-12-27T14:32:44.955903+00:00",
+  "DOI": "10.1016/j.scitotenv.2011.01.022",
+  "title": [
+    "Copper addition by organic matter degradation in the freshwater reaches of a turbid estuary"
+  ],
+  "author": [
+    {
+      "given": "Matthieu",
+      "family": "Masson",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Gérard",
+      "family": "Blanc",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jörg",
+      "family": "Schäfer",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Edith",
+      "family": "Parlanti",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Philippe",
+      "family": "Le Coustumer",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "volume": "409",
+  "issue": "8",
+  "page": "1539-1549",
+  "article-number": null,
+  "container-title": [
+    "Science of The Total Environment"
+  ],
+  "publisher": "Elsevier BV",
+  "published-print": {
+    "date-parts": [
+      [
+        2011,
+        3
+      ]
+    ]
+  },
+  "published-online": null,
+  "published": {
+    "date-parts": [
+      [
+        2011,
+        3
+      ]
+    ]
+  },
+  "issued": {
+    "date-parts": [
+      [
+        2011,
+        3
+      ]
+    ]
+  },
+  "type": "journal-article",
+  "URL": "https://doi.org/10.1016/j.scitotenv.2011.01.022",
+  "update-to": null,
+  "relation": {}
+}

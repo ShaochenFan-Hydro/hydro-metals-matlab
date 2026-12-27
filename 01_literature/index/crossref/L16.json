@@ -1,0 +1,95 @@
+{
+  "source": "Crossref",
+  "checked_utc": "2026-12-27T14:27:15.852289+00:00",
+  "DOI": "10.1006/ecss.1993.1001",
+  "title": [
+    "Application of the KD Concept to the Study of Trace Metal Removal and Desorption During Estuarine Mixing"
+  ],
+  "author": [
+    {
+      "given": "A.",
+      "family": "Turner",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "G.E.",
+      "family": "Millward",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "A.J.",
+      "family": "Bale",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "A.W.",
+      "family": "Morris",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "volume": "36",
+  "issue": "1",
+  "page": "1-13",
+  "article-number": null,
+  "container-title": [
+    "Estuarine, Coastal and Shelf Science"
+  ],
+  "publisher": "Elsevier BV",
+  "published-print": {
+    "date-parts": [
+      [
+        1993,
+        1
+      ]
+    ]
+  },
+  "published-online": null,
+  "published": {
+    "date-parts": [
+      [
+        1993,
+        1
+      ]
+    ]
+  },
+  "issued": {
+    "date-parts": [
+      [
+        1993,
+        1
+      ]
+    ]
+  },
+  "type": "journal-article",
+  "URL": "https://doi.org/10.1006/ecss.1993.1001",
+  "update-to": null,
+  "relation": {}
+}

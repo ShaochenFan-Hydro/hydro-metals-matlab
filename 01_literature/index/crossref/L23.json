@@ -1,0 +1,95 @@
+{
+  "source": "Crossref",
+  "checked_utc": "2026-12-27T14:27:17.086543+00:00",
+  "DOI": "10.1016/j.jhydrol.2026.136654",
+  "title": [
+    "Responses of heavy metal concentrations and partitioning to water-source-associated suspended sediment gradients in a Tibetan Plateau river"
+  ],
+  "author": [
+    {
+      "given": "Wang",
+      "family": "Danyang",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Tang",
+      "family": "Xianqiang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Liu",
+      "family": "Han",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Li",
+      "family": "Rui",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "volume": "681",
+  "issue": null,
+  "page": "136654",
+  "article-number": "136654",
+  "container-title": [
+    "Journal of Hydrology"
+  ],
+  "publisher": "Elsevier BV",
+  "published-print": {
+    "date-parts": [
+      [
+        2026,
+        12
+      ]
+    ]
+  },
+  "published-online": null,
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        12
+      ]
+    ]
+  },
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        12
+      ]
+    ]
+  },
+  "type": "journal-article",
+  "URL": "https://doi.org/10.1016/j.jhydrol.2026.136654",
+  "update-to": null,
+  "relation": {}
+}

@@ -1,0 +1,87 @@
+{
+  "source": "Crossref",
+  "checked_utc": "2026-12-27T14:27:13.147215+00:00",
+  "DOI": "10.5194/hess-8-135-2004",
+  "title": [
+    "Behaviour of suspended particulate matter (SPM) and selected trace metals during the 2002 summer flood in the River Elbe (Germany) at Magdeburg monitoring station"
+  ],
+  "author": [
+    {
+      "given": "M.",
+      "family": "Baborowski",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "suffix": "jr.",
+      "given": "W.",
+      "family": "von Tümpling,",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "K.",
+      "family": "Friese",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "volume": "8",
+  "issue": "2",
+  "page": "135-150",
+  "article-number": null,
+  "container-title": [
+    "Hydrology and Earth System Sciences"
+  ],
+  "publisher": "Copernicus GmbH",
+  "published-print": null,
+  "published-online": {
+    "date-parts": [
+      [
+        2004,
+        4,
+        30
+      ]
+    ]
+  },
+  "published": {
+    "date-parts": [
+      [
+        2004,
+        4,
+        30
+      ]
+    ]
+  },
+  "issued": {
+    "date-parts": [
+      [
+        2004,
+        4,
+        30
+      ]
+    ]
+  },
+  "type": "journal-article",
+  "URL": "https://doi.org/10.5194/hess-8-135-2004",
+  "update-to": null,
+  "relation": {}
+}

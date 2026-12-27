@@ -1,0 +1,119 @@
+{
+  "source": "Crossref",
+  "checked_utc": "2026-12-27T14:27:12.778598+00:00",
+  "DOI": "10.3390/environments5040048",
+  "title": [
+    "Trace Metal Modelling of a Complex River Basin Using the Suite of Models Integrated in the OpenMI Platform"
+  ],
+  "author": [
+    {
+      "given": "Narayan",
+      "family": "Shrestha",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Department of Hydrology and Hydraulic Engineering, Vrije Universiteit Brussel, 1050 Ixelles, Belgium"
+        }
+      ],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Chrismar",
+      "family": "Punzal",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Hydrology and Hydraulic Engineering, Vrije Universiteit Brussel, 1050 Ixelles, Belgium"
+        }
+      ],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-3479-901X",
+      "authenticated-orcid": false,
+      "given": "Olkeba",
+      "family": "Leta",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Hydrology and Hydraulic Engineering, Vrije Universiteit Brussel, 1050 Ixelles, Belgium"
+        },
+        {
+          "name": "Water Resources Research Center, University of Hawaii at Manoa, Honolulu, HI 96822, USA"
+        }
+      ],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Willy",
+      "family": "Bauwens",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Hydrology and Hydraulic Engineering, Vrije Universiteit Brussel, 1050 Ixelles, Belgium"
+        }
+      ],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    }
+  ],
+  "volume": "5",
+  "issue": "4",
+  "page": "48",
+  "article-number": null,
+  "container-title": [
+    "Environments"
+  ],
+  "publisher": "MDPI AG",
+  "published-print": null,
+  "published-online": {
+    "date-parts": [
+      [
+        2018,
+        4,
+        13
+      ]
+    ]
+  },
+  "published": {
+    "date-parts": [
+      [
+        2018,
+        4,
+        13
+      ]
+    ]
+  },
+  "issued": {
+    "date-parts": [
+      [
+        2018,
+        4,
+        13
+      ]
+    ]
+  },
+  "type": "journal-article",
+  "URL": "https://doi.org/10.3390/environments5040048",
+  "update-to": null,
+  "relation": {}
+}

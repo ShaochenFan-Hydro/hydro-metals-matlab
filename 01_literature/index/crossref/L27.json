@@ -1,0 +1,128 @@
+{
+  "source": "Crossref",
+  "checked_utc": "2026-12-27T14:27:19.635488+00:00",
+  "DOI": "10.3133/ofr20241049",
+  "title": [
+    "Methods for computing water-quality concentrations and loads at sites operated by the U.S. Geological Survey Kansas Water Science Center"
+  ],
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0002-6711-1536",
+      "authenticated-orcid": false,
+      "given": "Mandy L.",
+      "family": "Stone",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-5753-2038",
+      "authenticated-orcid": false,
+      "given": "Casey J.",
+      "family": "Lee",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-7023-3868",
+      "authenticated-orcid": false,
+      "given": "Teresa J.",
+      "family": "Rasmussen",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-3124-3243",
+      "authenticated-orcid": false,
+      "given": "Thomas J.",
+      "family": "Williams",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-7075-3310",
+      "authenticated-orcid": false,
+      "given": "Ariele R.",
+      "family": "Kramer",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-8361-6043",
+      "authenticated-orcid": false,
+      "given": "Brian J.",
+      "family": "Klager",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "volume": null,
+  "issue": null,
+  "page": null,
+  "article-number": null,
+  "container-title": [
+    "Open-File Report"
+  ],
+  "publisher": "US Geological Survey",
+  "published-print": null,
+  "published-online": {
+    "date-parts": [
+      [
+        2024
+      ]
+    ]
+  },
+  "published": {
+    "date-parts": [
+      [
+        2024
+      ]
+    ]
+  },
+  "issued": {
+    "date-parts": [
+      [
+        2024
+      ]
+    ]
+  },
+  "type": "report-component",
+  "URL": "https://doi.org/10.3133/ofr20241049",
+  "update-to": null,
+  "relation": {}
+}

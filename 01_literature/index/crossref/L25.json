@@ -1,0 +1,95 @@
+{
+  "source": "Crossref",
+  "checked_utc": "2026-12-27T14:27:19.056309+00:00",
+  "DOI": "10.1016/j.watres.2013.05.025",
+  "title": [
+    "Evaluation of trace metals bioavailability in Japanese river waters using DGT and a chemical equilibrium model"
+  ],
+  "author": [
+    {
+      "given": "Shuping",
+      "family": "Han",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Wataru",
+      "family": "Naito",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Yoshimichi",
+      "family": "Hanai",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Shigeki",
+      "family": "Masunaga",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    }
+  ],
+  "volume": "47",
+  "issue": "14",
+  "page": "4880-4892",
+  "article-number": null,
+  "container-title": [
+    "Water Research"
+  ],
+  "publisher": "Elsevier BV",
+  "published-print": {
+    "date-parts": [
+      [
+        2013,
+        9
+      ]
+    ]
+  },
+  "published-online": null,
+  "published": {
+    "date-parts": [
+      [
+        2013,
+        9
+      ]
+    ]
+  },
+  "issued": {
+    "date-parts": [
+      [
+        2013,
+        9
+      ]
+    ]
+  },
+  "type": "journal-article",
+  "URL": "https://doi.org/10.1016/j.watres.2013.05.025",
+  "update-to": null,
+  "relation": {}
+}

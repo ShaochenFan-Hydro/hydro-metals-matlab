@@ -1,0 +1,94 @@
+{
+  "source": "Crossref",
+  "checked_utc": "2026-12-27T14:27:11.391268+00:00",
+  "DOI": "10.3133/sir20235021",
+  "title": [
+    "Application of surrogate technology to predict real-time metallic-contaminant concentrations and loads in the Clark Fork near Grant-Kohrs Ranch National Historic Site, Montana, water years 2019–20"
+  ],
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0002-5886-6654",
+      "authenticated-orcid": false,
+      "given": "Christopher A.",
+      "family": "Ellison",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-1206-1030",
+      "authenticated-orcid": false,
+      "given": "Steven K.",
+      "family": "Sando",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-0694-1541",
+      "authenticated-orcid": false,
+      "given": "Tom E.",
+      "family": "Cleasby",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    }
+  ],
+  "volume": null,
+  "issue": null,
+  "page": null,
+  "article-number": null,
+  "container-title": [
+    "Scientific Investigations Report"
+  ],
+  "publisher": "US Geological Survey",
+  "published-print": null,
+  "published-online": {
+    "date-parts": [
+      [
+        2023
+      ]
+    ]
+  },
+  "published": {
+    "date-parts": [
+      [
+        2023
+      ]
+    ]
+  },
+  "issued": {
+    "date-parts": [
+      [
+        2023
+      ]
+    ]
+  },
+  "type": "report-component",
+  "URL": "https://doi.org/10.3133/sir20235021",
+  "update-to": null,
+  "relation": {
+    "is-supplemented-by": [
+      {
+        "id-type": "doi",
+        "id": "10.5066/P9330BXM",
+        "asserted-by": "subject"
+      }
+    ]
+  }
+}

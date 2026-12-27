@@ -1,0 +1,12 @@
+code|query|included_ids
+T01|river heavy metal fate modeling SWAT zinc cadmium mine watershed suspended sediment model SWAT HM / "Uncertainty-based metal budget assessment" zinc SWAT DOI|L02
+T02|USGS Clark Fork river copper turbidity surrogate data model copper high flow monitoring mining|L05
+T03|site:usgs.gov filtration metals 0.45 colloids filtration trace metals DOI|L13
+T04|estuarine mixing metals flocculation non-conservative freshwater colloids Sholkovitz DOI|L19
+T05|长江口 悬浮物 重金属 分配 溶解态 絮凝 盐度 镉 铜 DOI / 河流 重金属 两相 输移模型 泥沙 镉 水动力 DOI|L20 L21 L22
+T06|"trace metals" river stormflow hysteresis copper event Cu zinc hydrograph limb flood monitoring high resolution|L26
+T07|site:usgs.gov regression water quality metals streamflow censored load estimation estimator sampling bias|L27
+T08|"FVCOM" "heavy metals" sediment copper partitioning transport modeling estuary dissolved metals Pb Cu numerical simulation|L28 L31
+T09|"TELEMAC" "MICROPOL" metals particle simulation cadmium lead heavy metals river sediment measured calibration Seine Gironde / "A model simulating the transport of dissolved and particulate copper" river Seine processes TELEMAC DOI|L29 L30
+T10|site:pubmed.ncbi.nlm.nih.gov dissolved organic matter copper binding river flood transport copper speciation event DOC stream ligand|L32 L34
+T11|resuspension sediment fluvial redox flood rewetting metals dissolved copper zinc release oxides iron sulfides flooding river sediment experimental remobilization river floodplain pubmed|L33 L35

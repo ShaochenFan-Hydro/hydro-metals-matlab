@@ -1,0 +1,164 @@
+{
+  "source": "Crossref",
+  "checked_utc": "2026-12-27T14:27:19.176876+00:00",
+  "DOI": "10.3390/w12051345",
+  "title": [
+    "Hydrodynamic Controls of Particulate Metals Partitioning Along the Lower Selenga River—Main Tributary of The Lake Baikal"
+  ],
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0002-6937-7020",
+      "authenticated-orcid": false,
+      "given": "Sergey",
+      "family": "Chalov",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Faculty of Geography, Lomonosov Moscow State University, 119991 Moscow, Russia"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Vsevolod",
+      "family": "Moreido",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Water Problems Institute of Russian Academy of Sciences, 119333 Moscow, Russia"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Ekaterina",
+      "family": "Sharapova",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Faculty of Geography, Lomonosov Moscow State University, 119991 Moscow, Russia"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Lyudmila",
+      "family": "Efimova",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Faculty of Geography, Lomonosov Moscow State University, 119991 Moscow, Russia"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Vasyli",
+      "family": "Efimov",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Faculty of Geography, Lomonosov Moscow State University, 119991 Moscow, Russia"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Mikhail",
+      "family": "Lychagin",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Faculty of Geography, Lomonosov Moscow State University, 119991 Moscow, Russia"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Nikolay",
+      "family": "Kasimov",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Faculty of Geography, Lomonosov Moscow State University, 119991 Moscow, Russia"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "volume": "12",
+  "issue": "5",
+  "page": "1345",
+  "article-number": null,
+  "container-title": [
+    "Water"
+  ],
+  "publisher": "MDPI AG",
+  "published-print": null,
+  "published-online": {
+    "date-parts": [
+      [
+        2020,
+        5,
+        9
+      ]
+    ]
+  },
+  "published": {
+    "date-parts": [
+      [
+        2020,
+        5,
+        9
+      ]
+    ]
+  },
+  "issued": {
+    "date-parts": [
+      [
+        2020,
+        5,
+        9
+      ]
+    ]
+  },
+  "type": "journal-article",
+  "URL": "https://doi.org/10.3390/w12051345",
+  "update-to": null,
+  "relation": {}
+}

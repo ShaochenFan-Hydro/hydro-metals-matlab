@@ -1,0 +1,135 @@
+{
+  "source": "Crossref",
+  "checked_utc": "2026-12-27T14:27:09.073269+00:00",
+  "DOI": "10.1016/j.jhydrol.2020.124699",
+  "title": [
+    "Uncertainty-based metal budget assessment at the watershed scale: Implications for environmental management practices"
+  ],
+  "author": [
+    {
+      "given": "Lingfeng",
+      "family": "Zhou",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Yaobin",
+      "family": "Meng",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-3061-6493",
+      "authenticated-orcid": false,
+      "given": "Saeid Ashraf",
+      "family": "Vaghefi",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-9342-4328",
+      "authenticated-orcid": false,
+      "given": "Pier Andrea",
+      "family": "Marras",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Chunming",
+      "family": "Sui",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Chao",
+      "family": "Lu",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Karim C.",
+      "family": "Abbaspour",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "volume": "584",
+  "issue": null,
+  "page": "124699",
+  "article-number": "124699",
+  "container-title": [
+    "Journal of Hydrology"
+  ],
+  "publisher": "Elsevier BV",
+  "published-print": {
+    "date-parts": [
+      [
+        2020,
+        5
+      ]
+    ]
+  },
+  "published-online": null,
+  "published": {
+    "date-parts": [
+      [
+        2020,
+        5
+      ]
+    ]
+  },
+  "issued": {
+    "date-parts": [
+      [
+        2020,
+        5
+      ]
+    ]
+  },
+  "type": "journal-article",
+  "URL": "https://doi.org/10.1016/j.jhydrol.2020.124699",
+  "update-to": null,
+  "relation": {}
+}

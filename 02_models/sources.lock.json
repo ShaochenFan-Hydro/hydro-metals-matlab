@@ -1,0 +1,137 @@
+[
+  {
+    "path": "TELEMAC/waqtel.zip",
+    "version": "v9.1.2",
+    "commit": "8546cd55332509d967ca15b08670eca802f3356d",
+    "url": "https://gitlab.pam-retd.fr/api/v4/projects/75/repository/archive.zip?sha=v9.1.2&path=sources%2Fwaqtel",
+    "license": "GPLv3",
+    "bytes": 104833,
+    "sha256": "b1a583cad592237eb8a4449feb54cc1eb146dd4a82b4a5a844b3eb5fee396d42"
+  },
+  {
+    "path": "TELEMAC/gaia.zip",
+    "version": "v9.1.2",
+    "commit": "8546cd55332509d967ca15b08670eca802f3356d",
+    "url": "https://gitlab.pam-retd.fr/api/v4/projects/75/repository/archive.zip?sha=v9.1.2&path=sources%2Fgaia",
+    "license": "GPLv3",
+    "bytes": 291013,
+    "sha256": "d00268c8f9d0ad3517cadabf5c9f19b446fd366581197cd13c9f78e95b4fcb3b"
+  },
+  {
+    "path": "TELEMAC/telemac2d.zip",
+    "version": "v9.1.2",
+    "commit": "8546cd55332509d967ca15b08670eca802f3356d",
+    "url": "https://gitlab.pam-retd.fr/api/v4/projects/75/repository/archive.zip?sha=v9.1.2&path=sources%2Ftelemac2d",
+    "license": "GPLv3",
+    "bytes": 705278,
+    "sha256": "9308fb1130821945e96a45b34c3a7833cc23bc94c79c077891b3bfe904f6d3e0"
+  },
+  {
+    "path": "TELEMAC/telemac3d.zip",
+    "version": "v9.1.2",
+    "commit": "8546cd55332509d967ca15b08670eca802f3356d",
+    "url": "https://gitlab.pam-retd.fr/api/v4/projects/75/repository/archive.zip?sha=v9.1.2&path=sources%2Ftelemac3d",
+    "license": "GPLv3",
+    "bytes": 516490,
+    "sha256": "f88a5027100a42d766f9456b66d86fa0943e37d2e03fb574811ca711a0138d1f"
+  },
+  {
+    "path": "TELEMAC/waq2d_micropol.zip",
+    "version": "v9.1.2",
+    "commit": "8546cd55332509d967ca15b08670eca802f3356d",
+    "url": "https://gitlab.pam-retd.fr/api/v4/projects/75/repository/archive.zip?sha=v9.1.2&path=examples%2Fwaqtel%2Fwaq2d_micropol",
+    "license": "GPLv3",
+    "bytes": 69771,
+    "sha256": "4978777826f618e61f4967002b67e1c4ab5e9bf6d470c87c5f1dd956766e805b"
+  },
+  {
+    "path": "TELEMAC/waq3d_micropol.zip",
+    "version": "v9.1.2",
+    "commit": "8546cd55332509d967ca15b08670eca802f3356d",
+    "url": "https://gitlab.pam-retd.fr/api/v4/projects/75/repository/archive.zip?sha=v9.1.2&path=examples%2Fwaqtel%2Fwaq3d_micropol",
+    "license": "GPLv3",
+    "bytes": 393618,
+    "sha256": "8810ac6f32170b4686a254c9707e12dc4238af8338a2e44c39fca4c71287f4aa"
+  },
+  {
+    "path": "TELEMAC/README.md",
+    "version": "v9.1.2",
+    "commit": "8546cd55332509d967ca15b08670eca802f3356d",
+    "url": "https://gitlab.pam-retd.fr/api/v4/projects/75/repository/files/README.md/raw?ref=v9.1.2",
+    "license": "GPLv3 (repository)",
+    "bytes": 2770,
+    "sha256": "a938a5bb389ca8978de8fbdf3086178086bccd2dbc217b385f69476dabb64d61"
+  },
+  {
+    "path": "TELEMAC/BUILDING.md",
+    "version": "v9.1.2",
+    "commit": "8546cd55332509d967ca15b08670eca802f3356d",
+    "url": "https://gitlab.pam-retd.fr/api/v4/projects/75/repository/files/BUILDING.md/raw?ref=v9.1.2&lfs=true",
+    "license": "GPLv3 (repository)",
+    "bytes": 11205,
+    "sha256": "84234a67d49062bc2c031a3e81d7b0273fe125e247e20330ce5595122abafa95"
+  },
+  {
+    "path": "TELEMAC/LICENSE.txt",
+    "version": "v9.1.2",
+    "commit": "8546cd55332509d967ca15b08670eca802f3356d",
+    "url": "https://gitlab.pam-retd.fr/api/v4/projects/75/repository/files/LICENSE.txt/raw?ref=v9.1.2",
+    "license": "GPLv3 (repository)",
+    "bytes": 35149,
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  },
+  {
+    "path": "TELEMAC/waqtel_theory_guide_9.1.pdf",
+    "version": "v9.1.2",
+    "commit": "8546cd55332509d967ca15b08670eca802f3356d",
+    "url": "https://gitlab.pam-retd.fr/api/v4/projects/75/repository/files/documentation%2Fwaqtel%2Ftheory_guide%2Fwaqtel_theory_guide_9.1.pdf/raw?ref=v9.1.2&lfs=true",
+    "license": "GPLv3 (repository)",
+    "bytes": 679007,
+    "sha256": "4bc299e9f2b07a230c2bb44a9051aedaa5799fa82491c8b3865b21e2af9d658a"
+  },
+  {
+    "path": "TELEMAC/waqtel_user_9.1.pdf",
+    "version": "v9.1.2",
+    "commit": "8546cd55332509d967ca15b08670eca802f3356d",
+    "url": "https://gitlab.pam-retd.fr/api/v4/projects/75/repository/files/documentation%2Fwaqtel%2Fuser%2Fwaqtel_user_9.1.pdf/raw?ref=v9.1.2&lfs=true",
+    "license": "GPLv3 (repository)",
+    "bytes": 261456,
+    "sha256": "bc7fbccc448b44c860980126eaddc0023ca5377c5a1d5d358641a682be0b6cad"
+  },
+  {
+    "path": "SWATplus/swatplus-62.0.1.zip",
+    "version": "62.0.1",
+    "commit": "6f515368525e7d84089ae0f9d33f4c9115de5679",
+    "url": "https://codeload.github.com/swat-model/swatplus/zip/6f515368525e7d84089ae0f9d33f4c9115de5679",
+    "license": "LGPL-2.1",
+    "bytes": 5515265,
+    "sha256": "56643f3c7ba02c1881a1ca7c4a8927a547c1dd7e97986377d84302ebf7dd1ff6"
+  },
+  {
+    "path": "PHREEQC/phreeqc3-v3.8.6.zip",
+    "version": "v3.8.6",
+    "commit": "74cdaf00f90b15b7a5bbc03f405eb2f8129aacf1",
+    "url": "https://codeload.github.com/phreeqc-dev/phreeqc3/zip/74cdaf00f90b15b7a5bbc03f405eb2f8129aacf1",
+    "license": "USGS doc/NOTICE.TXT",
+    "bytes": 51170425,
+    "sha256": "afadfb80501968c7cb000432a92b25db9c9613e11280d932d9fb63b3e8b0faa8"
+  },
+  {
+    "path": "PHREEQC/phreeqc-1.1.1-cp310-cp310-win_amd64.whl",
+    "version": "1.1.1",
+    "commit": "",
+    "url": "https://files.pythonhosted.org/packages/f1/22/92a870c1cbcec394941b8c8f8eab4afbc2213852312e20a29be055681ae2/phreeqc-1.1.1-cp310-cp310-win_amd64.whl",
+    "license": "MIT + USGS NOTICE",
+    "bytes": 1671892,
+    "sha256": "4c1338f2d1a39a384e9c88620c0ce8eb272250a49bb770b5e8f7f72f0d0878b0"
+  },
+  {
+    "path": "SWATplus/swatplus-62.0.1-gnu-win_amd64-Rel.zip",
+    "version": "62.0.1",
+    "commit": "",
+    "url": "https://github.com/swat-model/swatplus/releases/download/62.0.1/swatplus-62.0.1-gnu-win_amd64-Rel.zip",
+    "license": "LGPL-2.1",
+    "bytes": 3616118,
+    "sha256": "78998c2f9beb70a1dea56654fc55b9a3ccc1b26d50c220384ea1ea1d413de9cc"
+  }
+]

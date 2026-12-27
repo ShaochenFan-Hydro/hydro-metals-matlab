@@ -1,0 +1,135 @@
+{
+  "source": "Crossref",
+  "checked_utc": "2026-12-27T14:27:11.503288+00:00",
+  "DOI": "10.1016/j.envsoft.2016.11.018",
+  "title": [
+    "Modelling trace metal transfer in large rivers under dynamic hydrology: A coupled hydrodynamic and chemical equilibrium model"
+  ],
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0003-3496-5639",
+      "authenticated-orcid": false,
+      "given": "Cyril",
+      "family": "Garneau",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "S.",
+      "family": "Sauvage",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "J.-M.",
+      "family": "Sánchez-Pérez",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-3627-851X",
+      "authenticated-orcid": false,
+      "given": "S.",
+      "family": "Lofts",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "D.",
+      "family": "Brito",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "R.",
+      "family": "Neves",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "A.",
+      "family": "Probst",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "volume": "89",
+  "issue": null,
+  "page": "77-96",
+  "article-number": null,
+  "container-title": [
+    "Environmental Modelling &amp; Software"
+  ],
+  "publisher": "Elsevier BV",
+  "published-print": {
+    "date-parts": [
+      [
+        2017,
+        3
+      ]
+    ]
+  },
+  "published-online": null,
+  "published": {
+    "date-parts": [
+      [
+        2017,
+        3
+      ]
+    ]
+  },
+  "issued": {
+    "date-parts": [
+      [
+        2017,
+        3
+      ]
+    ]
+  },
+  "type": "journal-article",
+  "URL": "https://doi.org/10.1016/j.envsoft.2016.11.018",
+  "update-to": null,
+  "relation": {}
+}

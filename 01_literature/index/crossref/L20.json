@@ -1,0 +1,67 @@
+{
+  "source": "Crossref",
+  "checked_utc": "2026-12-27T14:27:18.142356+00:00",
+  "DOI": "10.1007/s11431-009-0389-5",
+  "title": [
+    "Equations and their physical interpretation in numerical modeling of heavy metals in fluvial rivers"
+  ],
+  "author": [
+    {
+      "given": "SuiLiang",
+      "family": "Huang",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "volume": "53",
+  "issue": "2",
+  "page": "548-557",
+  "article-number": null,
+  "container-title": [
+    "Science China Technological Sciences"
+  ],
+  "publisher": "Science China Press., Co. Ltd.",
+  "published-print": {
+    "date-parts": [
+      [
+        2010,
+        2
+      ]
+    ]
+  },
+  "published-online": {
+    "date-parts": [
+      [
+        2010,
+        2,
+        21
+      ]
+    ]
+  },
+  "published": {
+    "date-parts": [
+      [
+        2010,
+        2
+      ]
+    ]
+  },
+  "issued": {
+    "date-parts": [
+      [
+        2010,
+        2
+      ]
+    ]
+  },
+  "type": "journal-article",
+  "URL": "https://doi.org/10.1007/s11431-009-0389-5",
+  "update-to": null,
+  "relation": {}
+}

@@ -1,0 +1,145 @@
+{
+  "source": "Crossref",
+  "checked_utc": "2026-12-27T14:27:09.239835+00:00",
+  "DOI": "10.1016/j.jenvman.2023.117501",
+  "title": [
+    "Integrated assessment of land-to-river Cd fluxes and riverine Cd loads using SWAT-HM to guide management strategies"
+  ],
+  "author": [
+    {
+      "given": "Lingfeng",
+      "family": "Zhou",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Miaomiao",
+      "family": "Teng",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Fanhao",
+      "family": "Song",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Xiaoli",
+      "family": "Zhao",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Fengchang",
+      "family": "Wu",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Yaobin",
+      "family": "Meng",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Yuanyi",
+      "family": "Huang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-5730-4847",
+      "authenticated-orcid": false,
+      "given": "Karim C.",
+      "family": "Abbaspour",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "volume": "334",
+  "issue": null,
+  "page": "117501",
+  "article-number": "117501",
+  "container-title": [
+    "Journal of Environmental Management"
+  ],
+  "publisher": "Elsevier BV",
+  "published-print": {
+    "date-parts": [
+      [
+        2023,
+        5
+      ]
+    ]
+  },
+  "published-online": null,
+  "published": {
+    "date-parts": [
+      [
+        2023,
+        5
+      ]
+    ]
+  },
+  "issued": {
+    "date-parts": [
+      [
+        2023,
+        5
+      ]
+    ]
+  },
+  "type": "journal-article",
+  "URL": "https://doi.org/10.1016/j.jenvman.2023.117501",
+  "update-to": null,
+  "relation": {}
+}

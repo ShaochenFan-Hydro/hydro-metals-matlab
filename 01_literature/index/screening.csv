@@ -1,0 +1,63 @@
+﻿record,doi,title,decision,reason,ref
+Q1.01,10.1016/s1001-0742(12)60275-7,"Health risks associated with heavy metals in the drinking water of Swat, northern Pakistan",X1,Swat 为巴基斯坦地名，题名未指向所需的 SWAT 耦合模拟,
+Q1.02,10.1016/j.fct.2013.05.014,"Heavy metals in agricultural soils and crops and their health risks in Swat District, northern Pakistan",X1,Swat 为巴基斯坦地名，题名未指向所需的 SWAT 耦合模拟,
+Q1.03,10.1016/j.ecoenv.2014.05.014,"Evaluation of toxicological risk of foodstuffs contaminated with heavy metals in Swat, Pakistan",X1,Swat 为巴基斯坦地名，题名未指向所需的 SWAT 耦合模拟,
+Q1.04,10.1590/1519-6984.243633,Bioaccumulation of heavy metals in the tissues of Schizothorax plagiostomus at River Swat,X1,Swat 为巴基斯坦地名，题名未指向所需的 SWAT 耦合模拟,
+Q1.05,10.3390/w15183297,Heavy Metals and Microbial Diversity: A Comparative Analysis of Rivers Swat and Kabul,X1,Swat 为巴基斯坦地名，题名未指向所需的 SWAT 耦合模拟,
+Q1.06,10.1016/j.scitotenv.2017.09.179,A heavy metal module coupled with the SWAT model and its preliminary application in a mine-impacted watershed in China,I,进入核心证据表,L01
+Q1.07,10.1016/j.jes.2018.06.020,"Development of a model to simulate soil heavy metals lateral migration quantity based on SWAT in Huanjiang watershed, China",I,进入核心证据表,L06
+Q1.08,10.1016/j.jhazmat.2014.07.081,Combine the soil water assessment tool (SWAT) with sediment geochemistry to evaluate diffuse heavy metal loadings at watershed scale,I,进入核心证据表,L07
+Q1.09,10.1007/s00128-020-02981-z,"Heavy Metals Assessment in Water, Sediments, Algae and Two Fish Species from River Swat, Pakistan",X1,Swat 为巴基斯坦地名，题名未指向所需的 SWAT 耦合模拟,
+Q2.01,10.1016/j.watres.2013.05.025,Evaluation of trace metals bioavailability in Japanese river waters using DGT and a chemical equilibrium model,I,进入核心证据表,L25
+Q2.02,10.3390/w17131876,Modelling Trace Metals in River and Sediment Compartments to Assess Water Quality,I,进入核心证据表,L10
+Q2.03,10.1016/j.ecolmodel.2014.09.011,Modelling of trace metal transfer in a large river under different hydrological conditions (the Garonne River in southwest France),I,进入核心证据表,L04
+Q2.04,10.1016/j.envsoft.2016.11.018,Modelling trace metal transfer in large rivers under dynamic hydrology: A coupled hydrodynamic and chemical equilibrium model,I,进入核心证据表,L08
+Q2.05,10.3390/environments5040048,Trace Metal Modelling of a Complex River Basin Using the Suite of Models Integrated in the OpenMI Platform,I,进入核心证据表,L09
+Q2.06,10.1080/09593332608618494,Conceptuel Model of Transport of Trace Metals (Chromium and Nickel) in the Sebou River – Morocco,X5,机理或化学方法相关，暂列延伸阅读。选择能直接回答当前对照问题的案例，未做阴性结论,
+Q2.07,10.26480/wcm.02.2023.122.127,DEVELOPMENT OF TRACE METALS CONCENTRATION MODEL FOR RIVER: APPLICATION OF PRINCIPAL COMPONENT ANALYSIS AND ARTIFICIAL NEURAL NETWORK,X5,机理或化学方法相关，暂列延伸阅读。选择能直接回答当前对照问题的案例，未做阴性结论,
+Q2.08,10.1016/j.jhazmat.2011.03.026,"Response of dissolved trace metals to land use/land cover and their source apportionment using a receptor model in a subtropic river, China",X5,机理或化学方法相关，暂列延伸阅读。选择能直接回答当前对照问题的案例，未做阴性结论,
+Q3.01,10.1016/s0304-4203(97)00031-5,Modelling of pollutant behaviour in estuaries: Application to cadmium in the Loire estuary,I,进入核心证据表,L14
+Q3.02,10.1038/s41598-020-67279-w,Clay minerals as a source of cadmium to estuaries,I,进入核心证据表,L15
+Q3.03,10.1016/0025-326x(88)90545-0,Dissolved cadmium and lead in the Thames estuary,X5,机理或化学方法相关，暂列延伸阅读。选择能直接回答当前对照问题的案例，未做阴性结论,
+Q3.04,10.2307/1353015,Spatiotemporal Changes in Cadmium Contamination in the Seine Estuary (France),X5,机理或化学方法相关，暂列延伸阅读。选择能直接回答当前对照问题的案例，未做阴性结论,
+Q3.05,10.1016/j.envpol.2005.07.003,Cadmium in the Amazonian Guajará Estuary: Distribution and remobilization,X5,机理或化学方法相关，暂列延伸阅读。选择能直接回答当前对照问题的案例，未做阴性结论,
+Q3.06,10.1016/0304-4203(92)90024-5,Adsorption of lead and cadmium ions on calcite in the Krka estuary,X5,机理或化学方法相关，暂列延伸阅读。选择能直接回答当前对照问题的案例，未做阴性结论,
+Q3.07,10.1016/j.ecss.2005.06.002,"Seasonal variations of cadmium speciation in the Penzé estuary, NW France",X5,机理或化学方法相关，暂列延伸阅读。选择能直接回答当前对照问题的案例，未做阴性结论,
+Q3.08,10.1016/s0012-821x(98)00100-9,Cadmium and manganese distributions in the Hudson River estuary: interannual and seasonal variability,X5,机理或化学方法相关，暂列延伸阅读。选择能直接回答当前对照问题的案例，未做阴性结论,
+Q3.09,10.2307/1353016,Modeling of Cadmium Speciation and Dynamics in the Seine Estuary (France),X5,机理或化学方法相关，暂列延伸阅读。选择能直接回答当前对照问题的案例，未做阴性结论,
+Q3.10,10.1071/mf9740209,"Zinc, cadmium, copper, and manganese in species of finfish and shellfish caught in the Derwent Estuary, Tasmania",X2,重点为生物、生态毒性、风险或有孔虫响应，未优先提取水沙迁移参数,
+Q4.01,10.1016/0077-7579(77)90001-1,"Trace metal concentrations in estuarine sediments: mobilization, mixing or precipitation",X3,以沉积物或固定粒相的分布、历史记录与化学分级为主，优先双相动态或过程试验,
+Q4.02,10.1006/ecss.1993.1001,Application of the KD Concept to the Study of Trace Metal Removal and Desorption During Estuarine Mixing,I,进入核心证据表,L16
+Q4.03,10.1016/0009-2541(90)90014-x,"The chemical behavior of trace metals and 226Ra during estuarine mixing in the Mullica River estuary, New Jersey, U.S.A.: A comparison between field observation and equilibrium calculation",X5,机理或化学方法相关，暂列延伸阅读。选择能直接回答当前对照问题的案例，未做阴性结论,
+Q5.01,10.1016/j.scitotenv.2023.168614,Accumulation and migration of particulate trace metals by artificial flood event of the Yellow River: From Xiaolangdi reservoir to estuary,I,进入核心证据表,L11
+Q5.02,10.5194/hess-8-135-2004,Behaviour of suspended particulate matter (SPM) and selected trace metals during the 2002 summer flood in the River Elbe (Germany) at Magdeburg monitoring station,I,进入核心证据表,L12
+Q5.03,10.1007/s11270-025-07771-z,"Influence of Monsoon Flood on Spatial Distribution of Trace Metals in Surface Sediments of Cauvery River in Tamil Nadu, India",X3,以沉积物或固定粒相的分布、历史记录与化学分级为主，优先双相动态或过程试验,
+Q5.04,10.7185/gold2023.19228,"Transport of arsenic and trace metals in the Orbiel River downstream the Salsigne mining district (Aude, France): sources, dynamics and fluxes during floods",X4,会议短摘要或预印本，仅保留能定位具体软件实现的完整技术论文作为例外,
+Q6.01,10.1007/s11356-017-0425-0,"Distribution and risk assessment of trace metals in sediments from Yangtze River estuary and Hangzhou Bay, China",X2,重点为生物、生态毒性、风险或有孔虫响应，未优先提取水沙迁移参数,
+Q6.02,10.46427/gold2020.3134,Reduced Trace Metals in the Sediments of the Changjiang (Yangtze) Estuary：Evidence of Impacts from Three Gorges Dam Construction,X4,会议短摘要或预印本，仅保留能定位具体软件实现的完整技术论文作为例外,
+Q6.03,10.1016/j.scitotenv.2018.10.439,Persistent impact of human activities on trace metals in the Yangtze River Estuary and the East China Sea: Evidence from sedimentary records of the last 60 years,X3,以沉积物或固定粒相的分布、历史记录与化学分级为主，优先双相动态或过程试验,
+Q6.04,10.1016/j.rsma.2022.102746,"Risk assessment of trace metal(loid) pollution in surface water of industrial areas along the Huangpu River and Yangtze River Estuary in Shanghai, China",X2,重点为生物、生态毒性、风险或有孔虫响应，未优先提取水沙迁移参数,
+Q8.01,10.1002/etc.5620050702,"PARTITIONING OF HEAVY METALS TO SUSPENDED SOLIDS OF THE FLINT RIVER, MICHIGAN",X5,机理或化学方法相关，暂列延伸阅读。选择能直接回答当前对照问题的案例，未做阴性结论,
+Q8.02,10.1023/a:1025445709276,Partitioning of Trace Metals in Suspended Sediments from Huanghe and Changjiang Rivers in Eastern China,X3,以沉积物或固定粒相的分布、历史记录与化学分级为主，优先双相动态或过程试验,
+Q8.03,10.1016/j.scitotenv.2005.05.035,Solid state partitioning of trace metals in suspended particulate matter from a river system affected by smelting-waste drainage,X3,以沉积物或固定粒相的分布、历史记录与化学分级为主，优先双相动态或过程试验,
+Q8.04,10.1016/j.jhydrol.2026.136654,Responses of heavy metal concentrations and partitioning to water-source-associated suspended sediment gradients in a Tibetan Plateau river,I,进入核心证据表,L23
+Q9.01,10.1016/j.envpol.2006.06.028,"Trace metal distribution in sediments of the Pearl River Estuary and the surrounding coastal area, South China",X3,以沉积物或固定粒相的分布、历史记录与化学分级为主，优先双相动态或过程试验,
+Q9.02,10.1007/978-3-662-61834-9_5,Trace Metals in Pearl River Estuary Organisms,X2,重点为生物、生态毒性、风险或有孔虫响应，未优先提取水沙迁移参数,
+Q9.03,10.1016/j.envpol.2004.03.028,"Over one hundred years of trace metal fluxes in the sediments of the Pearl River Estuary, South China",X3,以沉积物或固定粒相的分布、历史记录与化学分级为主，优先双相动态或过程试验,
+Q9.04,10.1016/j.envpol.2020.114955,Contrasting temporal dynamics of dissolved and colloidal trace metals in the Pearl River Estuary,I,进入核心证据表,L17
+Q9.05,10.1007/978-3-662-61834-9_7,Trace Metals and Ecotoxicological Effects in the Pearl River Estuary,X2,重点为生物、生态毒性、风险或有孔虫响应，未优先提取水沙迁移参数,
+Q9.06,10.1016/j.csr.2012.10.009,"Occurrences of dissolved trace metals (Cu, Cd, and Mn) in the Pearl River Estuary (China), a large river-groundwater-estuary system",I,进入核心证据表,L18
+Q9.07,10.1016/j.marmicro.2014.02.003,Influence of trace metals in recent benthic foraminifera distribution in the Pearl River Estuary,X2,重点为生物、生态毒性、风险或有孔虫响应，未优先提取水沙迁移参数,
+Q9.08,10.1016/j.marpolbul.2010.05.012,"The distribution and speciation of trace metals in surface sediments from the Pearl River Estuary and the Daya Bay, Southern China",X3,以沉积物或固定粒相的分布、历史记录与化学分级为主，优先双相动态或过程试验,
+Q10.01,10.1016/j.jenvman.2023.117501,Integrated assessment of land-to-river Cd fluxes and riverine Cd loads using SWAT-HM to guide management strategies,I,进入核心证据表,L03
+Q12.01,10.1016/s0003-2670(00)81231-3,Effects of the detection window on the determination of organic copper speciation in estuarine waters,X5,机理或化学方法相关，暂列延伸阅读。选择能直接回答当前对照问题的案例，未做阴性结论,
+Q12.02,10.1016/j.marchem.2007.11.004,Copper speciation in estuarine waters by forward and reverse titrations,X5,机理或化学方法相关，暂列延伸阅读。选择能直接回答当前对照问题的案例，未做阴性结论,
+Q12.03,10.1016/0302-3524(78)90057-9,"A study of copper, lead and cadmium speciation in some estuarine and coastal marine waters",X5,机理或化学方法相关，暂列延伸阅读。选择能直接回答当前对照问题的案例，未做阴性结论,
+Q12.04,10.1016/j.marchem.2024.104471,Redox speciation of copper in the estuarine environment: Towards better understanding of copper water chemistry,X5,机理或化学方法相关，暂列延伸阅读。选择能直接回答当前对照问题的案例，未做阴性结论,
+Q12.05,10.1016/s0045-6535(97)00207-5,Acute and chronic toxicity of copper to the estuarine copepod Eurytemora affinis: Influence of organic complexation and speciation,X2,重点为生物、生态毒性、风险或有孔虫响应，未优先提取水沙迁移参数,
+Q12.06,10.1016/s0025-326x(97)00068-4,"Speciation study of chromium, copper and nickel in coastal estuarine sediments polluted by domestic and industrial effluents",X3,以沉积物或固定粒相的分布、历史记录与化学分级为主，优先双相动态或过程试验,
+Q13.01,10.1016/j.envsoft.2016.11.018,Modelling trace metal transfer in large rivers under dynamic hydrology: A coupled hydrodynamic and chemical equilibrium model,D,重复，已见 Q2.04,L08
+Q13.02,10.3390/w12051345,Hydrodynamic Controls of Particulate Metals Partitioning Along the Lower Selenga River—Main Tributary of The Lake Baikal,I,进入核心证据表,L24
+Q13.03,10.1016/j.marenvres.2025.107363,Hydrodynamics and soluble organic matter regulated the availability of heavy metals in sediment in the Pearl River estuary,X3,以沉积物或固定粒相的分布、历史记录与化学分级为主，优先双相动态或过程试验,
+Q13.04,10.36094/sc.v88.2022.pattern_formation_of_heavy_metal_deposition.chakrabarti.281,"Pattern Formation of Heavy Metal Deposition and Related Hydrodynamics in a River Basin - A Case Study of the Subarnarekha River, Eastern India",X3,以沉积物或固定粒相的分布、历史记录与化学分级为主，优先双相动态或过程试验,
+Q13.05,10.2139/ssrn.7642284,Hydrodynamic Disturbance Alters the Speciation of Particulate Heavy Metals in the Lower Yellow River during the Sediment-Regulation Period,X4,会议短摘要或预印本，仅保留能定位具体软件实现的完整技术论文作为例外,

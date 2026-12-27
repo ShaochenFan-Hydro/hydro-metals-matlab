@@ -1,0 +1,138 @@
+{
+  "source": "Crossref",
+  "checked_utc": "2026-12-27T14:32:42.958607+00:00",
+  "DOI": "10.1021/es103532a",
+  "title": [
+    "Metal Complexation Properties of Freshwater Dissolved Organic Matter Are Explained by Its Aromaticity and by Anthropogenic Ligands"
+  ],
+  "author": [
+    {
+      "given": "Stijn",
+      "family": "Baken",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Division of Soil and Water Management, Katholieke Universiteit Leuven, Kasteelpark Arenberg 20 - bus 2459, 3001 Heverlee, Belgium"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Fien",
+      "family": "Degryse",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Division of Soil and Water Management, Katholieke Universiteit Leuven, Kasteelpark Arenberg 20 - bus 2459, 3001 Heverlee, Belgium"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Liesbeth",
+      "family": "Verheyen",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Division of Soil and Water Management, Katholieke Universiteit Leuven, Kasteelpark Arenberg 20 - bus 2459, 3001 Heverlee, Belgium"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Roel",
+      "family": "Merckx",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Division of Soil and Water Management, Katholieke Universiteit Leuven, Kasteelpark Arenberg 20 - bus 2459, 3001 Heverlee, Belgium"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Erik",
+      "family": "Smolders",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Division of Soil and Water Management, Katholieke Universiteit Leuven, Kasteelpark Arenberg 20 - bus 2459, 3001 Heverlee, Belgium"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "volume": "45",
+  "issue": "7",
+  "page": "2584-2590",
+  "article-number": null,
+  "container-title": [
+    "Environmental Science &amp; Technology"
+  ],
+  "publisher": "American Chemical Society (ACS)",
+  "published-print": {
+    "date-parts": [
+      [
+        2011,
+        4,
+        1
+      ]
+    ]
+  },
+  "published-online": {
+    "date-parts": [
+      [
+        2011,
+        3,
+        15
+      ]
+    ]
+  },
+  "published": {
+    "date-parts": [
+      [
+        2011,
+        3,
+        15
+      ]
+    ]
+  },
+  "issued": {
+    "date-parts": [
+      [
+        2011,
+        3,
+        15
+      ]
+    ]
+  },
+  "type": "journal-article",
+  "URL": "https://doi.org/10.1021/es103532a",
+  "update-to": null,
+  "relation": {}
+}

@@ -1,0 +1,86 @@
+{
+  "source": "Crossref",
+  "checked_utc": "2026-12-27T14:27:12.407319+00:00",
+  "DOI": "10.3390/w17131876",
+  "title": [
+    "Modelling Trace Metals in River and Sediment Compartments to Assess Water Quality"
+  ],
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0001-6760-3269",
+      "authenticated-orcid": false,
+      "given": "Aline",
+      "family": "Grard",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "FOCUS Research Unit—Freshwater and OCeanic Sciences Unit of Research, PeGIRE Laboratory, Aquapôle Research Center, Faculty of Sciences, Department of Biology, Ecology and Evolution, University of Liège, Allée de la Découverte 11, Building B53, Quartier Polytech 1, 4000 Liège, Belgium"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-9083-6685",
+      "authenticated-orcid": false,
+      "given": "Jean-François",
+      "family": "Deliège",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "FOCUS Research Unit—Freshwater and OCeanic Sciences Unit of Research, PeGIRE Laboratory, Aquapôle Research Center, Faculty of Sciences, Department of Biology, Ecology and Evolution, University of Liège, Allée de la Découverte 11, Building B53, Quartier Polytech 1, 4000 Liège, Belgium"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "volume": "17",
+  "issue": "13",
+  "page": "1876",
+  "article-number": null,
+  "container-title": [
+    "Water"
+  ],
+  "publisher": "MDPI AG",
+  "published-print": null,
+  "published-online": {
+    "date-parts": [
+      [
+        2025,
+        6,
+        24
+      ]
+    ]
+  },
+  "published": {
+    "date-parts": [
+      [
+        2025,
+        6,
+        24
+      ]
+    ]
+  },
+  "issued": {
+    "date-parts": [
+      [
+        2025,
+        6,
+        24
+      ]
+    ]
+  },
+  "type": "journal-article",
+  "URL": "https://doi.org/10.3390/w17131876",
+  "update-to": null,
+  "relation": {}
+}

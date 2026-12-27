@@ -1,0 +1,134 @@
+{
+  "source": "Crossref",
+  "checked_utc": "2026-12-27T14:27:14.153131+00:00",
+  "DOI": "10.1038/s41598-020-67279-w",
+  "title": [
+    "Clay minerals as a source of cadmium to estuaries"
+  ],
+  "author": [
+    {
+      "given": "Weiduo",
+      "family": "Hao",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Teruhiko",
+      "family": "Kashiwabara",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Rong",
+      "family": "Jin",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Yoshio",
+      "family": "Takahashi",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Murray",
+      "family": "Gingras",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Daniel S.",
+      "family": "Alessi",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Kurt O.",
+      "family": "Konhauser",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "volume": "10",
+  "issue": "1",
+  "page": null,
+  "article-number": "10417",
+  "container-title": [
+    "Scientific Reports"
+  ],
+  "publisher": "Springer Science and Business Media LLC",
+  "published-print": null,
+  "published-online": {
+    "date-parts": [
+      [
+        2020,
+        6,
+        26
+      ]
+    ]
+  },
+  "published": {
+    "date-parts": [
+      [
+        2020,
+        6,
+        26
+      ]
+    ]
+  },
+  "issued": {
+    "date-parts": [
+      [
+        2020,
+        6,
+        26
+      ]
+    ]
+  },
+  "type": "journal-article",
+  "URL": "https://doi.org/10.1038/s41598-020-67279-w",
+  "update-to": null,
+  "relation": {}
+}

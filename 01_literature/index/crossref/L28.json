@@ -1,0 +1,107 @@
+{
+  "source": "Crossref",
+  "checked_utc": "2026-12-27T14:30:01.743692+00:00",
+  "DOI": "10.1016/j.jhazmat.2015.09.060",
+  "title": [
+    "Environmental assessment of heavy metal transport and transformation in the Hangzhou Bay, China"
+  ],
+  "author": [
+    {
+      "given": "Hongwei",
+      "family": "Fang",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Lei",
+      "family": "Huang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jingyu",
+      "family": "Wang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Guojian",
+      "family": "He",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Danny",
+      "family": "Reible",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "volume": "302",
+  "issue": null,
+  "page": "447-457",
+  "article-number": null,
+  "container-title": [
+    "Journal of Hazardous Materials"
+  ],
+  "publisher": "Elsevier BV",
+  "published-print": {
+    "date-parts": [
+      [
+        2016,
+        1
+      ]
+    ]
+  },
+  "published-online": null,
+  "published": {
+    "date-parts": [
+      [
+        2016,
+        1
+      ]
+    ]
+  },
+  "issued": {
+    "date-parts": [
+      [
+        2016,
+        1
+      ]
+    ]
+  },
+  "type": "journal-article",
+  "URL": "https://doi.org/10.1016/j.jhazmat.2015.09.060",
+  "update-to": null,
+  "relation": {}
+}

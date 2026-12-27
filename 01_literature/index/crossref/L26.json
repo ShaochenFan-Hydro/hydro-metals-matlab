@@ -1,0 +1,95 @@
+{
+  "source": "Crossref",
+  "checked_utc": "2026-12-27T14:27:19.381230+00:00",
+  "DOI": "10.1016/j.jhydrol.2018.08.030",
+  "title": [
+    "Using hysteresis analysis to infer controls on sediment-associated and dissolved metals transport in a small humid temperate catchment"
+  ],
+  "author": [
+    {
+      "given": "M.L.",
+      "family": "Rodríguez-Blanco",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "F.",
+      "family": "Soto-Varela",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "M.M.",
+      "family": "Taboada-Castro",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "M.T.",
+      "family": "Taboada-Castro",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "volume": "565",
+  "issue": null,
+  "page": "49-60",
+  "article-number": null,
+  "container-title": [
+    "Journal of Hydrology"
+  ],
+  "publisher": "Elsevier BV",
+  "published-print": {
+    "date-parts": [
+      [
+        2018,
+        10
+      ]
+    ]
+  },
+  "published-online": null,
+  "published": {
+    "date-parts": [
+      [
+        2018,
+        10
+      ]
+    ]
+  },
+  "issued": {
+    "date-parts": [
+      [
+        2018,
+        10
+      ]
+    ]
+  },
+  "type": "journal-article",
+  "URL": "https://doi.org/10.1016/j.jhydrol.2018.08.030",
+  "update-to": null,
+  "relation": {}
+}

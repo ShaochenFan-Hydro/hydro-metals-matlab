@@ -1,0 +1,100 @@
+[
+  {
+    "file": "raw/usgs2023.json",
+    "url": "https://www.sciencebase.gov/catalog/item/66b64b98d34eebcf8bb39371?format=json",
+    "access_date": "2026-12-27",
+    "size": 12099,
+    "sha256": "724764fe77431ad334df1d05c5adf82b658318adfbc444ee4e594a63a3da5b2e"
+  },
+  {
+    "file": "references/ofr20191060.pdf",
+    "url": "https://pubs.usgs.gov/of/2019/1060/ofr20191060_v6.pdf",
+    "access_date": "2026-12-27",
+    "size": 2339985,
+    "sha256": "304778e80f16ad6bfb65294e5034e458a85383863e6d0cb01a6c40fc8e42ee95"
+  },
+  {
+    "file": "raw/q.rdb",
+    "url": "https://waterservices.usgs.gov/nwis/dv/?format=rdb&sites=12324200&startDT=1992-01-01&endDT=2023-09-30&parameterCd=00060&siteStatus=all",
+    "access_date": "2026-12-27",
+    "size": 365134,
+    "sha256": "1a6e282134a662c51b16af5874fc4819c8696cc0a3a847367cc2c8b2c66b2b38"
+  },
+  {
+    "file": "references/ofr20221090.pdf",
+    "url": "https://pubs.usgs.gov/of/2022/1090/ofr20221090.pdf",
+    "access_date": "2026-12-27",
+    "size": 1027014,
+    "sha256": "0346a435bbd7518c07f3c9e8e74ebbc2f751bea02278193e8625ae501dc84887"
+  },
+  {
+    "file": "references/sir20235021.pdf",
+    "url": "https://pubs.usgs.gov/sir/2023/5021/sir20235021.pdf",
+    "access_date": "2026-12-27",
+    "size": 8873375,
+    "sha256": "9cfc72b3a2167f42bb6cec939c2b542c62dadfedbfe818a7c51636773c69b2bf"
+  },
+  {
+    "file": "raw/12323800.zip",
+    "url": "https://www.waterqualitydata.us/data/Result/search?siteid=USGS-12323800&mimeType=csv&zip=yes",
+    "access_date": "2026-12-27",
+    "size": 172966,
+    "sha256": "59b984d6af97d08695f3ee364c37a101ce932d6279656b4c2278ee3c000dfe26"
+  },
+  {
+    "file": "raw/12324400.zip",
+    "url": "https://www.waterqualitydata.us/data/Result/search?siteid=USGS-12324400&mimeType=csv&zip=yes",
+    "access_date": "2026-12-27",
+    "size": 82705,
+    "sha256": "97a9673df7a437cf5fd3491d04ec73449417b90c9490c47c4d9763b9f4da74bf"
+  },
+  {
+    "file": "raw/12340500.zip",
+    "url": "https://www.waterqualitydata.us/data/Result/search?siteid=USGS-12340500&mimeType=csv&zip=yes",
+    "access_date": "2026-12-27",
+    "size": 389943,
+    "sha256": "b1cba4ce22355f65bab1420c1bf7f19729f5159282a95f524621b43a4229874a"
+  },
+  {
+    "file": "raw/12324200_2019.rdb",
+    "url": "https://waterservices.usgs.gov/nwis/iv/?format=rdb&sites=12324200&startDT=2019-04-01&endDT=2019-06-30&parameterCd=00060,63680&siteStatus=all",
+    "access_date": "2026-12-27",
+    "size": 417596,
+    "sha256": "acecd6c8737e762ff0565a81b890ed71662180074f424ce84e25dab279118a88"
+  },
+  {
+    "file": "raw/12324400_2019.rdb",
+    "url": "https://waterservices.usgs.gov/nwis/iv/?format=rdb&sites=12324400&startDT=2019-04-01&endDT=2019-06-30&parameterCd=00060,63680&siteStatus=all",
+    "access_date": "2026-12-27",
+    "size": 415132,
+    "sha256": "853f6e9a67be7088011bc55034230915800c84b3fbe6155e3840c383b4bfe323"
+  },
+  {
+    "file": "references/sir20235070.pdf",
+    "url": "https://pubs.usgs.gov/sir/2023/5070/sir20235070.pdf",
+    "access_date": "2026-12-27",
+    "size": 14541817,
+    "sha256": "2dd865aa918f95d653bc75c429482c98ec23daa4413889046627a353c138b963"
+  },
+  {
+    "file": "raw/FY23_Clark_Fork_Water_Quality_Data.csv",
+    "url": "https://www.sciencebase.gov/catalog/file/get/66b64b98d34eebcf8bb39371?f=__disk__c9%2F22%2Fc9%2Fc922c91bea984e8430198461ca918d3c8fa73b19",
+    "access_date": "2026-12-27",
+    "size": 55975,
+    "sha256": "3d820606aee1a18ef966b5bd2cec6a008536cbccb34d0b90ca3f6fa0c7d576fe"
+  },
+  {
+    "file": "raw/FY23_Clark_Fork_Metadata.xml",
+    "url": "https://www.sciencebase.gov/catalog/file/get/66b64b98d34eebcf8bb39371?f=__disk__0a%2Fdd%2Fc7%2F0addc7ebe3e8f3ee9ad9859423fa8ecec2bf4a21",
+    "access_date": "2026-12-27",
+    "size": 59051,
+    "sha256": "1fd382c86f131ab1424872a548472507b9bf7c41525c76c97fa3a6413752ba61"
+  },
+  {
+    "file": "raw/12324200.zip",
+    "url": "https://www.waterqualitydata.us/data/Result/search?siteid=USGS-12324200&mimeType=csv&zip=yes",
+    "access_date": "2026-12-27",
+    "size": 300328,
+    "sha256": "17fe063db4f8289b0f6356d477d701d750f65fc3efc8193d5058cd8b2351b18f"
+  }
+]

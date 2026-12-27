@@ -1,0 +1,119 @@
+{
+  "source": "Crossref",
+  "checked_utc": "2026-12-27T14:27:10.400319+00:00",
+  "DOI": "10.1016/j.jhazmat.2014.07.081",
+  "title": [
+    "Combine the soil water assessment tool (SWAT) with sediment geochemistry to evaluate diffuse heavy metal loadings at watershed scale"
+  ],
+  "author": [
+    {
+      "given": "Wei",
+      "family": "Jiao",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Wei",
+      "family": "Ouyang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Fanghua",
+      "family": "Hao",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Haobo",
+      "family": "Huang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Yushu",
+      "family": "Shan",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Xiaojun",
+      "family": "Geng",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "volume": "280",
+  "issue": null,
+  "page": "252-259",
+  "article-number": null,
+  "container-title": [
+    "Journal of Hazardous Materials"
+  ],
+  "publisher": "Elsevier BV",
+  "published-print": {
+    "date-parts": [
+      [
+        2014,
+        9
+      ]
+    ]
+  },
+  "published-online": null,
+  "published": {
+    "date-parts": [
+      [
+        2014,
+        9
+      ]
+    ]
+  },
+  "issued": {
+    "date-parts": [
+      [
+        2014,
+        9
+      ]
+    ]
+  },
+  "type": "journal-article",
+  "URL": "https://doi.org/10.1016/j.jhazmat.2014.07.081",
+  "update-to": null,
+  "relation": {}
+}

@@ -1,0 +1,379 @@
+[
+  {
+    "group": "swat-hm",
+    "kind": "zip",
+    "target": "availability/SWAT-HM",
+    "url": "https://codeload.github.com/LyntonZhou/SWAT-HM-pre-post-processing/zip/00c386b95ed10d7b57cc788b911c5d98fd1d4fb8",
+    "commit": "00c386b95ed10d7b57cc788b911c5d98fd1d4fb8",
+    "origin_zip_sha256": "350dc5f2c3d42db72d7b8b7eed907b6459880f1a07101cc5c42ae44b50a65e27",
+    "files": 24804,
+    "unpacked_bytes": 454909155,
+    "strip_top": true,
+    "tree_sha256": "f2e79bc20dfee188aefab0a853093f2804db726be5f195fb6fe88f9194825614"
+  },
+  {
+    "group": "swat-sa",
+    "kind": "zip",
+    "target": "availability/SWAT-HM-SA",
+    "url": "https://codeload.github.com/LyntonZhou/SWAT-HM-SA/zip/5e0c127d98f909461ca411d1419b29108f44f319",
+    "commit": "5e0c127d98f909461ca411d1419b29108f44f319",
+    "origin_zip_sha256": "924709d7e15b864925bc45ae5b5320c3c2afc6e5a9ad7365f09ecb55baf17f1b",
+    "files": 116,
+    "unpacked_bytes": 9712042,
+    "strip_top": true,
+    "tree_sha256": "40ba5ef150ba90511ef377843057bcfcf8b8aa272cf9f4eed6542870562d88d3"
+  },
+  {
+    "group": "swat2012",
+    "kind": "zip",
+    "target": "availability/SWAT2012-base",
+    "url": "https://codeload.github.com/swat-model/swat2012/zip/ee2edded7473aad85690ab61ff56f4a15ac29051",
+    "commit": "ee2edded7473aad85690ab61ff56f4a15ac29051",
+    "origin_zip_sha256": "e415854eaa27c46adb3982973ab0f6da87058c3dfbf76b1a0e2837e681a3e4b0",
+    "files": 313,
+    "unpacked_bytes": 2968851,
+    "strip_top": true,
+    "tree_sha256": "4670ad8dafb88b388606a3e75651fb2a1a94d89c99baa587dc9adad00dfd42d7"
+  },
+  {
+    "group": "swatplus",
+    "kind": "zip",
+    "target": "swatplus/source",
+    "url": "https://codeload.github.com/swat-model/swatplus/zip/6f515368525e7d84089ae0f9d33f4c9115de5679",
+    "commit": "6f515368525e7d84089ae0f9d33f4c9115de5679",
+    "origin_zip_sha256": "56643f3c7ba02c1881a1ca7c4a8927a547c1dd7e97986377d84302ebf7dd1ff6",
+    "files": 954,
+    "unpacked_bytes": 20999977,
+    "strip_top": true,
+    "tree_sha256": "4222d5b3d8fd41e50c82a07c3660c6c24ec103b04b554f6df56f6e95f6d932da"
+  },
+  {
+    "group": "phreeqc",
+    "kind": "zip",
+    "target": "phreeqc/phreeqc3",
+    "url": "https://codeload.github.com/phreeqc-dev/phreeqc3/zip/74cdaf00f90b15b7a5bbc03f405eb2f8129aacf1",
+    "commit": "74cdaf00f90b15b7a5bbc03f405eb2f8129aacf1",
+    "origin_zip_sha256": "afadfb80501968c7cb000432a92b25db9c9613e11280d932d9fb63b3e8b0faa8",
+    "files": 3272,
+    "unpacked_bytes": 323871281,
+    "strip_top": true,
+    "tree_sha256": "e1e4eaca210d6b758aceb0b9f17a8de47c0dda1edd60d7b59d922eb749038000"
+  },
+  {
+    "group": "swatplus",
+    "kind": "zip",
+    "target": "swatplus/bin",
+    "url": "https://github.com/swat-model/swatplus/releases/download/62.0.1/swatplus-62.0.1-gnu-win_amd64-Rel.zip",
+    "commit": "",
+    "origin_zip_sha256": "78998c2f9beb70a1dea56654fc55b9a3ccc1b26d50c220384ea1ea1d413de9cc",
+    "files": 1,
+    "unpacked_bytes": 12757056,
+    "strip_top": false
+  },
+  {
+    "group": "fvcom",
+    "kind": "zip",
+    "target": "fvcom/FVCOM",
+    "url": "https://codeload.github.com/FVCOM-GitHub/FVCOM/zip/3f27afed537de0eb2ab15feb5479eb8789cfd1dc",
+    "commit": "3f27afed537de0eb2ab15feb5479eb8789cfd1dc",
+    "origin_zip_sha256": "e8a2377a13e53a626ab929fcc3a4fbc421c566ed274c64472ce316d1bfbb114d",
+    "files": 437,
+    "unpacked_bytes": 39804041,
+    "strip_top": true,
+    "tree_sha256": "d8bf86e66ea0d23250610b8ee60c4c166a73b16b0886f77131a01084ddc403d5"
+  },
+  {
+    "group": "fvcom-tools",
+    "kind": "zip",
+    "target": "fvcom/fvcom-toolbox",
+    "url": "https://codeload.github.com/pwcazenave/fvcom-toolbox/zip/3ac27449ee29f039085183d4473547ccfcd0ebd8",
+    "commit": "3ac27449ee29f039085183d4473547ccfcd0ebd8",
+    "origin_zip_sha256": "84b4aa015f154241078ab45a822ea39216c1420fb82f8b5b71a33729e056724f",
+    "files": 620,
+    "unpacked_bytes": 6759390,
+    "strip_top": true,
+    "tree_sha256": "135b29c59af496344657b62b2aad0fd2dad75c97ab52cd3e3f266b5c3c38441c"
+  },
+  {
+    "group": "fvcom-tools",
+    "kind": "zip",
+    "target": "fvcom/matFVCOM",
+    "url": "https://codeload.github.com/SiqiLiOcean/matFVCOM/zip/c94b43c81503593e5a080c13adc564583748f467",
+    "commit": "c94b43c81503593e5a080c13adc564583748f467",
+    "origin_zip_sha256": "aa15abbf8be4b5c259bbfd5813b195d5c736e57f1aa009ab6259f3c80c49ac62",
+    "files": 398,
+    "unpacked_bytes": 971338,
+    "strip_top": true,
+    "tree_sha256": "26f2b9fb48c64c13329307a1143f156393e2d00e90c77fbf3d4460f5314f1e0b"
+  },
+  {
+    "group": "phreeqc",
+    "kind": "zip",
+    "target": "phreeqc/PhreeqcMatlab",
+    "url": "https://codeload.github.com/simulkade/PhreeqcMatlab/zip/20662bf8fab5fe2a9bcaa7b60bc7f1ae5337733f",
+    "commit": "20662bf8fab5fe2a9bcaa7b60bc7f1ae5337733f",
+    "origin_zip_sha256": "4fbc9ef2e0f29c7eb89a35faf4ffaed6642892b42bab5fae642ff512c9933b84",
+    "files": 157,
+    "unpacked_bytes": 7339269,
+    "strip_top": true,
+    "tree_sha256": "e2bedcba5165d1e77ee4200a1c7875214456aafeb70568e0470f107ebb8e98d8"
+  },
+  {
+    "group": "phreeqc",
+    "kind": "zip",
+    "target": "phreeqc/iphreeqc",
+    "url": "https://codeload.github.com/phreeqc-dev/iphreeqc/zip/47ce8e0adbad8f9dc67a9d977c339a611ba753eb",
+    "commit": "47ce8e0adbad8f9dc67a9d977c339a611ba753eb",
+    "origin_zip_sha256": "386bd50556ca594fd510c0a158015196a842280e0dc79e52166cdee540f87910",
+    "files": 665,
+    "unpacked_bytes": 52932657,
+    "strip_top": true,
+    "tree_sha256": "3d3f2ae7288a0cd82e372d221b60f05dc2ef98fe5e702cc9c4c4e980a64ffdbe"
+  },
+  {
+    "group": "phreeqc",
+    "kind": "zip",
+    "target": "phreeqc/iphreeqccom",
+    "url": "https://codeload.github.com/phreeqc-dev/iphreeqccom/zip/d08d3f7e1e0e79ef8ca80ad7034bcf617fe8e158",
+    "commit": "d08d3f7e1e0e79ef8ca80ad7034bcf617fe8e158",
+    "origin_zip_sha256": "e622bbab5d8989309882a8a9a58ca41484981b4ae55569263704cd074a2ae15a",
+    "files": 561,
+    "unpacked_bytes": 36859901,
+    "strip_top": true,
+    "tree_sha256": "fcae2668f6db780cacff142f95a4060e882796f1679809c0e9a88b321a3a4af0"
+  },
+  {
+    "group": "phreeqc",
+    "kind": "zip",
+    "target": "phreeqc/phreeqcrm",
+    "url": "https://codeload.github.com/phreeqc-dev/phreeqcrm/zip/6970571d40dccb4ff288956097f276e06c545d16",
+    "commit": "6970571d40dccb4ff288956097f276e06c545d16",
+    "origin_zip_sha256": "c961f36b0edcc2921c39f9c64b84ecdf501a7858f5c9b8b85ec8f5acf62096f6",
+    "files": 471,
+    "unpacked_bytes": 33448577,
+    "strip_top": true,
+    "tree_sha256": "70a7331df7f1206ca38d1012594f93e9876fc938903c701aea7c42245bc921a4"
+  },
+  {
+    "group": "phreeqc",
+    "kind": "zip",
+    "target": "phreeqc/PhreeqcMatlab/external/FVTool",
+    "url": "https://codeload.github.com/FiniteVolumeTransportPhenomena/FVTool/zip/c283202f574d3fe285dd1d8b88ee48a9e63e8de3",
+    "commit": "c283202f574d3fe285dd1d8b88ee48a9e63e8de3",
+    "origin_zip_sha256": "0e90d3615ccf8139746bf443e65ac067bc1e7a4f9b0ab322b98b9b49f247a929",
+    "files": 390,
+    "unpacked_bytes": 1774093,
+    "strip_top": true,
+    "tree_sha256": "6ca470bdf1987d3c3f9f89d764c696b662e710bb15ca28cc5e25ba9904543ee9"
+  },
+  {
+    "group": "phreeqc",
+    "kind": "file",
+    "target": "phreeqc/PhreeqcMatlab/libs/libphreeqcrm.dll",
+    "url": "https://github.com/simulkade/PhreeqcRM/releases/download/3.8.6/PhreeqcRM.dll",
+    "sha256": "9048ac8037c7dbb2c63b6aa0440f09ce594aaed29aa9ff9497ac4aa560c24de9"
+  },
+  {
+    "group": "phreeqc",
+    "kind": "file",
+    "target": "phreeqc/PhreeqcMatlab/libs/libphreeqcrm.lib",
+    "url": "https://github.com/simulkade/PhreeqcRM/releases/download/3.8.6/PhreeqcRM.lib",
+    "sha256": "f33afc6ab2a6d9de028a79646e3f489e6af791b63de6e448a1dd2f09954b3537"
+  },
+  {
+    "group": "phreeqc",
+    "kind": "file",
+    "target": "phreeqc/PhreeqcMatlab/libs/libiphreeqc.dll",
+    "url": "https://github.com/simulkade/PhreeqcRM/releases/download/3.8.6/IPhreeqc.dll",
+    "sha256": "337ed9cae377d3dce95f6f98fa05b71c097d629f4221ee1add08188df38db56f"
+  },
+  {
+    "group": "phreeqc",
+    "kind": "file",
+    "target": "phreeqc/PhreeqcMatlab/libs/libiphreeqc.lib",
+    "url": "https://github.com/simulkade/PhreeqcRM/releases/download/3.8.6/IPhreeqc.lib",
+    "sha256": "030247fc9163e7d4730416704fdb878dfe47373124c2e252366c1ac07852195d"
+  },
+  {
+    "group": "telemac",
+    "kind": "zip",
+    "target": "telemac/telemac-v9.1.2",
+    "url": "https://gitlab.pam-retd.fr/api/v4/projects/75/repository/archive.zip?sha=v9.1.2&path=sources",
+    "commit": "8546cd55332509d967ca15b08670eca802f3356d",
+    "origin_zip_sha256": "2e93b7a5c59a0f3995019768832de37bc4689343532d95179e872f5f973cfc9b",
+    "files": 2440,
+    "unpacked_bytes": 23221236,
+    "strip_top": true,
+    "tree_sha256": "eb00c867d7052eaf7f9a107cc87a93a784f4acb47e96db5adc0b29b35883d8ef"
+  },
+  {
+    "group": "telemac",
+    "kind": "zip",
+    "target": "telemac/telemac-v9.1.2",
+    "url": "https://gitlab.pam-retd.fr/api/v4/projects/75/repository/archive.zip?sha=v9.1.2&path=cmake",
+    "commit": "8546cd55332509d967ca15b08670eca802f3356d",
+    "origin_zip_sha256": "188f7e8c809c36564bf51ebcb356bcd8d36596ea8004c44a210471f825397267",
+    "files": 7,
+    "unpacked_bytes": 100309,
+    "strip_top": true,
+    "tree_sha256": "f9cba1d2a77465eaab47f797884ccf876c851820d9ad991962d367bb574f0966"
+  },
+  {
+    "group": "telemac",
+    "kind": "zip",
+    "target": "telemac/telemac-v9.1.2",
+    "url": "https://gitlab.pam-retd.fr/api/v4/projects/75/repository/archive.zip?sha=v9.1.2&path=scripts%2Fpython3",
+    "commit": "8546cd55332509d967ca15b08670eca802f3356d",
+    "origin_zip_sha256": "e48a6a76f654727bf54f7b313ab0b70f303bdcc8ee756004fdab68467a1060fc",
+    "files": 233,
+    "unpacked_bytes": 5455661,
+    "strip_top": true,
+    "tree_sha256": "01c57c27f9f759f80e3f6699f12547ccefc7dc7985919732a1e5a1526a3c902f"
+  },
+  {
+    "group": "telemac",
+    "kind": "zip",
+    "target": "telemac/telemac-v9.1.2",
+    "url": "https://gitlab.pam-retd.fr/api/v4/projects/75/repository/archive.zip?sha=v9.1.2&path=examples%2Fwaqtel%2Fwaq2d_micropol",
+    "commit": "8546cd55332509d967ca15b08670eca802f3356d",
+    "origin_zip_sha256": "4978777826f618e61f4967002b67e1c4ab5e9bf6d470c87c5f1dd956766e805b",
+    "files": 28,
+    "unpacked_bytes": 241592,
+    "strip_top": true,
+    "tree_sha256": "c379f1a37cd2aca3c94f6a4427570b37b5ab8d47a27a6a4092040b87a61cd250"
+  },
+  {
+    "group": "telemac",
+    "kind": "zip",
+    "target": "telemac/telemac-v9.1.2",
+    "url": "https://gitlab.pam-retd.fr/api/v4/projects/75/repository/archive.zip?sha=v9.1.2&path=examples%2Fwaqtel%2Fwaq3d_micropol",
+    "commit": "8546cd55332509d967ca15b08670eca802f3356d",
+    "origin_zip_sha256": "8810ac6f32170b4686a254c9707e12dc4238af8338a2e44c39fca4c71287f4aa",
+    "files": 40,
+    "unpacked_bytes": 2124485,
+    "strip_top": true,
+    "tree_sha256": "3c985195a157dbff86235a60ea1d80a7db243fd6d6c9f2c5d42f986c5d6e6baa"
+  },
+  {
+    "group": "telemac",
+    "kind": "file",
+    "target": "telemac/telemac-v9.1.2/README.md",
+    "url": "https://gitlab.pam-retd.fr/api/v4/projects/75/repository/files/README.md/raw?ref=v9.1.2",
+    "sha256": "a938a5bb389ca8978de8fbdf3086178086bccd2dbc217b385f69476dabb64d61"
+  },
+  {
+    "group": "telemac",
+    "kind": "file",
+    "target": "telemac/telemac-v9.1.2/CMakeLists.txt",
+    "url": "https://gitlab.pam-retd.fr/api/v4/projects/75/repository/files/CMakeLists.txt/raw?ref=v9.1.2",
+    "sha256": "5588a7e29712b967475a2fee4bc0ef3e4754ca92117ca7a6f2bbfa1047d81b07"
+  },
+  {
+    "group": "telemac",
+    "kind": "file",
+    "target": "telemac/telemac-v9.1.2/systel.cfg.in",
+    "url": "https://gitlab.pam-retd.fr/api/v4/projects/75/repository/files/systel.cfg.in/raw?ref=v9.1.2",
+    "sha256": "46623bd7d8557b2a7c23dddd47eb7943836760d1f70a7c3308defe46ab8218ea"
+  },
+  {
+    "group": "telemac",
+    "kind": "file",
+    "target": "telemac/telemac-v9.1.2/systel.slurm.cfg.in",
+    "url": "https://gitlab.pam-retd.fr/api/v4/projects/75/repository/files/systel.slurm.cfg.in/raw?ref=v9.1.2",
+    "sha256": "5886d950e5749ab75785404a783f04fc3aebf70f854e3c3b532d2777f82ee4ea"
+  },
+  {
+    "group": "telemac",
+    "kind": "file",
+    "target": "telemac/telemac-v9.1.2/BUILDING.md",
+    "url": "https://gitlab.pam-retd.fr/api/v4/projects/75/repository/files/BUILDING.md/raw?ref=v9.1.2",
+    "sha256": "84234a67d49062bc2c031a3e81d7b0273fe125e247e20330ce5595122abafa95"
+  },
+  {
+    "group": "telemac",
+    "kind": "file",
+    "target": "telemac/telemac-v9.1.2/AUTHORS.md",
+    "url": "https://gitlab.pam-retd.fr/api/v4/projects/75/repository/files/AUTHORS.md/raw?ref=v9.1.2",
+    "sha256": "208bd31478adfbc05f32d4bcd3612cb1651b673b36797893e79bb15dcde50bd3"
+  },
+  {
+    "group": "telemac",
+    "kind": "file",
+    "target": "telemac/telemac-v9.1.2/REQUIREMENTS.md",
+    "url": "https://gitlab.pam-retd.fr/api/v4/projects/75/repository/files/REQUIREMENTS.md/raw?ref=v9.1.2",
+    "sha256": "f2a63f2b669f8858d8180a9edf1d9a531c3ee8fe6f9fafff37d02b8001a1dd75"
+  },
+  {
+    "group": "telemac",
+    "kind": "file",
+    "target": "telemac/telemac-v9.1.2/env_template.sh",
+    "url": "https://gitlab.pam-retd.fr/api/v4/projects/75/repository/files/env_template.sh/raw?ref=v9.1.2",
+    "sha256": "d8e1cc3fbc018d864b785b5856f77fe943a402ca11bce9075ea42e03c8df3757"
+  },
+  {
+    "group": "telemac",
+    "kind": "file",
+    "target": "telemac/telemac-v9.1.2/env_template.bat",
+    "url": "https://gitlab.pam-retd.fr/api/v4/projects/75/repository/files/env_template.bat/raw?ref=v9.1.2",
+    "sha256": "6d600ad848e73b3a4fedb9824f2355d1f22cc2f554435de03c25c94ed0ec9e8a"
+  },
+  {
+    "group": "telemac",
+    "kind": "file",
+    "target": "telemac/telemac-v9.1.2/LICENSE.txt",
+    "url": "https://gitlab.pam-retd.fr/api/v4/projects/75/repository/files/LICENSE.txt/raw?ref=v9.1.2",
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  },
+  {
+    "group": "telemac",
+    "kind": "file",
+    "target": "telemac/telemac-v9.1.2/scripts/desc_file.csv",
+    "url": "https://gitlab.pam-retd.fr/api/v4/projects/75/repository/files/scripts%2Fdesc_file.csv/raw?ref=v9.1.2",
+    "sha256": "c7da235ffcfafec3e39fba48ef5b558bb74d0fd0a6be36910ce509e8ca0dc293"
+  },
+  {
+    "group": "telemac",
+    "kind": "file",
+    "target": "telemac/telemac-v9.1.2/scripts/add_api_variable.sh",
+    "url": "https://gitlab.pam-retd.fr/api/v4/projects/75/repository/files/scripts%2Fadd_api_variable.sh/raw?ref=v9.1.2",
+    "sha256": "f1e4a69b5e75fc59f492b7b886cf2133a2ed44ef444dc93a3dbcb98416ee4c34"
+  },
+  {
+    "group": "telemac",
+    "kind": "file",
+    "target": "telemac/telemac-v9.1.2/scripts/submit_slurm.sh",
+    "url": "https://gitlab.pam-retd.fr/api/v4/projects/75/repository/files/scripts%2Fsubmit_slurm.sh/raw?ref=v9.1.2",
+    "sha256": "911fb6c5ae2573562000216375ac661737d7c6a5d0126dd1fb995c785ab4e7e1"
+  },
+  {
+    "group": "telemac",
+    "kind": "file",
+    "target": "telemac/matlab_reader/telemac.m",
+    "url": "https://raw.githubusercontent.com/Deltares/QUICKPLOT/e811a16a5557d16b233e7c840d39832db7fd0268/src/delft3d_matlab/private/telemac.m",
+    "sha256": "a6ae894106104a02205d5f41731d0a4abaecde18437d940ce53de1b55a677dbc"
+  },
+  {
+    "group": "quickplot",
+    "kind": "zip",
+    "target": "deltares/QUICKPLOT",
+    "url": "https://codeload.github.com/Deltares/QUICKPLOT/zip/e811a16a5557d16b233e7c840d39832db7fd0268",
+    "commit": "e811a16a5557d16b233e7c840d39832db7fd0268",
+    "origin_zip_sha256": "5b0b1ec3ce7175783b1a6f263886b33adba14a49d44f128549646a86e4b76aa7",
+    "files": 1220,
+    "unpacked_bytes": 78661073,
+    "strip_top": true,
+    "tree_sha256": "bc20f6b40203ac391d337033bfa00174a6f75928d05a3326a42241ee7f4767b8"
+  },
+  {
+    "group": "delft3d",
+    "kind": "zip",
+    "target": "deltares/Delft3D",
+    "url": "https://codeload.github.com/Deltares/Delft3D/zip/dff763c96ca19977abab06027db72bfec22b2fe8",
+    "commit": "dff763c96ca19977abab06027db72bfec22b2fe8",
+    "origin_zip_sha256": "a2569ed014a05275f40c81917161bdc89fdab1325ae40ea619dab7f9a0e02fc6",
+    "files": 16178,
+    "unpacked_bytes": 472405372,
+    "strip_top": true,
+    "tree_sha256": "9fed6752ff25783795a09673ced64c3e3ed6b11aa01c1330728d1f744e31387b"
+  }
+]

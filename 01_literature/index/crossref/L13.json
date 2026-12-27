@@ -1,0 +1,127 @@
+{
+  "source": "Crossref",
+  "checked_utc": "2026-12-27T14:27:13.457521+00:00",
+  "DOI": "10.1007/bf00619288",
+  "title": [
+    "The effect of membrane filtration on dissolved trace element concentrations"
+  ],
+  "author": [
+    {
+      "given": "Arthur J.",
+      "family": "Horowitz",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Ken R.",
+      "family": "Lum",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "John R.",
+      "family": "Garbarino",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Gwendy E. M.",
+      "family": "Hall",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Claire",
+      "family": "Lemieux",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Charles R.",
+      "family": "Demas",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "volume": "90",
+  "issue": "1-2",
+  "page": "281-294",
+  "article-number": null,
+  "container-title": [
+    "Water, Air, &amp; Soil Pollution"
+  ],
+  "publisher": "Springer Science and Business Media LLC",
+  "published-print": {
+    "date-parts": [
+      [
+        1996,
+        7
+      ]
+    ]
+  },
+  "published-online": {
+    "date-parts": [
+      [
+        1996,
+        7,
+        1
+      ]
+    ]
+  },
+  "published": {
+    "date-parts": [
+      [
+        1996,
+        7
+      ]
+    ]
+  },
+  "issued": {
+    "date-parts": [
+      [
+        1996,
+        7
+      ]
+    ]
+  },
+  "type": "journal-article",
+  "URL": "https://doi.org/10.1007/bf00619288",
+  "update-to": null,
+  "relation": {}
+}

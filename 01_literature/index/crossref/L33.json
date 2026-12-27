@@ -1,0 +1,93 @@
+{
+  "source": "Crossref",
+  "checked_utc": "2026-12-27T14:32:45.249105+00:00",
+  "DOI": "10.1007/s11368-016-1646-4",
+  "title": [
+    "Critical control of flooding and draining sequences on the environmental risk of Zn-contaminated riverbank sediments"
+  ],
+  "author": [
+    {
+      "given": "Sarah F.L.",
+      "family": "Lynch",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Lesley C.",
+      "family": "Batty",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Patrick",
+      "family": "Byrne",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "volume": "17",
+  "issue": "11",
+  "page": "2691-2707",
+  "article-number": null,
+  "container-title": [
+    "Journal of Soils and Sediments"
+  ],
+  "publisher": "Springer Science and Business Media LLC",
+  "published-print": {
+    "date-parts": [
+      [
+        2017,
+        11
+      ]
+    ]
+  },
+  "published-online": {
+    "date-parts": [
+      [
+        2017,
+        1,
+        13
+      ]
+    ]
+  },
+  "published": {
+    "date-parts": [
+      [
+        2017,
+        1,
+        13
+      ]
+    ]
+  },
+  "issued": {
+    "date-parts": [
+      [
+        2017,
+        1,
+        13
+      ]
+    ]
+  },
+  "type": "journal-article",
+  "URL": "https://doi.org/10.1007/s11368-016-1646-4",
+  "update-to": null,
+  "relation": {}
+}

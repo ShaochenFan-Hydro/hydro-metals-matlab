@@ -1,0 +1,204 @@
+{
+  "source": "Crossref",
+  "checked_utc": "2026-12-27T14:29:56.744544+00:00",
+  "DOI": "10.3390/jmse14232222",
+  "title": [
+    "Environmental Screening for Shore-Based Ocean Thermal Energy Conversion Site Selection: FVCOM Modeling of Copper Dispersion in the Xisha Sea"
+  ],
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0002-1587-4929",
+      "authenticated-orcid": false,
+      "given": "Fei",
+      "family": "Tian",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Sanya Institute of South China Sea Geology, Guangzhou Marine Geological Survey, Sanya 572025, China"
+        },
+        {
+          "name": "Academy of South China Sea Geological Science, China Geological Survey, Sanya 572025, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        },
+        {
+          "role": "conceptualization",
+          "vocabulary": "credit"
+        },
+        {
+          "role": "software",
+          "vocabulary": "credit"
+        },
+        {
+          "role": "investigation",
+          "vocabulary": "credit"
+        },
+        {
+          "role": "resources",
+          "vocabulary": "credit"
+        },
+        {
+          "role": "data-curation",
+          "vocabulary": "credit"
+        },
+        {
+          "role": "writing-original-draft",
+          "vocabulary": "credit"
+        },
+        {
+          "role": "writing-review-editing",
+          "vocabulary": "credit"
+        },
+        {
+          "role": "visualization",
+          "vocabulary": "credit"
+        },
+        {
+          "role": "supervision",
+          "vocabulary": "credit"
+        },
+        {
+          "role": "funding-acquisition",
+          "vocabulary": "credit"
+        }
+      ]
+    },
+    {
+      "given": "Chao",
+      "family": "Yang",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Sanya Institute of South China Sea Geology, Guangzhou Marine Geological Survey, Sanya 572025, China"
+        },
+        {
+          "name": "Academy of South China Sea Geological Science, China Geological Survey, Sanya 572025, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        },
+        {
+          "role": "conceptualization",
+          "vocabulary": "credit"
+        },
+        {
+          "role": "methodology",
+          "vocabulary": "credit"
+        },
+        {
+          "role": "resources",
+          "vocabulary": "credit"
+        },
+        {
+          "role": "data-curation",
+          "vocabulary": "credit"
+        },
+        {
+          "role": "writing-review-editing",
+          "vocabulary": "credit"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0002-2319-0639",
+      "authenticated-orcid": false,
+      "given": "Xuelin",
+      "family": "Li",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Sanya Institute of South China Sea Geology, Guangzhou Marine Geological Survey, Sanya 572025, China"
+        },
+        {
+          "name": "Academy of South China Sea Geological Science, China Geological Survey, Sanya 572025, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        },
+        {
+          "role": "formal-analysis",
+          "vocabulary": "credit"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0007-4347-0829",
+      "authenticated-orcid": false,
+      "given": "Ruxi",
+      "family": "Feng",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Sanya Institute of South China Sea Geology, Guangzhou Marine Geological Survey, Sanya 572025, China"
+        },
+        {
+          "name": "Academy of South China Sea Geological Science, China Geological Survey, Sanya 572025, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        },
+        {
+          "role": "project-administration",
+          "vocabulary": "credit"
+        },
+        {
+          "role": "validation",
+          "vocabulary": "credit"
+        }
+      ]
+    }
+  ],
+  "volume": "14",
+  "issue": "23",
+  "page": "2222",
+  "article-number": null,
+  "container-title": [
+    "Journal of Marine Science and Engineering"
+  ],
+  "publisher": "MDPI AG",
+  "published-print": null,
+  "published-online": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        23
+      ]
+    ]
+  },
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        23
+      ]
+    ]
+  },
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        23
+      ]
+    ]
+  },
+  "type": "journal-article",
+  "URL": "https://doi.org/10.3390/jmse14232222",
+  "update-to": null,
+  "relation": {}
+}

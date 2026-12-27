@@ -1,0 +1,83 @@
+{
+  "source": "Crossref",
+  "checked_utc": "2026-12-27T14:27:13.818353+00:00",
+  "DOI": "10.1016/s0304-4203(97)00031-5",
+  "title": [
+    "Modelling of pollutant behaviour in estuaries: Application to cadmium in the Loire estuary"
+  ],
+  "author": [
+    {
+      "given": "B.",
+      "family": "Thouvenin",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "J.L",
+      "family": "Gonzalez",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "B.",
+      "family": "Boutier",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    }
+  ],
+  "volume": "58",
+  "issue": "1-2",
+  "page": "147-161",
+  "article-number": null,
+  "container-title": [
+    "Marine Chemistry"
+  ],
+  "publisher": "Elsevier BV",
+  "published-print": {
+    "date-parts": [
+      [
+        1997,
+        10
+      ]
+    ]
+  },
+  "published-online": null,
+  "published": {
+    "date-parts": [
+      [
+        1997,
+        10
+      ]
+    ]
+  },
+  "issued": {
+    "date-parts": [
+      [
+        1997,
+        10
+      ]
+    ]
+  },
+  "type": "journal-article",
+  "URL": "https://doi.org/10.1016/s0304-4203(97)00031-5",
+  "update-to": null,
+  "relation": {}
+}

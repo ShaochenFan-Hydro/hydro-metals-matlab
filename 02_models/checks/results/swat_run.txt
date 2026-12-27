@@ -1,0 +1,49 @@
+                   SWAT+               
+             Revision 62.0.1  
+      Soil & Water Assessment Tool    
+GNU (13.2.0), 2026-10-19 22:53:29, Windows
+    Program reading . . . executing
+
+
+  Date of Sim  12/27/2026 Time  22:42: 4
+ reading from pet file                   Time  22:42: 4
+[...]
+  Original Simulation           12  26  1979 Yr    5 of    5 Time  22:42: 6
+  Original Simulation           12  27  1979 Yr    5 of    5 Time  22:42: 6
+  Original Simulation           12  28  1979 Yr    5 of    5 Time  22:42: 6
+  Original Simulation           12  29  1979 Yr    5 of    5 Time  22:42: 6
+  Original Simulation           12  30  1979 Yr    5 of    5 Time  22:42: 6
+  Original Simulation           12  31  1979 Yr    5 of    5 Time  22:42: 6
+
+ Execution successfully completed 
+
+  Date of Sim  12/27/2026 Time  22:42: 6
+
+ Execution successfully completed 
+
+{
+  "precip_mm": 960.3999999999995,
+  "surq_gen_mm": 9.477999999999998,
+  "surq_cont_mm": 9.481,
+  "sedyld_t_ha": 0.027000000000000003
+}
+time.sim: 
+day_start  yrc_start   day_end   yrc_end      step  
+       0      1975         0      1979         0  
+
+print.prt: 
+nyskip      day_start  yrc_start  day_end   yrc_end   interval  
+0           0               1975         0     1979         1         
+aa_int_cnt  
+0           
+csvout        use_obj_lbls  cdfout        
+n             y             n             
+crop_yld      mgtout        hydcon        fdcout        
+b             y             n             n             
+objects                  daily       monthly        yearly         avann
+hru_wb                       y             n             n             y  
+hru_nb               n             n             n             n
+hru_ls                       y             n             n             y  
+hru_pw               n             n             n             n
+hru_cb               n             n             n             n
+hru_cb_vars               n             n             n             n
