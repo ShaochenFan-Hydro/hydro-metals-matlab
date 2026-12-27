@@ -21,6 +21,6 @@ if arg.engines:
 execute('03_data/atlas/prepare.py')
 for name in ['observations','hongkong','sensitivity','transport','checks','figures']:
     execute('04_code/'+name+'.py')
-execute('04_code/report.py',*(['--pdf'] if arg.pdf else []))
+execute('11_study/run.py','--full',*(['--pdf'] if arg.pdf else []))
 print('Build complete. Report text contains frozen interpretations and must be reviewed after changing inputs.')
 

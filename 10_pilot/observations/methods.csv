@@ -1,0 +1,64 @@
+﻿site,period,code,unit,fraction,statistic,duration,method,method_name,lab,n
+12323800,2016-18,00061,ft3/s,,,,QSTGQ,"Discharge, stg-disch rating",U.S. Geological Survey-Water Resources Discipline,22
+12323800,2016-18,00061,ft3/s,,,,QSTGQ,"Discharge, stg-disch rating",,2
+12323800,2016-18,01040,ug/l,Dissolved,,,PLM10,"Elements, wf, cICP-MS","USGS-National Water Quality Lab, Denver, CO",24
+12323800,2016-18,01042,ug/l,Recoverable,,,PLM77,"Metals, wu, 2% corr, cICP-MS","USGS-National Water Quality Lab, Denver, CO",24
+12323800,2016-18,80154,mg/l,Suspended,,,SED16,Sediment conc from size analysis,"USGS-Sediment Analysis Laboratory, Helena, Montana",24
+12323800,2019-20,00060,ft3/s,,Mean,1 Day,,,,16
+12323800,2019-20,01040,ug/l,Dissolved,,,PLM10,"Elements, wf, cICP-MS","USGS-National Water Quality Lab, Denver, CO",16
+12323800,2019-20,01042,ug/l,Recoverable,,,PLM77,"Metals, wu, 2% corr, cICP-MS","USGS-National Water Quality Lab, Denver, CO",16
+12323800,2019-20,80154,mg/l,Suspended,,,SED16,Sediment conc from size analysis,"USGS-Sediment Analysis Laboratory, Helena, Montana",16
+12323800,2021-22,00060,ft3/s,,Mean,1 Day,,,U.S. Geological Survey-Water Resources Discipline,1
+12323800,2021-22,00060,ft3/s,,Mean,1 Day,,,,13
+12323800,2021-22,01040,ug/l,Dissolved,,,PLM10,"Elements, wf, cICP-MS","USGS-National Water Quality Lab, Denver, CO",15
+12323800,2021-22,01042,ug/l,Recoverable,,,PLM77,"Metals, wu, 2% corr, cICP-MS","USGS-National Water Quality Lab, Denver, CO",15
+12323800,2021-22,80154,mg/l,Suspended,,,SED16,Sediment conc from size analysis,"USGS-Sediment Analysis Laboratory, Helena, Montana",15
+12324200,2016-18,00061,ft3/s,,,,QSTGQ,"Discharge, stg-disch rating",U.S. Geological Survey-Water Resources Discipline,19
+12324200,2016-18,00061,ft3/s,,,,QSTGQ,"Discharge, stg-disch rating",,1
+12324200,2016-18,01040,ug/l,Dissolved,,,PLM10,"Elements, wf, cICP-MS","USGS-National Water Quality Lab, Denver, CO",20
+12324200,2016-18,01042,ug/l,Recoverable,,,PLM77,"Metals, wu, 2% corr, cICP-MS","USGS-National Water Quality Lab, Denver, CO",20
+12324200,2016-18,80154,mg/l,Suspended,,,SED16,Sediment conc from size analysis,"USGS-Sediment Analysis Laboratory, Helena, Montana",20
+12324200,2019-20,00061,ft3/s,,,,QSCMM,"Disch., meas., midsection",U.S. Geological Survey-Water Resources Discipline,1
+12324200,2019-20,00061,ft3/s,,,,QSLPQ,"Discharge, slope-disch rating",U.S. Geological Survey-Water Resources Discipline,1
+12324200,2019-20,00061,ft3/s,,,,QSTGQ,"Discharge, stg-disch rating",U.S. Geological Survey-Water Resources Discipline,6
+12324200,2019-20,00061,ft3/s,,,,QSTGQ,"Discharge, stg-disch rating",,8
+12324200,2019-20,00061,ft3/s,,,,,,U.S. Geological Survey-Water Resources Discipline,1
+12324200,2019-20,00061,ft3/s,,,,,,,1
+12324200,2019-20,01040,ug/l,Dissolved,,,PLM10,"Elements, wf, cICP-MS","USGS-National Water Quality Lab, Denver, CO",23
+12324200,2019-20,01042,ug/l,Recoverable,,,PLM77,"Metals, wu, 2% corr, cICP-MS","USGS-National Water Quality Lab, Denver, CO",23
+12324200,2019-20,80154,mg/l,Suspended,,,SED16,Sediment conc from size analysis,"USGS-Sediment Analysis Laboratory, Helena, Montana",23
+12324200,2021-22,00060,ft3/s,,Mean,1 Day,,,U.S. Geological Survey-Water Resources Discipline,1
+12324200,2021-22,00060,ft3/s,,Mean,1 Day,,,,1
+12324200,2021-22,01040,ug/l,Dissolved,,,PLM10,"Elements, wf, cICP-MS","USGS-National Water Quality Lab, Denver, CO",13
+12324200,2021-22,01042,ug/l,Recoverable,,,PLM77,"Metals, wu, 2% corr, cICP-MS","USGS-National Water Quality Lab, Denver, CO",13
+12324200,2021-22,80154,mg/l,Suspended,,,SED16,Sediment conc from size analysis,"USGS-Sediment Analysis Laboratory, Helena, Montana",13
+12324400,2016-18,00061,ft3/s,,,,QSTGQ,"Discharge, stg-disch rating",U.S. Geological Survey-Water Resources Discipline,20
+12324400,2016-18,00061,ft3/s,,,,QSTGQ,"Discharge, stg-disch rating",,1
+12324400,2016-18,01040,ug/l,Dissolved,,,PLM10,"Elements, wf, cICP-MS","USGS-National Water Quality Lab, Denver, CO",21
+12324400,2016-18,01042,ug/l,Recoverable,,,PLM77,"Metals, wu, 2% corr, cICP-MS","USGS-National Water Quality Lab, Denver, CO",21
+12324400,2016-18,80154,mg/l,Suspended,,,SED16,Sediment conc from size analysis,"USGS-Sediment Analysis Laboratory, Helena, Montana",21
+12324400,2019-20,00060,ft3/s,,Mean,1 Day,,,,26
+12324400,2019-20,01040,ug/l,Dissolved,,,PLM10,"Elements, wf, cICP-MS","USGS-National Water Quality Lab, Denver, CO",26
+12324400,2019-20,01042,ug/l,Recoverable,,,PLM77,"Metals, wu, 2% corr, cICP-MS","USGS-National Water Quality Lab, Denver, CO",26
+12324400,2019-20,80154,mg/l,Suspended,,,SED16,Sediment conc from size analysis,"USGS-Sediment Analysis Laboratory, Helena, Montana",26
+12324400,2021-22,00060,ft3/s,,Mean,1 Day,,,U.S. Geological Survey-Water Resources Discipline,1
+12324400,2021-22,00060,ft3/s,,Mean,1 Day,,,,12
+12324400,2021-22,01040,ug/l,Dissolved,,,PLM10,"Elements, wf, cICP-MS","USGS-National Water Quality Lab, Denver, CO",13
+12324400,2021-22,01042,ug/l,Recoverable,,,PLM77,"Metals, wu, 2% corr, cICP-MS","USGS-National Water Quality Lab, Denver, CO",13
+12324400,2021-22,80154,mg/l,Suspended,,,SED16,Sediment conc from size analysis,"USGS-Sediment Analysis Laboratory, Helena, Montana",13
+12340500,2016-18,00061,ft3/s,,,,QSTGQ,"Discharge, stg-disch rating",U.S. Geological Survey-Water Resources Discipline,14
+12340500,2016-18,01040,ug/l,Dissolved,,,PLM10,"Elements, wf, cICP-MS","USGS-National Water Quality Lab, Denver, CO",14
+12340500,2016-18,01042,ug/l,Recoverable,,,PLM77,"Metals, wu, 2% corr, cICP-MS","USGS-National Water Quality Lab, Denver, CO",14
+12340500,2016-18,80154,mg/l,Suspended,,,SED16,Sediment conc from size analysis,"USGS-Sediment Analysis Laboratory, Helena, Montana",14
+12340500,2019-20,00061,ft3/s,,,,QSCMM,"Disch., meas., midsection",U.S. Geological Survey-Water Resources Discipline,1
+12340500,2019-20,00061,ft3/s,,,,QSLPQ,"Discharge, slope-disch rating",U.S. Geological Survey-Water Resources Discipline,1
+12340500,2019-20,00061,ft3/s,,,,QSTGQ,"Discharge, stg-disch rating",U.S. Geological Survey-Water Resources Discipline,6
+12340500,2019-20,00061,ft3/s,,,,QSTGQ,"Discharge, stg-disch rating",,6
+12340500,2019-20,01040,ug/l,Dissolved,,,PLM10,"Elements, wf, cICP-MS","USGS-National Water Quality Lab, Denver, CO",14
+12340500,2019-20,01042,ug/l,Recoverable,,,PLM77,"Metals, wu, 2% corr, cICP-MS","USGS-National Water Quality Lab, Denver, CO",14
+12340500,2019-20,80154,mg/l,Suspended,,,SED16,Sediment conc from size analysis,"USGS-Sediment Analysis Laboratory, Helena, Montana",14
+12340500,2021-22,00060,ft3/s,,Mean,1 Day,QSTGQ,"Discharge, stg-disch rating",,6
+12340500,2021-22,00060,ft3/s,,Mean,1 Day,,,U.S. Geological Survey-Water Resources Discipline,1
+12340500,2021-22,01040,ug/l,Dissolved,,,PLM10,"Elements, wf, cICP-MS","USGS-National Water Quality Lab, Denver, CO",13
+12340500,2021-22,01042,ug/l,Recoverable,,,PLM77,"Metals, wu, 2% corr, cICP-MS","USGS-National Water Quality Lab, Denver, CO",13
+12340500,2021-22,80154,mg/l,Suspended,,,SED16,Sediment conc from size analysis,"USGS-Sediment Analysis Laboratory, Helena, Montana",13

@@ -1,0 +1,40 @@
+id,Station_ID,Date,Time,Time_Zone,Sample_Type,RC_Copper_wu,RC_Copper_wf,Copper_wu,Copper_wf,Suspended_Sediment_Concentration,keep
+FY24_line_110,12323800,10/11/2023,12:00,MDT,Environmental,,,3.8,2.6,2,True
+FY24_line_111,12323800,11/2/2023,11:55,MDT,Field Blank,<,<,0.4,0.4,,False
+FY24_line_112,12323800,11/2/2023,12:00,MDT,Environmental,,,3.8,2.2,4,True
+FY24_line_113,12323800,3/20/2024,13:45,MDT,Environmental,,,15.1,3.2,12,True
+FY24_line_114,12323800,4/17/2024,9:15,MDT,Environmental,,,7.2,2.8,5,True
+FY24_line_115,12323800,5/8/2024,12:00,MDT,Environmental,,,4.8,1.9,3,True
+FY24_line_116,12323800,5/22/2024,11:45,MDT,Environmental,,,6,2.3,4,True
+FY24_line_117,12323800,6/12/2024,11:45,MDT,Environmental,,,11.3,2.7,10,True
+FY24_line_118,12323800,7/24/2024,13:00,MDT,Environmental,,,6.5,2.4,4,True
+FY24_line_119,12323800,7/24/2024,13:05,MDT,Field Replicate,,,6.4,2.4,4,False
+FY24_line_138,12324200,10/11/2023,13:15,MDT,Environmental,,,10.3,5.3,4,True
+FY24_line_139,12324200,11/2/2023,14:00,MDT,Environmental,,,15.3,3.7,11,True
+FY24_line_140,12324200,11/2/2023,14:05,MDT,Field Replicate,,,15.8,3.8,10,False
+FY24_line_141,12324200,11/2/2023,14:10,MDT,Laboratory Replicate,,,16.2,3.8,,False
+FY24_line_142,12324200,3/20/2024,15:45,MDT,Environmental,,,34.1,6.5,25,True
+FY24_line_143,12324200,4/17/2024,10:00,MDT,Environmental,,,24.6,5.8,15,True
+FY24_line_144,12324200,5/8/2024,13:00,MDT,Environmental,,,11.4,3.1,6,True
+FY24_line_145,12324200,5/22/2024,13:25,MDT,Field Blank,,,0.5,0.63,,False
+FY24_line_146,12324200,5/22/2024,13:30,MDT,Environmental,,,10.2,4.7,4,True
+FY24_line_147,12324200,6/12/2024,12:45,MDT,Environmental,,,22.3,6,12,True
+FY24_line_148,12324200,7/24/2024,14:30,MDT,Environmental,,,11.1,5.1,3,True
+FY24_line_149,12324400,10/11/2023,14:30,MDT,Environmental,,,14.2,5.8,7,True
+FY24_line_150,12324400,11/2/2023,15:45,MDT,Environmental,,,21.8,4.2,15,True
+FY24_line_151,12324400,3/20/2024,17:15,MDT,Environmental,,,39.3,7.7,27,True
+FY24_line_152,12324400,4/17/2024,11:15,MDT,Environmental,,,35.3,7.1,22,True
+FY24_line_153,12324400,5/8/2024,14:10,MDT,Field Blank,<,<,0.4,0.4,,False
+FY24_line_154,12324400,5/8/2024,14:15,MDT,Environmental,,,13.5,5.1,9,True
+FY24_line_155,12324400,5/22/2024,15:45,MDT,Environmental,,,12.4,5.6,4,True
+FY24_line_156,12324400,6/12/2024,15:00,MDT,Environmental,,,23.9,9.2,11,True
+FY24_line_157,12324400,7/24/2024,15:45,MDT,Environmental,,,9.3,5.3,4,True
+FY24_line_194,12340500,10/12/2023,8:45,MDT,Environmental,,,5.1,1.7,6,True
+FY24_line_195,12340500,11/3/2023,9:00,MDT,Environmental,,,5.5,1.4,4,True
+FY24_line_196,12340500,3/21/2024,8:45,MDT,Environmental,,,11.6,3,21,True
+FY24_line_197,12340500,4/18/2024,8:30,MDT,Environmental,,,7.5,1.6,18,True
+FY24_line_198,12340500,5/9/2024,8:15,MDT,Environmental,,,3.5,1.2,5,True
+FY24_line_199,12340500,5/23/2024,9:00,MDT,Environmental,,,3.4,1.1,10,True
+FY24_line_200,12340500,6/13/2024,8:30,MDT,Environmental,,,5.2,1.7,12,True
+FY24_line_201,12340500,7/25/2024,9:00,MDT,Environmental,,,3.6,1.9,7,True
+FY24_line_202,12340500,7/25/2024,9:02,MDT,Laboratory Spike,,,8.2,6.7,,False

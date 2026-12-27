@@ -1,0 +1,6 @@
+﻿id,date,time,zone,Q_day_cfs,Q_inst_cfs,U,F,SSC,site,wy,condition,collection,name,Q_day_m3s,Q_inst_m3s,U_lt_F
+nwismt.01.02000300,2020-04-21,12:30:00,MDT,,,24.1,4.7,16.0,12324200,2020,"Stable, normal stage",Equal width increment (ewi),Deer Lodge,,,False
+nwismt.01.02000391,2020-05-01,10:30:00,MDT,,,193.0,9.0,150.0,12324200,2020,"Stable, normal stage",Equal width increment (ewi),Deer Lodge,,,False
+nwismt.01.02000392,2020-05-01,14:50:00,MDT,,,194.0,7.7,158.0,12324200,2020,"Stable, normal stage",Equal width increment (ewi),Deer Lodge,,,False
+nwismt.01.02000396,2020-05-02,10:30:00,MDT,,,103.0,7.4,87.0,12324200,2020,"Stable, normal stage",USGS,Deer Lodge,,,False
+nwismt.01.02000397,2020-05-20,10:50:00,MDT,,,351.0,23.8,336.0,12324200,2020,"Stable, normal stage",USGS,Deer Lodge,,,False

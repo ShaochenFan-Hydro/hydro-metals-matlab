@@ -1,44 +1,47 @@
-# 从降雨径流到重金属迁移
+# 浊度与实测悬沙估算河流铜浓度的跨年表现
 
-[下载整个分享版 ZIP](https://github.com/ShaochenFan-Hydro/hydro-metals-matlab/releases/download/v1.0.0/hydro-metals-matlab-v1.0.0.zip) · [阅读 25 页报告](06_report/report.pdf) · [MATLAB 入门](08_matlab/README.md) · [获取模型](08_matlab/RESTORE.md)
+美国克拉克福克河上游两站的配对检验与误差分解 · 研究稿 v2.0
 
-本项目用河流和河口实测资料研究一个问题。流量已经给定时，增加悬沙观测能在多大程度上改善铜浓度估计？报告区分了现场测量、文献证据、数值试验和下一阶段待检验的假设。
+[阅读论文 PDF](06_report/report.pdf) · [整包下载 ZIP](https://github.com/ShaochenFan-Hydro/hydro-metals-matlab/releases/download/v2.0.0/hydro-metals-matlab-v2.0.0.zip) · [可编辑正文](06_report/report_source.txt) · [图表与数据索引](11_study/README.md) · [MATLAB](08_matlab/README.md)
 
-## 下载后先做什么
+历史浊度公式用于后续水年时，误差最先出现在哪一步？我们用美国地质调查局（USGS）的水样和固定站记录，在相同采样时刻比较两种铜浓度模型，再用[原发表公式](https://pubs.usgs.gov/publication/sir20235021/full)追踪浊度、悬沙与全水样铜之间的估算偏差。
 
-1. 用收到邀请的 GitHub 账号接受邀请，登录后下载 ZIP 并解压。建议放在较短的目录下，例如 Windows 的 `C:\hydro`。
-2. 阅读 [PDF](06_report/report.pdf) 或解压后打开 [离线 HTML](06_report/report.html)。第 5–10 页介绍模型和方程，第 12–15 页给出实测分析，第 16–19 页是可复核的计算试验。
-3. 在 MATLAB 中将当前文件夹切到 `08_matlab`，输入 `start_here`。这一步只读取已有数据，无需下载其他模型。可再输入 `fvcom_river_demo` 生成河流边界文件。这两个入口尚未通过 MATLAB 实机运行验证。
-4. 如需 SWAT-HM 镉示例，在项目根目录下的 PowerShell 运行 `python 08_matlab/fetch_models.py swat-hm`。其他模型见[按需下载](08_matlab/RESTORE.md)。下载工具不执行第三方软件。
+## 同一批水样上的结果
 
-## 项目内容
+在 Deer Lodge 和 Garrison 分站拟合，2019–2020 水年合计 37 组训练样本。下表为 2022–2024 水年 21 个采样日的结果。2021 水年没有满足配对条件的同期浊度记录。
 
-| 目录 | 主要内容 |
-| --- | --- |
-| [01_literature](01_literature/README.md) | [35 条核心文献](01_literature/evidence.md)、[书目](01_literature/references.bib)和[原站全文入口](01_literature/fulltext/manifest.csv) |
-| [02_models](02_models/README.md) | [原始版本及哈希](02_models/sources.lock.json)、SWAT+ 和 IPhreeqc 测试、TELEMAC 官方参考解检查及[测试结果](02_models/checks/results/) |
-| [03_data](03_data/) | [美国 Clark Fork 的铜、流量与悬沙](03_data/clark/README.md)及[香港河流、珠江口与扩展数据来源](03_data/atlas/README.md) |
-| [04_code](04_code/) | [离线复算](04_code/run_all.py)、数据筛选、留出期验证、[一维水沙与铜收支](04_code/transport.py)、制图与报告生成 |
-| [05_results](05_results/README.md) | [美国配对样本](05_results/us_pairs.csv)、[香港站点比较](05_results/hk_sites.csv)及[数值收支](05_results/transport_check.csv) |
-| [06_report](06_report/) | [可编辑正文](06_report/report_source.txt)、HTML 和 PDF |
-| [07_audit](07_audit/README.md) | [30 项数值检查](07_audit/checks.json)、[文件校验清单](07_audit/manifest.csv)及证据限制 |
-| [08_matlab](08_matlab/README.md) | 三个 MATLAB 入口、作者脚本节选、[10 组工具和模型的版本清单](08_matlab/models.lock.json)与下载程序 |
+| 测试水年 | 水样数 | 浊度模型 MAE（µg/L） | 实测悬沙模型 MAE（µg/L） | 实测悬沙模型误差较小 |
+| --- | ---: | ---: | ---: | ---: |
+| 2022 | 11 | 16.02 | 5.68 | 6 |
+| 2023 | 12 | 44.59 | 15.23 | 9 |
+| 2024 | 12 | 6.83 | 3.23 | 9 |
+| **合计** | **35** | **22.67** | **8.11** | **24** |
 
-## Python 复算
+![实测全水样铜与两类模型的估计值，以及各站各水年的平均绝对误差](11_study/figures/fig1_pairs.png)
 
-解压后在项目根目录执行。参考环境为 Windows x64 和 Python 3.10。已装依赖时，默认复算不需联网。建议先校验分发文件，再运行复算。复算会更新派生表、图和 HTML。
+**每次采样的收益差别很大。** 按未舍入值计算，平均绝对误差（MAE）相差 14.55 µg/L，逐样差值中位数仅为 3.67 µg/L。2023 水年占三年累计误差净差的 69.2%。删去 2022 年 6 月 8–9 日一轮采样后，当年的误差排序反转。[配对结果及删年检验](11_study/inference/README.md)
+
+**偏差在估算悬沙时已出现。** 用原发表公式检查 2023 年 4–6 月的 7 组样本，浊度估算的悬沙和铜均低于实测值。这一时段仅覆盖 4 个采样日。粒径和仪器对照仍无法确定物理成因，结果也不足以估算全年铜负荷误差。[逐项分解](11_study/results/transfer_summary.csv) · [细粒与仪器核查](11_study/diagnosis/README.md)
+
+## 资料与复算
+
+- [研究稿及离线 HTML](06_report/report.html)配有中英文摘要、3 幅图、5 张表和[12 条参考文献](11_study/evidence/README.md)。下载后可直接打开。
+- [四站资料](10_pilot/sensors/README.md)含 276 组铜与悬沙观测。114 组用于后续水年流量对照，其中 35 组符合两站浊度主检验条件。另附[过程模型试验](10_pilot/README.md)，用于考察参数敏感性，未经河段实测率定。
+- [结果索引](05_results/README.md)和[复查记录](07_audit/README.md)区分当前研究和[早期背景报告](06_report/background_v1/report.pdf)。旧筛选表仍用于重建历史样本。
+
+先在项目根目录校验交付文件，再安装依赖并复算。参考环境为 Windows x64、Python 3.10。安装依赖后可离线运行。
 
 ~~~powershell
 python -B 04_code/manifest.py
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe -B -X utf8 04_code/run_all.py
+.\.venv\Scripts\python.exe -B -X utf8 11_study/run.py
 ~~~
 
-默认复算使用随附的三组外部模型测试摘要。如需重做外部引擎测试，在上面的环境中先执行 `python 02_models/verify_sources.py --fetch`，再用 `python -B -X utf8 04_code/run_all.py --engines`。这一步使用 Windows x64、Python 3.10 和第三方二进制程序。生成 PDF 可加 `--pdf`，需本地 Chrome 或 Edge。研究解释和断言阈值基于当前数据版本，换数据后要重新审查。
+默认从冻结的配对数据生成分析表、图片和 HTML。加 `--full` 可从归档资料重建配对及补充分析。加 `--pdf` 使用本机 Chrome、Chromium 或 Edge 打印论文。若需同时重做早期背景计算，可运行 `python -B -X utf8 04_code/run_all.py`。更换数据后需重新核读正文与断言。
 
-## 分享范围和出处
+在 MATLAB 中进入 `08_matlab` 后运行 `stats = start_here();` 即可查看样本和误差。此入口仅经静态检查。[第三方模型获取说明](08_matlab/RESTORE.md)列出另行下载和许可要求。FVCOM 主程序按[上游协议](https://github.com/FVCOM-GitHub/FVCOM/blob/3f27afed537de0eb2ab15feb5479eb8789cfd1dc/LICENSE.md)单独获取。
 
-分享版保留科研分析与可分享输入。第 16 页使用明确标注的合成边界示例。第三方论文全文通过原站获取，大型模型源码、可执行程序和库按固定版本下载。FVCOM 主程序要求每位接收人阅读并接受[上游协议](https://github.com/FVCOM-GitHub/FVCOM/blob/3f27afed537de0eb2ab15feb5479eb8789cfd1dc/LICENSE.md)，默认跳过该主程序。
+## 来源与使用范围
 
-香港原始资料来自香港特别行政区政府环境保护署、香港天文台、DATA.GOV.HK 及 CSDI，原权利归政府及相关机构。美国数据和珠江口表格的来源、使用条件与处理方式详见 03_data 下的分区说明。引文、数据与第三方代码分别遵循各自权利说明。请勿将演示输出用作现场风险评价或率定结果。
+[美国水样和传感器来源](10_pilot/sensors/sources.json)及[历史资料](03_data/clark/README.md)保留原始出处。历史与年度全水样铜消解步骤的一致性尚待确认。背景资料中的香港数据来自香港特别行政区政府环境保护署、香港天文台、DATA.GOV.HK 及 CSDI，原权利归政府及相关机构。文献、数据与第三方代码遵循各自权利说明。

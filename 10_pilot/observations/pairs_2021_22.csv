@@ -1,0 +1,55 @@
+﻿id,date,time,zone,Q_day_cfs,Q_inst_cfs,U,F,SSC,site,wy,condition,collection,name,Q_day_m3s,Q_inst_m3s,U_lt_F
+nwismt.01.02100010,2020-10-14,12:45:00,MDT,132.0,,3.6,1.8,1.0,12323800,2021,"Stable, normal stage",Equal width increment (ewi),Galen,3.737823750144,,False
+nwismt.01.02100063,2021-03-23,11:55:00,MDT,174.0,,6.7,2.6,4.0,12323800,2021,"Stable, normal stage",Equal width increment (ewi),Galen,4.9271313070080005,,False
+nwismt.01.02100095,2021-04-13,12:45:00,MDT,158.0,,7.5,1.4,5.0,12323800,2021,"Stable, normal stage",Equal width increment (ewi),Galen,4.474061761536,,False
+nwismt.01.02100122,2021-05-05,12:00:00,MDT,,,8.8,2.2,9.0,12323800,2021,"Stable, normal stage",Equal width increment (ewi),Galen,,,False
+nwismt.01.02100261,2021-05-18,13:30:00,MDT,258.0,,35.3,2.7,41.0,12323800,2021,"Stable, high stage",Equal width increment (ewi),Galen,7.305746420736,,False
+nwismt.01.02100285,2021-06-08,12:30:00,MDT,296.0,,14.1,2.6,12.0,12323800,2021,"Stable, high stage",Equal width increment (ewi),Galen,8.381786591232,,False
+nwismt.01.02100350,2021-07-13,12:00:00,MDT,79.0,,3.9,2.5,1.0,12323800,2021,"Stable, normal stage",Equal width increment (ewi),Galen,2.237030880768,,False
+nwismt.01.02200061,2021-10-13,13:45:00,MST,115.0,,5.1,1.4,4.0,12323800,2022,"Stable, normal stage",Equal width increment (ewi),Galen,3.25643735808,,False
+nwismt.01.02200099,2022-03-23,11:45:00,MDT,100.0,,5.6,2.9,3.0,12323800,2022,"Stable, normal stage",Equal width increment (ewi),Galen,2.8316846592,,False
+nwismt.01.02200133,2022-04-19,12:30:00,MDT,104.0,,6.9,2.0,5.0,12323800,2022,"Stable, normal stage",Equal width increment (ewi),Galen,2.9449520455680003,,False
+nwismt.01.02200156,2022-05-04,11:15:00,MDT,70.0,,6.5,2.4,5.0,12323800,2022,"Stable, normal stage",Equal width increment (ewi),Galen,1.98217926144,,False
+nwismt.01.02200195,2022-05-25,11:45:00,MDT,93.0,,6.4,2.6,4.0,12323800,2022,"Stable, normal stage",Equal width increment (ewi),Galen,2.633466733056,,False
+nwismt.01.02200257,2022-06-08,11:30:00,MDT,400.0,,14.4,3.2,18.0,12323800,2022,"Stable, high stage",Equal width increment (ewi),Galen,11.3267386368,,False
+nwismt.01.02200310,2022-07-13,12:30:00,MDT,152.0,,4.3,2.4,3.0,12323800,2022,"Stable, normal stage",Equal width increment (ewi),Galen,4.304160681984,,False
+nwismt.01.02200371,2022-08-17,13:30:00,MDT,42.0,,4.4,2.7,1.0,12323800,2022,"Stable, normal stage",Equal width increment (ewi),Galen,1.1893075568640001,,False
+nwismt.01.02100009,2020-10-14,13:55:00,MDT,,,22.3,4.2,8.0,12324200,2021,"Stable, normal stage",Equal width increment (ewi),Deer Lodge,,,False
+nwismt.01.02100062,2021-03-23,13:15:00,MDT,,,20.3,4.4,14.0,12324200,2021,"Stable, normal stage",Equal width increment (ewi),Deer Lodge,,,False
+nwismt.01.02100094,2021-04-13,14:05:00,MDT,,,24.7,3.8,15.0,12324200,2021,"Stable, normal stage",Equal width increment (ewi),Deer Lodge,,,False
+nwismt.01.02100260,2021-05-18,14:45:00,MDT,,,26.4,5.9,15.0,12324200,2021,"Stable, high stage",Equal width increment (ewi),Deer Lodge,,,False
+nwismt.01.02100284,2021-06-08,13:00:00,MDT,,,54.0,6.1,37.0,12324200,2021,"Stable, high stage",Equal width increment (ewi),Deer Lodge,,,False
+nwismt.01.02100349,2021-07-13,13:15:00,MDT,,,10.9,6.6,20.0,12324200,2021,"Stable, normal stage",Equal width increment (ewi),Deer Lodge,,,False
+nwismt.01.02200062,2021-10-13,15:00:00,MST,218.0,,29.6,3.4,9.0,12324200,2022,"Stable, normal stage",Equal width increment (ewi),Deer Lodge,6.173072557056,,False
+nwismt.01.02200102,2022-03-23,13:45:00,MDT,,,24.4,6.1,15.0,12324200,2022,"Stable, normal stage",Equal width increment (ewi),Deer Lodge,,,False
+nwismt.01.02200134,2022-04-19,13:45:00,MDT,,,24.1,4.9,18.0,12324200,2022,"Stable, normal stage",Equal width increment (ewi),Deer Lodge,,,False
+nwismt.01.02200198,2022-05-25,13:30:00,MDT,,,11.6,7.0,10.0,12324200,2022,"Stable, normal stage",Equal width increment (ewi),Deer Lodge,,,False
+nwismt.01.02200260,2022-06-08,12:45:00,MDT,,,92.4,6.6,70.0,12324200,2022,"Stable, high stage",Equal width increment (ewi),Deer Lodge,,,False
+nwismt.01.02200313,2022-07-13,14:00:00,MDT,,,12.4,6.9,4.0,12324200,2022,"Stable, normal stage",Equal width increment (ewi),Deer Lodge,,,False
+nwismt.01.02200374,2022-08-17,14:45:00,MDT,49.0,,8.3,7.2,3.0,12324200,2022,"Stable, normal stage",Equal width increment (ewi),Deer Lodge,1.387525483008,,False
+nwismt.01.02100008,2020-10-14,14:45:00,MDT,289.0,,13.6,4.5,7.0,12324400,2021,"Stable, normal stage",Equal width increment (ewi),Garrison,8.183568665088,,False
+nwismt.01.02100093,2021-04-13,15:00:00,MDT,291.0,,28.2,4.2,19.0,12324400,2021,"Stable, normal stage",Equal width increment (ewi),Garrison,8.240202358272,,False
+nwismt.01.02100120,2021-05-05,14:00:00,MDT,325.0,,34.9,5.3,22.0,12324400,2021,"Stable, normal stage",Equal width increment (ewi),Garrison,9.2029751424,,False
+nwismt.01.02100259,2021-05-18,15:30:00,MDT,233.0,,23.4,6.4,11.0,12324400,2021,"Stable, normal stage",Equal width increment (ewi),Garrison,6.597825255936,,False
+nwismt.01.02100283,2021-06-08,13:45:00,MDT,364.0,,76.3,8.2,44.0,12324400,2021,"Stable, high stage",Equal width increment (ewi),Garrison,10.307332159488,,False
+nwismt.01.02100348,2021-07-13,14:15:00,MDT,86.0,,13.8,7.2,15.0,12324400,2021,"Stable, normal stage",Equal width increment (ewi),Garrison,2.435248806912,,False
+nwismt.01.02200063,2021-10-13,16:00:00,MST,184.0,,7.9,3.9,14.0,12324400,2022,"Stable, normal stage",Equal width increment (ewi),Garrison,5.210299772928,,False
+nwismt.01.02200135,2022-04-19,14:45:00,MDT,215.0,,29.8,5.8,19.0,12324400,2022,"Stable, normal stage",Equal width increment (ewi),Garrison,6.08812201728,,False
+nwismt.01.02200159,2022-05-04,13:30:00,MDT,188.0,,14.7,7.3,16.0,12324400,2022,"Stable, normal stage",Equal width increment (ewi),Garrison,5.323567159296,,False
+nwismt.01.02200199,2022-05-25,14:15:00,MDT,144.0,,12.8,8.2,13.0,12324400,2022,"Stable, normal stage",Equal width increment (ewi),Garrison,4.077625909248,,False
+nwismt.01.02200263,2022-06-09,13:45:00,MDT,452.0,,98.9,7.3,67.0,12324400,2022,"Stable, high stage",Equal width increment (ewi),Garrison,12.799214659584,,False
+nwismt.01.02200314,2022-07-13,15:00:00,MDT,224.0,,16.5,8.1,6.0,12324400,2022,"Stable, normal stage",Equal width increment (ewi),Garrison,6.342973636608,,False
+nwismt.01.02200375,2022-08-17,15:45:00,MDT,74.0,,8.8,7.7,2.0,12324400,2022,"Stable, normal stage",Equal width increment (ewi),Garrison,2.095446647808,,False
+nwismt.01.02100007,2020-10-15,09:45:00,MDT,,,7.3,1.6,12.0,12340500,2021,"Stable, normal stage",Equal width increment (ewi),Missoula,,,False
+nwismt.01.02100060,2021-03-24,10:15:00,MDT,,,10.4,9.8,21.0,12340500,2021,"Stable, normal stage",Equal discharge increment (edi),Missoula,,,False
+nwismt.01.02100092,2021-04-14,09:50:00,MDT,,,5.0,1.5,11.0,12340500,2021,"Stable, normal stage",Equal discharge increment (edi),Missoula,,,False
+nwismt.01.02100119,2021-05-06,10:30:00,MDT,,,7.4,1.6,31.0,12340500,2021,Rising stage,Equal discharge increment (edi),Missoula,,,False
+nwismt.01.02100258,2021-05-19,10:00:00,MDT,,,8.1,1.5,50.0,12340500,2021,"Stable, high stage",Equal discharge increment (edi),Missoula,,,False
+nwismt.01.02100347,2021-07-14,09:45:00,MDT,,,2.2,1.5,2.0,12340500,2021,"Stable, normal stage",Equal width increment (ewi),Missoula,,,False
+nwismt.01.02200017,2021-10-14,08:15:00,MST,1380.0,,4.1,1.2,5.0,12340500,2022,"Stable, normal stage",Equal width increment (ewi),Missoula,39.07724829696,,False
+nwismt.01.02200107,2022-03-24,08:00:00,MDT,2300.0,,5.8,1.7,12.0,12340500,2022,"Stable, normal stage",Equal width increment (ewi),Missoula,65.1287471616,,False
+nwismt.01.02200140,2022-04-20,08:45:00,MDT,2400.0,,3.2,1.3,3.0,12340500,2022,"Stable, normal stage",Equal discharge increment (edi),Missoula,67.9604318208,,False
+nwismt.01.02200163,2022-05-05,07:45:00,MDT,4280.0,,7.6,1.5,53.0,12340500,2022,"Stable, normal stage",Equal discharge increment (edi),Missoula,121.19610341376,,False
+nwismt.01.02200204,2022-05-26,08:15:00,MDT,5390.0,,2.6,1.2,11.0,12340500,2022,"Stable, normal stage",Equal discharge increment (edi),Missoula,152.62780313088,,False
+nwismt.01.02200319,2022-07-14,08:50:00,MDT,3590.0,,3.6,1.6,8.0,12340500,2022,"Stable, normal stage",Equal width increment (ewi),Missoula,101.65747926528,,False
+nwismt.01.02200380,2022-08-18,08:45:00,MDT,1150.0,,2.8,1.2,4.0,12340500,2022,"Stable, normal stage",Multiple verticals,Missoula,32.5643735808,,False

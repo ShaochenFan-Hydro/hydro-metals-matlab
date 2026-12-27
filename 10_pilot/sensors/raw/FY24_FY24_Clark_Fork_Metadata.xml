@@ -1,0 +1,1590 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<metadata>
+  <idinfo>
+    <citation>
+      <citeinfo>
+        <origin>Lindsey R. King</origin>
+        <pubdate>20260722</pubdate>
+        <title>Water-quality data for the Clark Fork and tributaries in the upper Clark Fork Basin, Montana, October 2023-September 2024</title>
+        <geoform>Comma Separated Values (CSV) file</geoform>
+        <onlink>https://doi.org/10.5066/P13G4VJY</onlink>
+      </citeinfo>
+    </citation>
+    <descript>
+      <abstract>Water was sampled in streams from Butte to near Missoula, Montana, as part of a long-term monitoring program in the upper Clark Fork Basin. The sampling program was completed by the U.S. Geological Survey (USGS), in cooperation with the U.S. Environmental Protection Agency, to characterize aquatic resources in the upper Clark Fork Basin and monitor trace elements associated with historical mining and smelting activities. Sampling sites were on the Clark Fork and a subset of its tributaries. Water samples were collected periodically at 22 sites from October 1, 2023, through September 30, 2024.
+
+Water-quality data included onsite stream properties and laboratory determination of concentrations of major ions, dissolved organic carbon, nitrogen (nitrate plus nitrite), ammonia, trace elements, and suspended sediment concentrations in stream water samples.</abstract>
+      <purpose>The purpose of this data release is to characterize aquatic resources in the upper Clark Fork Basin, with emphasis on trace elements associated with historic mining and smelting activities.</purpose>
+    </descript>
+    <timeperd>
+      <timeinfo>
+        <rngdates>
+          <begdate>20231001</begdate>
+          <enddate>20240930</enddate>
+        </rngdates>
+      </timeinfo>
+      <current>Publication Date</current>
+    </timeperd>
+    <status>
+      <progress>Complete</progress>
+      <update>None</update>
+    </status>
+    <spdom>
+      <bounding>
+        <westbc>-114.3347</westbc>
+        <eastbc>-112.0000</eastbc>
+        <northbc>47.0000</northbc>
+        <southbc>45.7254</southbc>
+      </bounding>
+      <descgeog>Data were collected in the upper Clark Fork Basin, Montana.</descgeog>
+    </spdom>
+    <keywords>
+      <theme>
+        <themekt>None</themekt>
+        <themekey>Suspended sediment</themekey>
+        <themekey>Trace elements</themekey>
+        <themekey>Clark Fork River</themekey>
+      </theme>
+      <theme>
+        <themekt>USGS Thesaurus</themekt>
+        <themekey>Water quality</themekey>
+      </theme>
+      <theme>
+        <themekt>USGS Metadata Identifier</themekt>
+        <themekey>USGS:693b3f60d4be0227fbb5a07b</themekey>
+      </theme>
+      <place>
+        <placekt>Common geographic names</placekt>
+        <placekey>United States</placekey>
+        <placekey>Montana</placekey>
+        <placekey>Clark Fork</placekey>
+      </place>
+    </keywords>
+    <accconst>None. Please see 'Distribution Information' for details.</accconst>
+    <useconst>None. Users are advised to read the dataset's metadata thoroughly to understand appropriate use and data limitations.</useconst>
+    <ptcontac>
+      <cntinfo>
+        <cntperp>
+          <cntper>Lindsey R. King</cntper>
+          <cntorg>U.S. Geological Survey, Wyoming-Montana Water Science Center</cntorg>
+        </cntperp>
+        <cntpos>Hydrologist</cntpos>
+        <cntaddr>
+          <addrtype>mailing and physical</addrtype>
+          <address>3162 Bozeman Ave</address>
+          <city>Helena</city>
+          <state>MT</state>
+          <postal>59601</postal>
+          <country>United States of America</country>
+        </cntaddr>
+        <cntvoice>(406) 465-7021</cntvoice>
+        <cntemail>lrking@usgs.gov</cntemail>
+      </cntinfo>
+    </ptcontac>
+    <datacred>This dataset was collected by the U.S. Geological Survey in cooperation with U.S. Environmental Protection Agency.</datacred>
+  </idinfo>
+  <dataqual>
+    <attracc>
+      <attraccr>All environmental and laboratory quality assurance and quality control (QA/QC) data were broadly checked for accuracy. Field and laboratory QC samples and analyses were conducted for water-quality samples to assess variability in sample processing and preservation methods, analytical methods, and cleaning procedures. Any water-quality result outliers were reviewed and either qualified appropriately or rejected after review and comparison with historical data.</attraccr>
+    </attracc>
+    <logic>No formal logical accuracy tests were conducted, but data were checked for consistency and numerical errors.</logic>
+    <complete>The dataset is considered complete for the information presented, as described in the abstract. Unfiltered and filtered cadmium results are currently in review and are not ready for publishing. Users are advised to read the rest of the metadata record carefully for additional details.</complete>
+    <posacc>
+      <horizpa>
+        <horizpar>No formal positional accuracy tests were conducted.</horizpar>
+      </horizpa>
+      <vertacc>
+        <vertaccr>No formal positional accuracy tests were conducted.</vertaccr>
+      </vertacc>
+    </posacc>
+    <lineage>
+      <procstep>
+        <procdesc>Field and laboratory data from each sampling location were reviewed and compared to historical data. Any outliers were either rejected or qualified appropriately. Unfiltered and filtered cadmium results are currently in review and are not ready for publishing. All data were compiled into one comma-separated (CSV) file for this data release.</procdesc>
+        <procdate>20250701</procdate>
+      </procstep>
+      <method>
+        <methtype>Discrete water-quality data collection.</methtype>
+        <methdesc>Water-quality data consists of onsite stream properties and laboratory determination of chemical and physical constituents in stream water samples. Discrete water-quality samples were collected six to eight times per year at 21 sites, from October 1, 2023, through September 30, 2024, depending on weather conditions. Water samples were collected using a grab, multi-vertical, equal-width-increment, or equal-discharge-increment sampling method using a 1-liter polyethylene bottle with either a DH-81, DH-95, or D-95 depth integrating sampler and composited from vertical transits through the stream depth at multiple locations along the channel cross section as described in Ward and Harr (1990), Horowitz and others (1994), Clark and others (2022), and the USGS National Field Manual (2015). These methods provided flow-weighted (depth and width integrated) composite samples that represented the flow passing through the cross section of the stream. Samples were collected using isokinetic depth-integrated water-quality samplers constructed of plastic or coated with a nonmetallic rubber-containing paint and equipped with polytetrafluoroethylene nozzles. Onsite measurements of pH, specific conductance, water temperature, and turbidity were measured during water sample collection. Water samples were filtered, preserved, and quality assured according to procedures described in Ward and Harr (1990), Horowitz and others (1994), Clark and others (2022), and the USGS National Field Manual (2015).</methdesc>
+        <methcite>
+          <citeinfo>
+            <origin>Ward, J.R., and Harr, C.A.</origin>
+            <pubdate>1990</pubdate>
+            <title>Methods for collection and processing of surface-water and bed-material samples for physical and chemical analyses</title>
+            <geoform>Publication</geoform>
+            <serinfo>
+              <sername>U.S. Geological Survey Open-File Report</sername>
+              <issue>Open-File Report 90-140</issue>
+            </serinfo>
+            <onlink>https://doi.org/10.3133/ofr90140</onlink>
+          </citeinfo>
+        </methcite>
+        <methcite>
+          <citeinfo>
+            <origin>Horowitz, A.J., Demas, C.R., Fitzgerald, K.K., Miller, T.L., and Rickert, D.A.</origin>
+            <pubdate>1994</pubdate>
+            <title>U.S. Geological Survey protocol for the collection and processing of surface-water samples for the subsequent determination of inorganic constituents in filtered water</title>
+            <geoform>Publication</geoform>
+            <serinfo>
+              <sername>U.S. Geological Survey Open-File Report</sername>
+              <issue>Open-File Report 94-539</issue>
+            </serinfo>
+            <onlink>https://doi.org/10.3133/ofr94539</onlink>
+          </citeinfo>
+        </methcite>
+        <methcite>
+          <citeinfo>
+            <origin>Clark, G.D., Hornberger, M.I., Hepler, E.J., and Heinert, T.L.</origin>
+            <pubdate>2022</pubdate>
+            <title>Water-Quality, bed-sediment, and invertebrate tissue trace-element concentrations for tributaries in the Clark Fork Basin, Montana, October 2019-September 2020</title>
+            <geoform>Publication</geoform>
+            <serinfo>
+              <sername>U.S. Geological Survey Open-File Report</sername>
+              <issue>Open-File Report 2022-1090</issue>
+            </serinfo>
+            <onlink>https://doi.org/10.3133/ofr20221090</onlink>
+          </citeinfo>
+        </methcite>
+        <methcite>
+          <citeinfo>
+            <origin>U.S. Geological Survey</origin>
+            <pubdate>2015</pubdate>
+            <title>National Field Manual for the Collection of Water-Quality Data. U.S. Geological Survey Techniques of Water-Resources Investigations, Book 9</title>
+            <geoform>Publication</geoform>
+            <serinfo>
+              <sername>Techniques of water resources investigations</sername>
+              <issue>Book 9</issue>
+            </serinfo>
+            <onlink>https://doi.org/10.3133/twri09</onlink>
+          </citeinfo>
+        </methcite>
+      </method>
+    </lineage>
+  </dataqual>
+  <eainfo>
+    <detailed>
+      <enttyp>
+        <enttypl>FY24_Clark_Fork_Water_Quality_Data.csv</enttypl>
+        <enttypd>The CSV file contains discrete water-quality data collected from 22 sites in the upper Clark Fork Basin from October 1, 2023, to September 30, 2024. Refer to the definitions of each analyte attribute for the measurement units used in the file.</enttypd>
+        <enttypds>Producer Defined</enttypds>
+      </enttyp>
+      <attr>
+        <attrlabl>Station_ID</attrlabl>
+        <attrdef>The USGS unique 8-digit station identification number for the location where data were collected.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>12323233</edomv>
+            <edomvd>Blacktail Creek above Grove Gulch, at Butte, Montana</edomvd>
+            <edomvds>http://doi.org/10.5066/F7P55KJN</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12323242</edomv>
+            <edomvd>Silver Bow Creek at Montana Street, at Butte, Montana</edomvd>
+            <edomvds>http://doi.org/10.5066/F7P55KJN</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12323250</edomv>
+            <edomvd>Silver Bow Creek below Blacktail Creek, at Butte, Montana</edomvd>
+            <edomvds>http://doi.org/10.5066/F7P55KJN</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12323600</edomv>
+            <edomvd>Silver Bow Creek at Opportunity, Montana</edomvd>
+            <edomvds>http://doi.org/10.5066/F7P55KJN</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12323670</edomv>
+            <edomvd>Mill Creek near Anaconda, Montana</edomvd>
+            <edomvds>http://doi.org/10.5066/F7P55KJN</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12323700</edomv>
+            <edomvd>Mill Creek at Opportunity, Montana</edomvd>
+            <edomvds>http://doi.org/10.5066/F7P55KJN</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12323710</edomv>
+            <edomvd>Willow Creek near Anaconda, Montana</edomvd>
+            <edomvds>http://doi.org/10.5066/F7P55KJN</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12323720</edomv>
+            <edomvd>Willow Creek at Opportunity, Montana</edomvd>
+            <edomvds>http://doi.org/10.5066/F7P55KJN</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12323749</edomv>
+            <edomvd>Warm Springs Ponds Outflow at Warm Springs, Montana</edomvd>
+            <edomvds>http://doi.org/10.5066/F7P55KJN</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12323750</edomv>
+            <edomvd>Silver Bow Creek at Warm Springs, Montana</edomvd>
+            <edomvds>http://doi.org/10.5066/F7P55KJN</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12323760</edomv>
+            <edomvd>Warm Springs Creek near Anaconda, Montana</edomvd>
+            <edomvds>http://doi.org/10.5066/F7P55KJN</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12323770</edomv>
+            <edomvd>Warm Springs Creek at Warm Springs, Montana</edomvd>
+            <edomvds>http://doi.org/10.5066/F7P55KJN</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12323800</edomv>
+            <edomvd>Clark Fork near Galen, Montana</edomvd>
+            <edomvds>http://doi.org/10.5066/F7P55KJN</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12323840</edomv>
+            <edomvd>Lost Creek near Anaconda, Montana</edomvd>
+            <edomvds>http://doi.org/10.5066/F7P55KJN</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12323850</edomv>
+            <edomvd>Lost Creek near Galen, Montana</edomvd>
+            <edomvds>http://doi.org/10.5066/F7P55KJN</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12324200</edomv>
+            <edomvd>Clark Fork at Deer Lodge, Montana</edomvd>
+            <edomvds>http://doi.org/10.5066/F7P55KJN</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12324400</edomv>
+            <edomvd>Clark Fork above Little Blackfoot River near Garrison, Montana</edomvd>
+            <edomvds>http://doi.org/10.5066/F7P55KJN</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12324680</edomv>
+            <edomvd>Clark Fork at Goldcreek, Montana</edomvd>
+            <edomvds>http://doi.org/10.5066/F7P55KJN</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12331800</edomv>
+            <edomvd>Clark Fork near Drummond, Montana</edomvd>
+            <edomvds>http://doi.org/10.5066/F7P55KJN</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12334550</edomv>
+            <edomvd>Clark Fork at Turah Bridge near Bonner, Montana</edomvd>
+            <edomvds>http://doi.org/10.5066/F7P55KJN</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12340000</edomv>
+            <edomvd>Blackfoot River near Bonner, Montana</edomvd>
+            <edomvds>http://doi.org/10.5066/F7P55KJN</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12340500</edomv>
+            <edomvd>Clark Fork above Missoula, Montana</edomvd>
+            <edomvds>http://doi.org/10.5066/F7P55KJN</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Site_Name</attrlabl>
+        <attrdef>The USGS site name for the location where data were collected as indicated in the Station_ID attribute column.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>Site name</edomv>
+            <edomvd>The USGS site name for the location where data were collected as indicated in the Station_ID attribute column.</edomvd>
+            <edomvds>http://doi.org/10.5066/F7P55KJN</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Date</attrlabl>
+        <attrdef>Date of sample collection formatted as MM/DD/YYYY.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>10/10/2023</rdommin>
+            <rdommax>7/25/2024</rdommax>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Time</attrlabl>
+        <attrdef>A numeric identifier for the time the samples were collected formatted as HH:MM.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>07:25</rdommin>
+            <rdommax>18:00</rdommax>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Time_Zone</attrlabl>
+        <attrdef>Time zone for reported time of sample collection.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>MDT</edomv>
+            <edomvd>Mountain Daylight Time</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Sample_Type</attrlabl>
+        <attrdef>Type of sample collected.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>Environmental</edomv>
+            <edomvd>Standard water-quality sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Field Replicate</edomv>
+            <edomvd>Field replicate sample to assess variability from sample processing and preservation.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Laboratory Replicate</edomv>
+            <edomvd>Laboratory replicate sample to assess variability of the analytical method.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Laboratory Spike</edomv>
+            <edomvd>Laboratory spike sample to assess the extent of matrix interferences and to evaluate bias for specific matrices.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Field Blank</edomv>
+            <edomvd>Field blank sample to address on-site processing of blank water in the same environment in which the samples were collected.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Gage_Height</attrlabl>
+        <attrdef>Gage height (also known as stage) is the height of the water in the stream above a specific reference point, an arbitrary datum. Gage height refers to the elevation of the water surface in the specific pool at the streamgaging station, not along the entire stream. Gage height also does not refer to the depth of the stream.</attrdef>
+        <attrdefs>National Water Information System (https://dx.doi.org/10.5066/F7P55KJN)</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>1.17</rdommin>
+            <rdommax>6.72</rdommax>
+            <attrunit>feet, ft</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Discharge</attrlabl>
+        <attrdef>Discharge (also known as streamflow) is the volume of water that passes a given location within a given period of time. Discharge is computed by applying measured gage height readings to a mathematical rating curve. Rating curves are routinely calibrated by the U.S. Geological Survey staff with direct measurements of streamflow.</attrdef>
+        <attrdefs>National Water Information System (https://dx.doi.org/10.5066/F7P55KJN)</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.90</rdommin>
+            <rdommax>4240</rdommax>
+            <attrunit>cubic feet per second, cfs</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Temperature_Water</attrlabl>
+        <attrdef>Water temperature of the stream measured onsite using a multiparameter water-quality monitor.</attrdef>
+        <attrdefs>National Water Information System (https://dx.doi.org/10.5066/F7P55KJN)</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.80</rdommin>
+            <rdommax>25</rdommax>
+            <attrunit>degrees Celsius, deg C</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Specific_Conductance</attrlabl>
+        <attrdef>Specific conductance of the stream measured onsite using a multiparameter water-quality monitor.</attrdef>
+        <attrdefs>National Water Information System (https://dx.doi.org/10.5066/F7P55KJN)</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.80</rdommin>
+            <rdommax>1190</rdommax>
+            <attrunit>microsiemens per centimeter at 25 degrees Celsius, µS/cm</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>pH</attrlabl>
+        <attrdef>pH of the stream measured onsite using a multiparameter water-quality monitor.</attrdef>
+        <attrdefs>National Water Information System (https://dx.doi.org/10.5066/F7P55KJN)</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>4.10</rdommin>
+            <rdommax>8.90</rdommax>
+            <attrunit>Standard units</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Turbidity_Field</attrlabl>
+        <attrdef>Turbidity of the stream measured onsite using a multiparameter water-quality monitor.</attrdef>
+        <attrdefs>National Water Information System (https://dx.doi.org/10.5066/F7P55KJN)</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.6</rdommin>
+            <rdommax>36</rdommax>
+            <attrunit>formazin nepholometric units, FNU</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Nitrate_Plus_Nitrite</attrlabl>
+        <attrdef>Laboratory result for filtered nitrate plus nitrite. Refer to prior attribute for associated remark code.</attrdef>
+        <attrdefs>National Water Information System (https://dx.doi.org/10.5066/F7P55KJN)</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.01</rdommin>
+            <rdommax>1.43</rdommax>
+            <attrunit>milligrams per liter as nitrogen, mg/L as N</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>RC_Organic_Carbon</attrlabl>
+        <attrdef>Remark code for attribute labeled Organic_Carbon.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;</edomv>
+            <edomvd>Actual value is known to be less than the value shown.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Organic_Carbon</attrlabl>
+        <attrdef>Laboratory result for filtered organic carbon. Refer to prior attribute for associated remark code.</attrdef>
+        <attrdefs>National Water Information System (https://dx.doi.org/10.5066/F7P55KJN)</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.30</rdommin>
+            <rdommax>10.7</rdommax>
+            <attrunit>milligrams per liter, mg/L</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>RC_Hardness_as_CaCO3</attrlabl>
+        <attrdef>Remark code for attribute labeled Hardness_as_CaCO3.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;</edomv>
+            <edomvd>Actual value is known to be less than the value shown.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Hardness_as_CaCO3</attrlabl>
+        <attrdef>Calculated value for the amount of dissolved calcium and magnesium. Refer to prior attribute for associated remark code.</attrdef>
+        <attrdefs>National Water Information System (https://dx.doi.org/10.5066/F7P55KJN)</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.09</rdommin>
+            <rdommax>545</rdommax>
+            <attrunit>milligrams per liter as calcium carbonate, mg/L as CaCO3</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>RC_Total_Ammonia_as_N</attrlabl>
+        <attrdef>Remark code for attribute labeled Total_Ammonia_as_N.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;</edomv>
+            <edomvd>Actual value is known to be less than the value shown.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Total_Ammonia_as_N</attrlabl>
+        <attrdef>Laboratory result for total ammonia. Refer to prior attribute for associated remark code.</attrdef>
+        <attrdefs>National Water Information System (https://dx.doi.org/10.5066/F7P55KJN)</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.02</rdommin>
+            <rdommax>0.03</rdommax>
+            <attrunit>milligrams per liter as nitrogen, mg/L as N</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>RC_Calcium_wf</attrlabl>
+        <attrdef>Remark code for attribute labeled Calcium_wf.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;</edomv>
+            <edomvd>Actual value is known to be less than the value shown.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Calcium_wf</attrlabl>
+        <attrdef>Laboratory result for filtered calcium. Refer to prior attribute for associated remark code.</attrdef>
+        <attrdefs>National Water Information System (https://dx.doi.org/10.5066/F7P55KJN)</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.02</rdommin>
+            <rdommax>206</rdommax>
+            <attrunit>milligrams per liter, mg/L</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Calcium_wu</attrlabl>
+        <attrdef>Laboratory result for unfiltered calcium.</attrdef>
+        <attrdefs>National Water Information System (https://dx.doi.org/10.5066/F7P55KJN)</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>19.2</rdommin>
+            <rdommax>204</rdommax>
+            <attrunit>milligrams per liter, mg/L</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>RC_Magnesium_wf</attrlabl>
+        <attrdef>Remark code for attribute labeled Magnesium_wf.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;</edomv>
+            <edomvd>Actual value is known to be less than the value shown.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Magnesium_wf</attrlabl>
+        <attrdef>Laboratory result for filtered magnesium. Refer to prior attribute for associated remark code.</attrdef>
+        <attrdefs>National Water Information System (https://dx.doi.org/10.5066/F7P55KJN)</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.01</rdommin>
+            <rdommax>27.2</rdommax>
+            <attrunit>milligrams per liter, mg/L</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Magnesium_wu</attrlabl>
+        <attrdef>Laboratory result for unfiltered magnesium.</attrdef>
+        <attrdefs>National Water Information System (https://dx.doi.org/10.5066/F7P55KJN)</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>5.05</rdommin>
+            <rdommax>15.2</rdommax>
+            <attrunit>milligrams per liter, mg/L</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>RC_Sodium_wf</attrlabl>
+        <attrdef>Remark code for attribute labeled Sodium_wf.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;</edomv>
+            <edomvd>Actual value is known to be less than the value shown.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Sodium_wf</attrlabl>
+        <attrdef>Laboratory result for filtered sodium. Refer to prior attribute for associated remark code.</attrdef>
+        <attrdefs>National Water Information System (https://dx.doi.org/10.5066/F7P55KJN)</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.20</rdommin>
+            <rdommax>39.8</rdommax>
+            <attrunit>milligrams per liter, mg/L</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>RC_Potassium_wf</attrlabl>
+        <attrdef>Remark code for attribute labeled Potassium_wf.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;</edomv>
+            <edomvd>Actual value is known to be less than the value shown.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Potassium_wf</attrlabl>
+        <attrdef>Laboratory result for filtered potassium. Refer to prior attribute for associated remark code.</attrdef>
+        <attrdefs>National Water Information System (https://dx.doi.org/10.5066/F7P55KJN)</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.30</rdommin>
+            <rdommax>8.92</rdommax>
+            <attrunit>milligrams per liter, mg/L</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Chloride_wf</attrlabl>
+        <attrdef>Laboratory result for filtered chloride.</attrdef>
+        <attrdefs>National Water Information System (https://dx.doi.org/10.5066/F7P55KJN)</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.39</rdommin>
+            <rdommax>54.6</rdommax>
+            <attrunit>milligrams per liter, mg/L</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>RC_Sulfate_wf</attrlabl>
+        <attrdef>Remark code for attribute labeled Sulfate_wf.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;</edomv>
+            <edomvd>Actual value is known to be less than the value shown.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Sulfate_wf</attrlabl>
+        <attrdef>Laboratory result for filtered sulfate. Refer to prior attribute for associated remark code.</attrdef>
+        <attrdefs>National Water Information System (https://dx.doi.org/10.5066/F7P55KJN)</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.02</rdommin>
+            <rdommax>512</rdommax>
+            <attrunit>milligrams per liter, mg/L</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>RC_Fluoride_wf</attrlabl>
+        <attrdef>Remark code for attribute labeled Fluoride_wf.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;</edomv>
+            <edomvd>Actual value is known to be less than the value shown.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Fluoride_wf</attrlabl>
+        <attrdef>Laboratory result for filtered fluoride. Refer to prior attribute for associated remark code.</attrdef>
+        <attrdefs>National Water Information System (https://dx.doi.org/10.5066/F7P55KJN)</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.01</rdommin>
+            <rdommax>0.92</rdommax>
+            <attrunit>milligrams per liter, mg/L</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>RC_Silica_wf</attrlabl>
+        <attrdef>Remark code for attribute labeled Silica_wf.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;</edomv>
+            <edomvd>Actual value is known to be less than the value shown.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Silica_wf</attrlabl>
+        <attrdef>Laboratory result for filtered silica. Refer to prior attribute for associated remark code.</attrdef>
+        <attrdefs>National Water Information System (https://dx.doi.org/10.5066/F7P55KJN)</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.05</rdommin>
+            <rdommax>27.1</rdommax>
+            <attrunit>milligrams per liter, mg/L</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>RC_Arsenic_wf</attrlabl>
+        <attrdef>Remark coded for attribute labeled Arsenic_wf.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;</edomv>
+            <edomvd>Actual value is known to be less than the value shown.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Arsenic_wf</attrlabl>
+        <attrdef>Laboratory result for filtered arsenic. Refer to prior attribute for associated remark code.</attrdef>
+        <attrdefs>National Water Information System (https://dx.doi.org/10.5066/F7P55KJN)</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.10</rdommin>
+            <rdommax>39.1</rdommax>
+            <attrunit>micrograms per liter, µg/L</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>RC_Arsenic_wu</attrlabl>
+        <attrdef>Remark code for attribute labeled Arsenic_wu.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;</edomv>
+            <edomvd>Actual value is known to be less than the value shown.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Arsenic_wu</attrlabl>
+        <attrdef>Laboratory result for unfiltered arsenic. Refer to prior attribute for associated remark code.</attrdef>
+        <attrdefs>National Water Information System (https://dx.doi.org/10.5066/F7P55KJN)</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.10</rdommin>
+            <rdommax>37.9</rdommax>
+            <attrunit>micrograms per liter, µg/L</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>RC_Copper_wf</attrlabl>
+        <attrdef>Remark code for attribute labeled Copper_wf.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;</edomv>
+            <edomvd>Actual value is known to be less than the value shown.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Copper_wf</attrlabl>
+        <attrdef>Laboratory result for filtered copper. Refer to prior attribute for associated remark code.</attrdef>
+        <attrdefs>National Water Information System (https://dx.doi.org/10.5066/F7P55KJN)</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.04</rdommin>
+            <rdommax>14.4</rdommax>
+            <attrunit>micrograms per liter, µg/L</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>RC_Copper_wu</attrlabl>
+        <attrdef>Remark code for attribute labeled Copper_wu.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;</edomv>
+            <edomvd>Actual value is known to be less than the value shown.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Copper_wu</attrlabl>
+        <attrdef>Laboratory result for unfiltered copper. Refer to prior attribute for associated remark code.</attrdef>
+        <attrdefs>National Water Information System (https://dx.doi.org/10.5066/F7P55KJN)</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.40</rdommin>
+            <rdommax>68.6</rdommax>
+            <attrunit>micrograms per liter, µg/L</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>RC_Iron_wf</attrlabl>
+        <attrdef>Remark code for attribute labeled Iron_wf.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;</edomv>
+            <edomvd>Actual value is known to be less than the value shown.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Iron_wf</attrlabl>
+        <attrdef>Laboratory result for filtered iron. Refer to prior attribute for associated remark code.</attrdef>
+        <attrdefs>National Water Information System (https://dx.doi.org/10.5066/F7P55KJN)</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>5.00</rdommin>
+            <rdommax>674</rdommax>
+            <attrunit>micrograms per liter, µg/L</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>RC_Iron_wu</attrlabl>
+        <attrdef>Remark code for attribute labeled Iron_wu.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;</edomv>
+            <edomvd>Actual value is known to be less than the value shown.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Iron_wu</attrlabl>
+        <attrdef>Laboratory result for unfiltered iron. Refer to prior attribute for associated remark code.</attrdef>
+        <attrdefs>National Water Information System (https://dx.doi.org/10.5066/F7P55KJN)</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>5.00</rdommin>
+            <rdommax>2800</rdommax>
+            <attrunit>micrograms per liter, µg/L</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>RC_Lead_wf</attrlabl>
+        <attrdef>Remark code for attribute labeled Lead_wf.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;</edomv>
+            <edomvd>Actual value is known to be less than the value shown.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Lead_wf</attrlabl>
+        <attrdef>Laboratory result for filtered lead. Refer to prior attribute for associated qualifier.</attrdef>
+        <attrdefs>National Water Information System (https://dx.doi.org/10.5066/F7P55KJN)</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.03</rdommin>
+            <rdommax>1.23</rdommax>
+            <attrunit>micrograms per liter, µg/L</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>RC_Lead_wu</attrlabl>
+        <attrdef>Remark code for attribute labeled Lead_wu.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;</edomv>
+            <edomvd>Actual value is known to be less than the value shown.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Lead_wu</attrlabl>
+        <attrdef>Laboratory result for unfiltered lead. Refer to prior attribute for associated remark code.</attrdef>
+        <attrdefs>National Water Information System (https://dx.doi.org/10.5066/F7P55KJN)</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.03</rdommin>
+            <rdommax>13.8</rdommax>
+            <attrunit>micrograms per liter, µg/L</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>RC_Manganese_wf</attrlabl>
+        <attrdef>Remark code for attribute labeled Manganese_wf.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;</edomv>
+            <edomvd>Actual value is known to be less than the value shown.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Manganese_wf</attrlabl>
+        <attrdef>Laboratory result for filtered manganese. Refer to prior attribute for associated remark code.</attrdef>
+        <attrdefs>National Water Information System (https://dx.doi.org/10.5066/F7P55KJN)</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.40</rdommin>
+            <rdommax>241</rdommax>
+            <attrunit>micrograms per liter, µg/L</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>RC_Manganese_wu</attrlabl>
+        <attrdef>Remark code for attribute labeled Manganese_wu.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;</edomv>
+            <edomvd>Actual value is known to be less than the value shown.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Manganese_wu</attrlabl>
+        <attrdef>Laboratory result for unfiltered manganese. Refer to prior attribute for associated remark code.</attrdef>
+        <attrdefs>National Water Information System (https://dx.doi.org/10.5066/F7P55KJN)</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.40</rdommin>
+            <rdommax>568</rdommax>
+            <attrunit>micrograms per liter, µg/L</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>RC_Zinc_wf</attrlabl>
+        <attrdef>Remark code for attribute labeled Zinc_wf.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;</edomv>
+            <edomvd>Actual value is known to be less than the value shown.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Zinc_wf</attrlabl>
+        <attrdef>Laboratory result for filtered zinc. Refer to prior attribute for associated remark code.</attrdef>
+        <attrdefs>National Water Information System (https://dx.doi.org/10.5066/F7P55KJN)</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>2.00</rdommin>
+            <rdommax>50.6</rdommax>
+            <attrunit>micrograms per liter, µg/L</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>RC_Zinc_wu</attrlabl>
+        <attrdef>Remark code for attribute labeled Zinc_wu.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;</edomv>
+            <edomvd>Actual value is known to be less than the value shown.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Zinc_wu</attrlabl>
+        <attrdef>Laboratory result for unfiltered zinc. Refer to prior attribute for associated remark code.</attrdef>
+        <attrdefs>National Water Information System (https://dx.doi.org/10.5066/F7P55KJN)</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>2.00</rdommin>
+            <rdommax>188</rdommax>
+            <attrunit>micrograms per liter, µg/L</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Alkalinity_Lab</attrlabl>
+        <attrdef>Laboratory result for filtered alkalinity.</attrdef>
+        <attrdefs>National Water Information System (https://dx.doi.org/10.5066/F7P55KJN)</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>29.1</rdommin>
+            <rdommax>227</rdommax>
+            <attrunit>milligrams per liter as calcium carbonate, mg/L as CaCO3</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>RC_Turbidity_Lab</attrlabl>
+        <attrdef>Remark code for attribute labeled Turbidity_Lab.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;</edomv>
+            <edomvd>Actual value is known to be less than the value shown.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>E</edomv>
+            <edomvd>Indicates concentrations were estimated.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Turbidity_Lab</attrlabl>
+        <attrdef>Laboratory result for unfiltered turbidity. Refer to prior attribute for associated remark code.</attrdef>
+        <attrdefs>National Water Information System (https://dx.doi.org/10.5066/F7P55KJN)</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.80</rdommin>
+            <rdommax>43</rdommax>
+            <attrunit>nephelometric turbidity ratio unit, NTRU</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Suspended_Sediment_Percent_Finer_than_0.0625_mm</attrlabl>
+        <attrdef>Laboratory result for suspended sediment (finer than 0.0625 millimeter).</attrdef>
+        <attrdefs>National Water Information System (https://dx.doi.org/10.5066/F7P55KJN)</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>19</rdommin>
+            <rdommax>100</rdommax>
+            <attrunit>percent finer than 0.0625 millimeters</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Suspended_Sediment_Concentration</attrlabl>
+        <attrdef>Laboratory result for suspended sediment concentration.</attrdef>
+        <attrdefs>National Water Information System (https://dx.doi.org/10.5066/F7P55KJN)</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NA</edomv>
+            <edomvd>No data associated with the sample.</edomvd>
+            <edomvds>Producer Defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>1</rdommin>
+            <rdommax>104</rdommax>
+            <attrunit>milligrams per liter, mg/L</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+    </detailed>
+  </eainfo>
+  <distinfo>
+    <distrib>
+      <cntinfo>
+        <cntperp>
+          <cntper>GS ScienceBase</cntper>
+          <cntorg>U.S. Geological Survey</cntorg>
+        </cntperp>
+        <cntaddr>
+          <addrtype>mailing and physical address</addrtype>
+          <address>Denver Federal Center, Building 810, Mail Stop 302</address>
+          <city>Denver</city>
+          <state>CO</state>
+          <postal>80225</postal>
+          <country>United States of America</country>
+        </cntaddr>
+        <cntvoice>1-888-275-8747</cntvoice>
+        <cntemail>sciencebase@usgs.gov</cntemail>
+      </cntinfo>
+    </distrib>
+    <distliab>Unless otherwise stated, all data, metadata and related materials are considered to satisfy the quality standards relative to the purpose for which the data were collected. Although these data and associated metadata have been reviewed for accuracy and completeness and approved for release by the U.S. Geological Survey (USGS), no warranty expressed or implied is made regarding the display or utility of the data for other purposes, nor on all computer systems, nor shall the act of distribution constitute any such warranty. This information may be updated without notification. The USGS shall not be liable for any activity involving these data, installation, firmness of the data for a particular purpose, its use, or analysis.</distliab>
+    <techpreq>The user must have software capable of displaying comma-separated values spreadsheets.</techpreq>
+  </distinfo>
+  <metainfo>
+    <metd>20260722</metd>
+    <metc>
+      <cntinfo>
+        <cntperp>
+          <cntper>Lindsey R. King</cntper>
+          <cntorg>U.S. Geological Survey, Wyoming-Montana Water Science Center</cntorg>
+        </cntperp>
+        <cntaddr>
+          <addrtype>mailing and physical address</addrtype>
+          <address>3162 Bozeman Ave</address>
+          <city>Helena</city>
+          <state>MT</state>
+          <postal>59601</postal>
+          <country>United States of America</country>
+        </cntaddr>
+        <cntvoice>(406) 465-7021</cntvoice>
+        <cntemail>lrking@usgs.gov</cntemail>
+      </cntinfo>
+    </metc>
+    <metstdn>FGDC Content Standard for Digital Geospatial Metadata</metstdn>
+    <metstdv>FGDC-STD-001.1-1999</metstdv>
+  </metainfo>
+</metadata>

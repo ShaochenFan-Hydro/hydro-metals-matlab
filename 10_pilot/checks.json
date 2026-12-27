@@ -1,0 +1,133 @@
+{
+  "python": "3.10.11",
+  "numpy": "1.26.4",
+  "pandas": "2.2.1",
+  "scipy": "1.14.1",
+  "matplotlib": "3.9.2",
+  "input_sha256": {
+    "05_results/us_pairs.csv": "4ccff70db471630e606608a432e7142187beeede9cfb277e4531a827746c5ae1",
+    "05_results/us_alt_00060.csv": "10157317f96e8c8bf39e023fa98d924c7ad0ced3fde2fa9d92df188b8a69ee61",
+    "04_code/transport.py": "31b2304ce122bbee56e480a131834a8101c6edfdd0484d84469f593cc70d8b91",
+    "04_code/observations.py": "88fb18eeabd4f856174098fa1d0ade1ea59350cbbc4157095db9602b34a9d837",
+    "02_models/checks/waqtel_reference.py": "503e7165837cc7f98e6307cb2a3a19414f6c8956c46e7021313a14ac208b9ccc",
+    "03_data/clark/sources.json": "04426ebefd5a47997144e05794109516ee8a0bc962b7fa2cb04d933fb8a3b2ad",
+    "10_pilot/sensors/sources.json": "901035e9adb65be54b51396bdae5c8a6eda10b22a71338b3056abd1f6e0a6a43",
+    "10_pilot/partition/source.json": "2d2d68f70ecdf533a65823106810860095887b9c748b9382fa39a4eea5c3c442"
+  },
+  "steps": [
+    {
+      "file": "observations/validate.py",
+      "exit_code": 0,
+      "sha256": "21dc300cb59ca9b581ed39e90a6f74746c517f9476aae5345ccc28e57d0ddfe0",
+      "stderr_lines": 0
+    },
+    {
+      "file": "sensors/match.py",
+      "exit_code": 0,
+      "sha256": "3f04df21e9853809ed4a2750f660becf25ea597ca71d8d90ec052126b8e3e502",
+      "stderr_lines": 0
+    },
+    {
+      "file": "sensors/compare.py",
+      "exit_code": 0,
+      "sha256": "b7a9889769e702e81ebd69f7245881e1295736321b12a3aa5ba42e6ed631c08b",
+      "stderr_lines": 0
+    },
+    {
+      "file": "sensors/diagnostics.py",
+      "exit_code": 0,
+      "sha256": "dd1dafda95ff35e0485021618c0c286bd8b413354b7bf3e5d828f04ab3a13fc5",
+      "stderr_lines": 0
+    },
+    {
+      "file": "sensors/plot.py",
+      "exit_code": 0,
+      "sha256": "1657860a96410ffd708295fa596acf462461826096cb68d123a837fb4b826e4e",
+      "stderr_lines": 0
+    },
+    {
+      "file": "partition/check.py",
+      "exit_code": 0,
+      "sha256": "2af89eb02a62a2740722054189c9ef259b45427e09c71546b74deb52d7b9cc1a",
+      "stderr_lines": 0
+    },
+    {
+      "file": "mechanism/column.py",
+      "exit_code": 0,
+      "sha256": "6b9fac2a20d22bae053c875264fc29593861e8619145e020cc1a6b6da43dce6e",
+      "stderr_lines": 0
+    },
+    {
+      "file": "reach/run.py",
+      "exit_code": 0,
+      "sha256": "344c4cd57e987777bf4e648dbc6e3f8b630a0f4fd925be17901dc7e3a10fe199",
+      "stderr_lines": 0
+    },
+    {
+      "file": "reach/timing.py",
+      "exit_code": 0,
+      "sha256": "4611c56eb8ad238344ffac227befb7f232d4aaaec6635485ab2f5ef8cf123f30",
+      "stderr_lines": 0
+    },
+    {
+      "file": "reach/controlled.py",
+      "exit_code": 0,
+      "sha256": "bcb538541b005b0bba6b487a33e0a823f776de8ce697398ed79d00dd11d836ad",
+      "stderr_lines": 0
+    }
+  ],
+  "telemac_reference": {
+    "status": "skipped",
+    "reason": "missing SERAFIN files",
+    "missing_cases": [
+      "sed",
+      "sorp",
+      "sed_sorp"
+    ],
+    "table_sha256_lf": "28a7a0b7538f265a89a0c9333fcbaaf258ef5640f07a81463797bf2455b95206",
+    "table_verified": true,
+    "engine_executed": false
+  },
+  "status": "passed",
+  "results_sha256": {
+    "mechanism/archive.csv": "b9d03b3268735667f949dd1e980cdde4f972f57afd8574c6e1b8bca29aa2733d",
+    "mechanism/convergence.csv": "25d0a2ab1d90cfb3da48607739384bf055abe195e7e10c4d369872c160ef91f0",
+    "mechanism/exact.csv": "b670493c43b5d852378e73cdc1abe8f162b743a94314e01afddf00c32d4581f2",
+    "mechanism/series.csv": "10f9848ff6ae987438a96b0c2dcba2cdcf7997470e161f8df491c6272419a632",
+    "mechanism/summary.csv": "c44aef2ddcdf6e4039a351f492f65afc6718545f3cec668bed3327d5f2df398f",
+    "observations/coefficients.csv": "ea689aff029dd2ec430208ec2154357caf98af36814f3e59a23725633188d810",
+    "observations/counts.csv": "ad1a777a525cabdf961332f07f3c9a048ecd4b2eff29f6a31eddd67e7110d25d",
+    "observations/deer_lodge_daily.csv": "a29a4a1a080756023ada2815772b2d26f363f4dfcd6720f51f60c590c177fdeb",
+    "observations/historical_unmatched.csv": "1f0d46fc72e469ceddea409fb0caf815fd8a0f245d0a347eff361da365fb2768",
+    "observations/influence.csv": "4de15934f2727b179c73d21b25ec0f54a2ca1bd51a1f046bdffb2f0ea8e145d1",
+    "observations/mae.csv": "116840f5805b5d6ff0a41880fbd95a59ad6045054effc6a44d956aa8d8eac235",
+    "observations/methods.csv": "5887f991110fa3fe2722599ad550dfe18de74a76fd01296be031191dee9bd431",
+    "observations/pairs_2021_22.csv": "f35d9720e66ab1809f7b01a82caf6a5a8bddaf71ea2c61619fcaa8a163586595",
+    "observations/predictions.csv": "b8ff7828c0a1318dec1ace1bfe45e5e51f68c1f2f010b84f3a5da733ad5bfed0",
+    "observations/screening_2021_22.csv": "edc52fc95da5f709076bcb1fcfb40a22d48b53bba55f2e0851eea90d72ac4d84",
+    "partition/screen_samples.csv": "ff43eabb59b3e5e3f4c5a0f877372ace28ce40d0a5999b5f72a20b2868be531b",
+    "partition/station_days.csv": "b5294c3db7856407bef1461c31630f8acfa7eb103f363072ffa48af15c9e2b7e",
+    "reach/controlled.csv": "9df5950f386035aba67b187fa7f0751e4353381a86a0935196f6c4b27f73ba4e",
+    "reach/controlled_differences.csv": "266f5c0c529cb8083754ba70de317b84be6539e5c36950c3c3349ed206d0beff",
+    "reach/grid.csv": "ead90b4efe0063f205b13df265afe2faab0dca69b2708c7ea53641f24ce74f21",
+    "reach/series_n640.csv": "3307768484d9cc3f3a354eb515a95b40bcc4000adb4d390f642f8e849fa15c66",
+    "reach/summary.csv": "34c9073e3e9181a78a8355737aa6283e7f724fd8c063d29c2c1a983a6300cf94",
+    "reach/timing.csv": "857d18c004da3fc86e74350a8660c1353945ba878ea50121a8b7563635f597a3",
+    "reach/timing_series.csv": "32be879c3f2ffffa5ffdfca2aea9f0cea629d8f5648c56652b21f6d376cbffc9",
+    "sensors/changes.csv": "46ea544f62050126a849840bb1d8e83c550affc948d81fb139fff7ccd2abe5ff",
+    "sensors/coefficients.csv": "2b63091fbc06275c0c0e8303ca9fe21b91adf40cda51b30272148917ca8c9769",
+    "sensors/coverage.csv": "1629a8f6f83d73310f601c2164cdcd7d33ecdca66f125f866a49be84f53cb8f3",
+    "sensors/ellison_check.csv": "a456aec3ff5c938566ba484811899e3b114ffa7fa31aaad632e4eba4d96fb13f",
+    "sensors/field_check.csv": "40636becb3e8c84c4d6da549c78c934a325cc04aced7a68281913c1d011bac6b",
+    "sensors/field_metrics.csv": "aa4ec0e0ac7d0bff95bbf30ce6d5e4766b95195a79db06ab45eb3555ccb8d914",
+    "sensors/flow_changes.csv": "cb6d52c3f982195d002faf91f14c8202606ebe574c715fecf6e714f9277be24f",
+    "sensors/may2020.csv": "62b646ef648aeba3c3cf72aefae18007b71010f8d5cff3787c6b1d5e2e76099e",
+    "sensors/metrics.csv": "7658ff5e5d08faa85133fd259543a14581b05c5aa8cdb4d0cc52037012556f22",
+    "sensors/omit_year.csv": "2ba12fe99541993fece860e61c72b0b8f82f705ead991eb29a5b3fc953e69e85",
+    "sensors/omit_year_all.csv": "92881bea8759bbb5e87c0714fda5648c2062eddd4c65758f66dd5f5d7cbef37c",
+    "sensors/paired.csv": "1e8b507885259c0b8fc8e555b13761d10cda062164c43b00788538ac88bb7c3c",
+    "sensors/predictions.csv": "736312f4ea93a2d569b3d0f9e4fac7a020c044e580c55f8ffd196715dcd9ec0f",
+    "sensors/screen_2024.csv": "569d984cf34fe2053c039e37f48fc957916127f7afe3cc3e143c349835b87e75",
+    "sensors/timezones.csv": "dbc02b7cdfcdb4b6a8a2648c9862f20077262490b1fd238bd93192e30ba703b5"
+  }
+}

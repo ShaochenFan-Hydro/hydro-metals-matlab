@@ -1,0 +1,42 @@
+Station Name,USGS Staion ID,River Km,Latitude,Longitude,Sample code,Collection date,Sampler number,Particulate matter accumulation rate (mg dry wt./min),Particulate matter concentration (µg dry wt./liter),Particulate matter organic content (% by wt.),Particulate matter inorganic content (% by wt.)
+Silver Bow Creek at Opportunity,12323600,-14,"46°06'27.93""N","112°48'19.02""W",SBC@OP1spm,8/7/2017,1,1.63,7.59,42.2,57.8
+Silver Bow Creek at Opportunity,12323600,-14,"46°06'27.93""N","112°48'19.02""W",SBC@OP2spm,8/7/2017,2,4.06,21.1,24.9,75.1
+Silver Bow Creek at Opportunity,12323600,-14,"46°06'27.93""N","112°48'19.02""W",SBC@OP3spm,8/7/2017,3,2.71,10.8,36,64
+Silver Bow Creek at Warm Springs,12323750,-2,"46°10'46.19""N","112°46'50.02""W",SBC@WSC1spm,8/7/2017,1,1.28,11.4,51.8,48.2
+Silver Bow Creek at Warm Springs,12323750,-2,"46°10'46.19""N","112°46'50.02""W",SBC@WSC2spm,8/7/2017,2,1.22,9.47,51.3,48.7
+Silver Bow Creek at Warm Springs,12323750,-2,"46°10'46.19""N","112°46'50.02""W",SBC@WSC3spm,8/7/2017,3,1.88,11.56,40.9,59.1
+Clark Fork near Galen,12323800,5,"46°12'29.67""N","112°46'02.46""W",CFR@GG1spm,8/8/2017,1,1.86,7.46,37.8,62.2
+Clark Fork near Galen,12323800,5,"46°12'29.67""N","112°46'02.46""W",CFR@GG2spm,8/8/2017,2,2.11,7.91,34,66
+Clark Fork near Galen,12323800,5,"46°12'29.67""N","112°46'02.46""W",CFR@GG3spm,8/8/2017,3,2.2,7.63,34.4,65.6
+Clark Fork near Galen,12323800,5,"46°12'29.67""N","112°46'02.46""W",CFR@GG4spm,8/3/2018,1,5.18,10.47,29.4,70.6
+Clark Fork near Galen,12323800,5,"46°12'29.67""N","112°46'02.46""W",CFR@GG5spm,8/3/2018,2,5.31,11.46,30,70
+Clark Fork near Galen,12323800,5,"46°12'29.67""N","112°46'02.46""W",CFR@GG6spm,8/3/2018,3,5.38,12.79,25.6,74.4
+Clark Fork at Deer Lodge,12324200,45,"46°23'51.51""N","112°44'33.14""W",CFR@DL1spm,8/6/2017,1,1.53,10.33,33.1,66.9
+Clark Fork at Deer Lodge,12324200,45,"46°23'51.51""N","112°44'33.14""W",CFR@DL2spm,8/6/2017,2,0.81,6.3,30.1,69.9
+Clark Fork at Deer Lodge,12324200,45,"46°23'51.51""N","112°44'33.14""W",CFR@DL3spm,8/6/2017,3,0.93,8.89,35.4,64.6
+"Clark Fork above Little Blackfoot, near Garrison",12324590,69,"46°30'39.28""N","112°47'22.87""W",CFR@GA1spm,8/8/2017,1,0.85,4.93,63.6,36.4
+"Clark Fork above Little Blackfoot, near Garrison",12324590,69,"46°30'39.28""N","112°47'22.87""W",CFR@GA2spm,8/8/2017,2,1.16,6.89,58.3,41.7
+"Clark Fork above Little Blackfoot, near Garrison",12324590,69,"46°30'39.28""N","112°47'22.87""W",CFR@GA3spm,8/8/2017,3,1.96,6.79,30.9,69.1
+"Clark Fork above Little Blackfoot, near Garrison",12324590,69,"46°30'39.28""N","112°47'22.87""W",CFR@GA4spm,8/4/2018,1,6.05,15.53,23.7,76.3
+"Clark Fork above Little Blackfoot, near Garrison",12324590,69,"46°30'39.28""N","112°47'22.87""W",CFR@GA5spm,8/4/2018,2,8.59,18.88,24.7,75.3
+"Clark Fork above Little Blackfoot, near Garrison",12324590,69,"46°30'39.28""N","112°47'22.87""W",CFR@GA6spm,8/4/2018,3,11.33,29.11,23,77
+Clark Fork at Goldcreek,12324680,85,"46°35'23.96""N","112°55'43.37""W",CFR@GC1spm,8/9/2017,1,1.56,6.11,30,70
+Clark Fork at Goldcreek,12324680,85,"46°35'23.96""N","112°55'43.37""W",CFR@GC2spm,8/9/2017,2,2.1,7.92,28,72
+Clark Fork at Goldcreek,12324680,85,"46°35'23.96""N","112°55'43.37""W",CFR@GC3spm,8/9/2017,3,2.25,6.41,26.1,73.9
+Clark Fork at Goldcreek,12324680,85,"46°35'23.96""N","112°55'43.37""W",CFR@GC4spm,8/4/2018,1,5.16,13.71,29.1,70.9
+Clark Fork at Goldcreek,12324680,85,"46°35'23.96""N","112°55'43.37""W",CFR@GC5spm,8/4/2018,2,5.66,15.56,34.3,65.7
+Clark Fork at Goldcreek,12324680,85,"46°35'23.96""N","112°55'43.37""W",CFR@GC6spm,8/4/2018,3,2.89,7.79,37.6,62.4
+Clark Fork near Drummond,12331800,130,"46°42'42.89""N","113°19'50.81""W",CFR@BE1spm,8/9/2017,1,1.96,8.09,27.6,72.4
+Clark Fork near Drummond,12331800,130,"46°42'42.89""N","113°19'50.81""W",CFR@BE2spm,8/9/2017,2,2.24,8.17,25.7,74.3
+Clark Fork near Drummond,12331800,130,"46°42'42.89""N","113°19'50.81""W",CFR@BE3spm,8/9/2017,3,1.43,6.27,28.8,71.2
+Clark Fork at Turah Bridge,12334550,181,"46°49'33.28""N","113°48'50.51""W",CFR@TU1spm,8/5/2017,1,3.05,9.03,34.7,65.3
+Clark Fork at Turah Bridge,12334550,181,"46°49'33.28""N","113°48'50.51""W",CFR@TU2spm,8/5/2017,2,2.58,7.72,35,65
+Clark Fork at Turah Bridge,12334550,181,"46°49'33.28""N","113°48'50.51""W",CFR@TU3spm,8/5/2017,3,2.29,10.63,33.5,66.5
+Clark Fork at Turah Bridge,12334550,181,"46°49'33.28""N","113°48'50.51""W",CFR@TU4spm,8/2/2018,1,2.21,5.07,30.2,69.8
+Clark Fork at Turah Bridge,12334550,181,"46°49'33.28""N","113°48'50.51""W",CFR@TU5spm,8/2/2018,2,4.6,10.22,26.2,73.8
+Clark Fork at Turah Bridge,12334550,181,"46°49'33.28""N","113°48'50.51""W",CFR@TU6spm,8/2/2018,3,4.01,15.02,27.2,72.8
+Blackfoot River,12340000,197,"46°53'57.88""N","113°45'22.75""W",BFR1spm,8/4/2017,1,0.56,1.85,39.3,60.7
+Blackfoot River,12340000,197,"46°53'57.88""N","113°45'22.75""W",BFR2spm,8/4/2017,2,2.15,13.37,29,71
+Clark Fork above Missoula,12340500,200,"46°52'36.35""N","113°55'55.63""W",CFR@MI1spm,8/4/2017,1,1.56,11.07,34.6,65.4
+Clark Fork above Missoula,12340500,200,"46°52'36.35""N","113°55'55.63""W",CFR@MI2spm,8/4/2017,2,2.25,13.37,32.1,67.9
+Clark Fork above Missoula,12340500,200,"46°52'36.35""N","113°55'55.63""W",CFR@MI3spm,8/4/2017,3,1.96,11.95,31.1,68.9

@@ -1,0 +1,833 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<metadata>
+  <idinfo>
+    <citation>
+      <citeinfo>
+        <origin>Christopher A. Ellison</origin>
+        <pubdate>20220601</pubdate>
+        <title>Water Quality and Streamflow Data for the Clark Fork near Grant-Kohrs Ranch National Historic Site in Southwestern Montana, Water Years 2019 - 2020</title>
+        <geoform>spreadsheet</geoform>
+        <pubinfo>
+          <pubplace>Wyoming-Montana Water Science Center</pubplace>
+          <publish>USGS Science Publishing Network</publish>
+        </pubinfo>
+        <onlink>https://doi.org/10.5066/P9330BXM</onlink>
+        <lworkcit>
+          <citeinfo>
+            <origin>Christopher A. Ellison</origin>
+            <pubdate>2023</pubdate>
+            <title>Predicting water quality in the Clark Fork near Grant-Kohrs Ranch National Historic Site, southwestern Montana</title>
+            <geoform>publication</geoform>
+            <pubinfo>
+              <pubplace>n/a</pubplace>
+              <publish>US Geological Survey</publish>
+            </pubinfo>
+            <onlink>https://doi.org/10.3133/fs20233032</onlink>
+          </citeinfo>
+        </lworkcit>
+      </citeinfo>
+    </citation>
+    <descript>
+      <abstract>In 2019, the U.S. Geological Survey (USGS), in cooperation with the National Park Service(NPS), initiated a study using surrogate technology to predict real-time metallic-contaminant concentrations (MCCs) in the Clark Fork at two USGS streamgages that bracket Grant-Kohrs Ranch National Historic Site (GRKO) near Deer Lodge, Montana. Clark Fork at Deer Lodge (streamgage 12324200), Mont., about one mile upstream from GRKO, and Clark Fork above Little Blackfoot River near Garrison (streamgage 12324400), Mont., about 12 miles
+downstream from GRKO property were instrumented with turbidity and acoustic sensors for monitoring the Clark Fork during NPS Superfund remediation activities. Time-series data from backscatter signals from fixed-point turbidity and acoustic sensors were correlated with discrete MCC samples collected from the Clark Fork and were used as surrogates for estimating real-time cadmium, copper, iron, lead, manganese, zinc, and the metalloid trace element arsenic. A stepwise regression approach was used to develop statistical models to predict MCCs based on instantaneous values of turbidity and acoustic backscatter. Simple linear regression (SLR) models using turbidity as the sole explanatory variable produced the best models with R-squared values exceeding 0.90 in 9 of 12 models. Nash-Sutcliffe Efficiency values were used to evaluate the effectiveness of predictive models to approximate measured MCCs, and model biases were calculated as an additional check on model accuracy. The R-LOADEST statistical package was used to compute annual and daily metallic-contaminant loads (MCLs) along with 95-percent prediction intervals. R-LOADEST loads were compared to time-series computed loads to evaluate the applicability of time-series data for calculating daily and annual MCLs. Results from annual load estimates indicated an increase in loads for all metallic contaminants between the two monitoring sites. These results provided real-time information to NPS management for evaluating variation in water quality during Superfund remediation, comparing MCC values relative to aquatic life standards, and will help quantify benefits from NPS remediation activities.</abstract>
+      <purpose>These data were collected in concert with the U.S. Geological Survey's long-term monitoring network (1985 to present) within the 120-mile designated section of the Clark Fork listed on the Superfund National Priority List. The use of the data includes computing trends in water quality, evaluating variation in water quality during Superfund remediation, comparing metallic contaminant concentrations relative to aquatic life standards, and quantifying benefits from Superfund remediation activities.</purpose>
+      <supplinf>Water samples were analyzed by the National Water Quality Lab in Denver, CO. Sediment samples were analyzed by the USGS sediment lab at the Wyoming-Montana sediment lab in Helena, MT.</supplinf>
+    </descript>
+    <timeperd>
+      <timeinfo>
+        <rngdates>
+          <begdate>20181001</begdate>
+          <enddate>20200930</enddate>
+        </rngdates>
+      </timeinfo>
+      <current>observed</current>
+    </timeperd>
+    <status>
+      <progress>Complete</progress>
+      <update>None planned</update>
+    </status>
+    <spdom>
+      <descgeog>World</descgeog>
+      <bounding>
+        <westbc>-112.8433</westbc>
+        <eastbc>-112.6854</eastbc>
+        <northbc>46.5494</northbc>
+        <southbc>46.3678</southbc>
+      </bounding>
+    </spdom>
+    <keywords>
+      <theme>
+        <themekt>ISO 19115 Topic Category</themekt>
+        <themekey>biota</themekey>
+      </theme>
+      <theme>
+        <themekt>None</themekt>
+        <themekey>water quality</themekey>
+        <themekey>surrogate</themekey>
+        <themekey>metallic contaminant</themekey>
+        <themekey>streamflow</themekey>
+        <themekey>turbidity</themekey>
+        <themekey>acoustics</themekey>
+      </theme>
+      <theme>
+        <themekt>USGS Metadata Identifier</themekt>
+        <themekey>USGS:64879df5d34ef77fcafe1cd1</themekey>
+      </theme>
+      <place>
+        <placekt>None</placekt>
+        <placekey>Grant-Kohrs Ranch National Historic Site</placekey>
+        <placekey>Deer Lodge</placekey>
+        <placekey>Clark Fork</placekey>
+        <placekey>Garrison</placekey>
+        <placekey>USGS ID 12324200</placekey>
+        <placekey>USGS ID 12324400</placekey>
+      </place>
+    </keywords>
+    <accconst>None.  Please see 'Distribution Info' for details.</accconst>
+    <useconst>None.  Users are advised to read the dataset's metadata thoroughly to understand appropriate use and data limitations.</useconst>
+    <ptcontac>
+      <cntinfo>
+        <cntperp>
+          <cntper>Christopher A. Ellison</cntper>
+          <cntorg>U.S. Geological Survey</cntorg>
+        </cntperp>
+        <cntpos>Hydrologist</cntpos>
+        <cntaddr>
+          <addrtype>mailing and physical</addrtype>
+          <address>3162 Bozeman Ave</address>
+          <city>Helena</city>
+          <state>MT</state>
+          <postal>59601</postal>
+          <country>USA</country>
+        </cntaddr>
+        <cntvoice>406-431-0210</cntvoice>
+        <cntemail>cellison@usgs.gov</cntemail>
+      </cntinfo>
+    </ptcontac>
+    <datacred>National Park Service; Montana Department of Environmental Quality</datacred>
+    <native>Microsoft Windows, Microsoft Excel 365, GrantKohrsWaterQualityDataSet,8KB</native>
+  </idinfo>
+  <dataqual>
+    <attracc>
+      <attraccr>Quality-control samples consisted of replicates, spikes, and blanks that provided quantitative information on the precision and bias of the overall field and laboratory processes (Lambing and others, 1994). The following were reviewed to ensure data quality: (1) analytical results vs. associated quality-assurance sample results, (2) analytical results vs. results from previously collected samples at the site, (3) filtered vs. unfiltered-recoverable concentrations,(4) unfiltered-recoverable concentrations vs. suspended-sediment concentrations (including percent fines), and (5) concentrations of metallic-contaminant concentrations and suspended-sediment concentrations vs streamflow conditions.</attraccr>
+    </attracc>
+    <logic>All values used in the analysis of the data fell within the expected ranges of the quality assurance requirements of USGS standard protocols.These data represent the entire water column and were collected across a wide range of streamflow to capture variation in conditions for the study period.</logic>
+    <complete>These data represent water quality conditions on the Clark Fork over a wide range of streamflow that occurred in water years 2019-20 at two USGS streamgages (USGS IDs 12324200 and 12324400) that bracket Grant-Kohrs Ranch National Historic Site during Superfund remediation activities.</complete>
+    <lineage>
+      <srcinfo>
+        <srccite>
+          <citeinfo>
+            <origin>Dodge, K.A., and Hornberger, M.I.</origin>
+            <pubdate>20170401</pubdate>
+            <title>Water-quality, bed-sediment, and biological data (October 2013 through September 2014) and statistical summaries of data for streams in the Clark Fork Basin, Montana</title>
+            <geoform>publication</geoform>
+            <onlink>https://doi.org/10.3133/ofr20151223</onlink>
+          </citeinfo>
+        </srccite>
+        <typesrc>Digital and/or Hardcopy</typesrc>
+        <srctime>
+          <timeinfo>
+            <rngdates>
+              <begdate>20131001</begdate>
+              <enddate>20140930</enddate>
+            </rngdates>
+          </timeinfo>
+          <srccurr>publication date</srccurr>
+        </srctime>
+        <srccitea>Dodge and Hornberger, (2015)</srccitea>
+        <srccontr>U.S. Geological Survey</srccontr>
+      </srcinfo>
+      <srcinfo>
+        <srccite>
+          <citeinfo>
+            <origin>John H. Lambing</origin>
+            <pubdate>19940601</pubdate>
+            <title>Water-quality, bed-sediment, and biological data (October 1992 through September 1993) and statistical summaries of water-quality data (March 1985 through September 1993) for streams in the upper Clark Fork Basin, Montana</title>
+            <geoform>publication</geoform>
+            <onlink>http://pubs.er.usgs.gov/publication/ofr94375</onlink>
+          </citeinfo>
+        </srccite>
+        <typesrc>Digital and/or Hardcopy</typesrc>
+        <srctime>
+          <timeinfo>
+            <rngdates>
+              <begdate>19921001</begdate>
+              <enddate>19930930</enddate>
+            </rngdates>
+          </timeinfo>
+          <srccurr>publication date</srccurr>
+        </srctime>
+        <srccitea>Lambing and others, (1994)</srccitea>
+        <srccontr>U.S. Geological Survey</srccontr>
+      </srcinfo>
+      <srcinfo>
+        <srccite>
+          <citeinfo>
+            <origin>Chauncey M. Anderson</origin>
+            <pubdate>19970601</pubdate>
+            <title>National field manual for the collection of water-quality data: U.S. Geological Survey Techniques of Water-Resources Investigations, book 9, chaps. A4-A5, 2 v.</title>
+            <geoform>publication</geoform>
+            <onlink>http://pubs.water.usgs.gov/twri9A</onlink>
+          </citeinfo>
+        </srccite>
+        <typesrc>Digital and/or Hardcopy</typesrc>
+        <srctime>
+          <timeinfo>
+            <mdattim>
+              <sngdate>
+                <caldate>19970601</caldate>
+              </sngdate>
+              <sngdate>
+                <caldate>19990601</caldate>
+              </sngdate>
+            </mdattim>
+          </timeinfo>
+          <srccurr>publication date</srccurr>
+        </srctime>
+        <srccitea>U.S. Geological Survey, variously dated</srccitea>
+        <srccontr>U.S. Geological Survey</srccontr>
+      </srcinfo>
+      <srcinfo>
+        <srccite>
+          <citeinfo>
+            <origin>Garbarino, J.R., and Struzeski, T.M.</origin>
+            <pubdate>19980601</pubdate>
+            <title>Methods of analysis by the U.S. Geological Survey National Water Quality Laboratory—Determination of elements in whole-water digests using inductively coupled plasma-optical emission spectrometry and inductively coupled plasma-mass spectrometry</title>
+            <geoform>publication</geoform>
+            <onlink>https://doi.org/10.3133/ofr98165</onlink>
+          </citeinfo>
+        </srccite>
+        <typesrc>Digital and/or Hardcopy</typesrc>
+        <srctime>
+          <timeinfo>
+            <sngdate>
+              <caldate>19980601</caldate>
+            </sngdate>
+          </timeinfo>
+          <srccurr>publication date</srccurr>
+        </srctime>
+        <srccitea>Garbarino and Struzeski, (1998)</srccitea>
+        <srccontr>U.S. Geological Survey</srccontr>
+      </srcinfo>
+      <procstep>
+        <procdesc>Water samples were collected from vertical transits throughout the entire stream depth at multiple locations across the stream by using standard USGS depth- and width-integration methods (U.S. Geological Survey, variously dated). Those methods provide a vertically and laterally discharge-weighted composite sample that represents the entire flow passing through the cross section of a stream (Dodge and Horneberger, 2015). Samples were collected with isokinetic depth-integrating water-quality samplers constructed of plastic or coated with a nonmetallic rubber-coating paint and equipped with polytetrafluoroethylene nozzles. Sample filtration and preservation was completed according to procedures described by the U.S.Geological Survey (variously dated). Subsamples of the composite water samples were analyzed at the USGS National Water Quality Laboratory in Denver, Colorado, for filtered (0.45-micrometer pore size) and unfiltered-recoverable concentrations of metallic-contaminant concentration (MCCs) using methods described by Garbarino and Struzeski (1998).</procdesc>
+        <procdate>20210601</procdate>
+        <proccont>
+          <cntinfo>
+            <cntperp>
+              <cntper>Christopher A. Ellison</cntper>
+              <cntorg>U.S. Geological Survey</cntorg>
+            </cntperp>
+            <cntpos>Hydrologist</cntpos>
+            <cntaddr>
+              <addrtype>mailing and physical</addrtype>
+              <address>3162 Bozeman Ave</address>
+              <city>Helena</city>
+              <state>MT</state>
+              <postal>59601</postal>
+              <country>USA</country>
+            </cntaddr>
+            <cntvoice>406-431-0210</cntvoice>
+            <cntemail>cellison@usgs.gov</cntemail>
+          </cntinfo>
+        </proccont>
+      </procstep>
+    </lineage>
+  </dataqual>
+  <eainfo>
+    <detailed>
+      <enttyp>
+        <enttypl>GrantKohrsWaterQualityDataSet.csv</enttypl>
+        <enttypd>Comma Separated Value (CSV) file containing data.</enttypd>
+        <enttypds>Producer Defined</enttypds>
+      </enttyp>
+      <attr>
+        <attrlabl>Agency</attrlabl>
+        <attrdef>Organization that collected the water samples at USGS streamgages 12324200 and 12324400, Montana.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>USGS</edomv>
+            <edomvd>U.S. Geological Survey</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Site.no</attrlabl>
+        <attrdef>The USGS site identification number for streamgages on the Clark Fork, Montana.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>12324200</edomv>
+            <edomvd>USGS site identification number for the Clark Fork at Deer Lodge streamgage</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12324400</edomv>
+            <edomvd>USGS site identification number for the Clark Fork above Little Blackfoot River near Garrison streamgage</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Sample.dt</attrlabl>
+        <attrdef>The date the water sample was collected.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <udom>MM/DD/YYYY represents month, day, and year the water sample was collected.</udom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Sample.tm</attrlabl>
+        <attrdef>The time the water sample was collected.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <udom>HH:MM represents the hour and the minute the sample was collected.</udom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Medium.cd</attrlabl>
+        <attrdef>The medium code of the water sample.</attrdef>
+        <attrdefs>NWIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>WS</edomv>
+            <edomvd>WS indicates the sample is a water sample</edomvd>
+            <edomvds>NWIS</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Wtemp.C</attrlabl>
+        <attrdef>The temperature in degrees Celsius of the water sample.</attrdef>
+        <attrdefs>NWIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>empty cell</edomv>
+            <edomvd>data not available</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>1.6</rdommin>
+            <rdommax>20.5</rdommax>
+            <attrunit>degrees Celsius</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>DL.pH</attrlabl>
+        <attrdef>The pH of the water sample.</attrdef>
+        <attrdefs>NWIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>empty cell</edomv>
+            <edomvd>data not available</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>7.5</rdommin>
+            <rdommax>8.8</rdommax>
+            <attrunit>unitless</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Streamflow.cfs</attrlabl>
+        <attrdef>The streamflow corresponding to the time the water sample was collected.</attrdef>
+        <attrdefs>NWIS</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>161</rdommin>
+            <rdommax>1410</rdommax>
+            <attrunit>cubic feet per second, cfs</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Streamflow.R</attrlabl>
+        <attrdef>The remark code associated with the streamflow.</attrdef>
+        <attrdefs>NWIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>empty cell</edomv>
+            <edomvd>data not available</edomvd>
+            <edomvds>NWIS</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>A</edomv>
+            <edomvd>'A' indicates the value was approved for publication during the record working process by the USGS at the Wyoming-Montana Water Science Center.</edomvd>
+            <edomvds>NWIS</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Turbidity.FNU</attrlabl>
+        <attrdef>The turbidity of the water sample.</attrdef>
+        <attrdefs>NWIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>empty cell</edomv>
+            <edomvd>data not available</edomvd>
+            <edomvds>producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>1.1</rdommin>
+            <rdommax>149.0</rdommax>
+            <attrunit>formazin nephelometric units, FNUs</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Turbidity.R</attrlabl>
+        <attrdef>The remark code for turbidity.</attrdef>
+        <attrdefs>NWIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>empty cell</edomv>
+            <edomvd>data not available</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>A</edomv>
+            <edomvd>'A' indicates the value was approved for publication during the record working process by the USGS at the Wyoming-Montana Water Science Center</edomvd>
+            <edomvds>NWIS</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>SSC.ABS.mgL</attrlabl>
+        <attrdef>The acoustic value from the LISST-ABS monitor, in uncalibrated suspended-sediment concentration units</attrdef>
+        <attrdefs>NWIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>empty cell</edomv>
+            <edomvd>data not available</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>1</rdommin>
+            <rdommax>262</rdommax>
+            <attrunit>milligrams per liter, mg/L</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>SSC.ABS.R</attrlabl>
+        <attrdef>The remark code for the acoustic value.</attrdef>
+        <attrdefs>NWIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>empty cell</edomv>
+            <edomvd>data not available</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>A</edomv>
+            <edomvd>'A' indicates the value was approved for publication during the record working process by the USGS at the Wyoming-Montana Water Science Center.</edomvd>
+            <edomvds>NWIS</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Ca.filtered.mgL</attrlabl>
+        <attrdef>The value of calcium for the water sample, filtered with a 0.45 microgram filter.</attrdef>
+        <attrdefs>NWIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>empty cell</edomv>
+            <edomvd>data not available</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>31.7</rdommin>
+            <rdommax>73.8</rdommax>
+            <attrunit>milligrams per liter, mg/L</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Mg.filtered.mgL</attrlabl>
+        <attrdef>The value of magnesium for the water sample, filtered with a 0.45 microgram filter.</attrdef>
+        <attrdefs>NWIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>empty cell</edomv>
+            <edomvd>data not available</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>5.25</rdommin>
+            <rdommax>16.6</rdommax>
+            <attrunit>milligrams per liter, mg/L</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>As.filtered.ugL</attrlabl>
+        <attrdef>The value of arsenic for the water sample, filtered with a 0.45 microgram filter.</attrdef>
+        <attrdefs>NWIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>empty cell</edomv>
+            <edomvd>data not available</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>7.1</rdommin>
+            <rdommax>23.9</rdommax>
+            <attrunit>micrograms per liter, ug/L</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>As.total.ugL</attrlabl>
+        <attrdef>The value of arsenic for the unfiltered total recoverable water sample.</attrdef>
+        <attrdefs>NWIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>empty cell</edomv>
+            <edomvd>data not available</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>9.5</rdommin>
+            <rdommax>58.7</rdommax>
+            <attrunit>micrograms per liter, ug/L</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Cd.filtered.ugL</attrlabl>
+        <attrdef>The value of cadmium for the water sample, filtered with a 0.45 microgram filter.</attrdef>
+        <attrdefs>NWIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>empty cell</edomv>
+            <edomvd>data not available</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.045</rdommin>
+            <rdommax>0.19</rdommax>
+            <attrunit>micrograms per liter, ug/L</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Cd.total.ugL</attrlabl>
+        <attrdef>The value of cadmium for the unfiltered total recoverable water sample.</attrdef>
+        <attrdefs>NWIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>empty cell</edomv>
+            <edomvd>data not available</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.08</rdommin>
+            <rdommax>2.14</rdommax>
+            <attrunit>micrograms per liter, ug/L</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Cu.filtered.ugL</attrlabl>
+        <attrdef>The value of copper for the water sample, filtered with a 0.45 microgram filter.</attrdef>
+        <attrdefs>NWIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>empty cell</edomv>
+            <edomvd>data not available</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>3.5</rdommin>
+            <rdommax>37.7</rdommax>
+            <attrunit>micrograms per liter, ug/L</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Cu.total.ugL</attrlabl>
+        <attrdef>The value of copper for the unfiltered total recoverable water sample.</attrdef>
+        <attrdefs>NWIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>empty cell</edomv>
+            <edomvd>data not available</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>10.9</rdommin>
+            <rdommax>529.0</rdommax>
+            <attrunit>micrograms per liter, ug/L</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Fe.total.ugL</attrlabl>
+        <attrdef>The value of iron for the unfiltered total recoverable water sample.</attrdef>
+        <attrdefs>NWIS</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>90</rdommin>
+            <rdommax>8350</rdommax>
+            <attrunit>micrograms per liter, ug/L</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Fe.filtered.ugL</attrlabl>
+        <attrdef>The value of iron for the water sample, filtered with a 0.45 microgram filter.</attrdef>
+        <attrdefs>NWIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>empty cell</edomv>
+            <edomvd>data not available</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>7.9</rdommin>
+            <rdommax>239.0</rdommax>
+            <attrunit>micrograms per liter, ug/L</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Pb.filtered.ugL</attrlabl>
+        <attrdef>The value of lead for the water sample, filtered with a 0.45 microgram filter.</attrdef>
+        <attrdefs>NWIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>empty cell</edomv>
+            <edomvd>data not available</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.035</rdommin>
+            <rdommax>2.41</rdommax>
+            <attrunit>micrograms per liter, ug/L</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Pb.total.ugL</attrlabl>
+        <attrdef>The value of lead for the unfiltered total recoverable water sample.</attrdef>
+        <attrdefs>NWIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>empty cell</edomv>
+            <edomvd>data not available</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.7</rdommin>
+            <rdommax>72.3</rdommax>
+            <attrunit>micrograms per liter, ug/L</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Mn.total.ugL</attrlabl>
+        <attrdef>The value of manganese for the unfiltered total recoverable water sample.</attrdef>
+        <attrdefs>NWIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>empty cell</edomv>
+            <edomvd>data not available</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>32.1</rdommin>
+            <rdommax>783.0</rdommax>
+            <attrunit>micrograms per liter/ug/L</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Mn.filtered.ugL</attrlabl>
+        <attrdef>The value of manganese for the water sample, filtered with a 0.45 microgram filter.</attrdef>
+        <attrdefs>NWIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>empty cell</edomv>
+            <edomvd>data not available</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>6.07</rdommin>
+            <rdommax>73.4</rdommax>
+            <attrunit>micrograms per liter, ug/L</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Zn.filtered.ugL</attrlabl>
+        <attrdef>The value of zinc for the water sample, filtered with a 0.45 microgram filter.</attrdef>
+        <attrdefs>NWIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>empty cell</edomv>
+            <edomvd>data not available</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>2.1</rdommin>
+            <rdommax>25.5</rdommax>
+            <attrunit>micrograms per liter, ug/L</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Zn.total.ugL</attrlabl>
+        <attrdef>The value of zinc for the unfiltered total recoverable water sample.</attrdef>
+        <attrdefs>NWIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>empty cell</edomv>
+            <edomvd>data not available</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>8</rdommin>
+            <rdommax>460</rdommax>
+            <attrunit>micrograms per liter, ug/L</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>SSC.fines.pct</attrlabl>
+        <attrdef>The value of suspended-sediment concentration, in percent of particles less that 0.062 millimeters in size for the water sample.</attrdef>
+        <attrdefs>NWIS</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>38</rdommin>
+            <rdommax>87</rdommax>
+            <attrunit>percent, %</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>SSC.mgL</attrlabl>
+        <attrdef>The value of suspended-sediment concentration for the water sample.</attrdef>
+        <attrdefs>NWIS</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>3</rdommin>
+            <rdommax>497</rdommax>
+            <attrunit>milligrams per liter, mg/L</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+    </detailed>
+  </eainfo>
+  <distinfo>
+    <distrib>
+      <cntinfo>
+        <cntperp>
+          <cntper>GS ScienceBase</cntper>
+          <cntorg>U.S. Geological Survey</cntorg>
+        </cntperp>
+        <cntaddr>
+          <addrtype>mailing address</addrtype>
+          <address>Denver Federal Center, Building 810, Mail Stop 302</address>
+          <city>Denver</city>
+          <state>CO</state>
+          <postal>80225</postal>
+          <country>United States</country>
+        </cntaddr>
+        <cntvoice>1-888-275-8747</cntvoice>
+        <cntemail>sciencebase@usgs.gov</cntemail>
+      </cntinfo>
+    </distrib>
+    <distliab>Unless otherwise stated, all data, metadata and related materials are considered to satisfy the quality standards relative to the purpose for which the data were collected. Although these data and associated metadata have been reviewed for accuracy and completeness and approved for release by the U.S. Geological Survey (USGS), no warranty expressed or implied is made regarding the display or utility of the data on any other system or for general or scientific purposes, nor shall the act of distribution constitute any such warranty.</distliab>
+    <stdorder>
+      <digform>
+        <digtinfo>
+          <formname>Digital Data</formname>
+        </digtinfo>
+        <digtopt>
+          <onlinopt>
+            <computer>
+              <networka>
+                <networkr>https://doi.org/10.5066/P9330BXM</networkr>
+              </networka>
+            </computer>
+          </onlinopt>
+        </digtopt>
+      </digform>
+      <fees>None</fees>
+    </stdorder>
+  </distinfo>
+  <metainfo>
+    <metd>20230810</metd>
+    <metc>
+      <cntinfo>
+        <cntperp>
+          <cntper>Christopher A. Ellison</cntper>
+          <cntorg>U.S. Geological Survey</cntorg>
+        </cntperp>
+        <cntpos>Hydrologist</cntpos>
+        <cntaddr>
+          <addrtype>mailing and physical</addrtype>
+          <address>3162 Bozeman Ave</address>
+          <city>Helena</city>
+          <state>MT</state>
+          <postal>59601</postal>
+          <country>USA</country>
+        </cntaddr>
+        <cntvoice>406-431-0210</cntvoice>
+        <cntemail>cellison@usgs.gov</cntemail>
+      </cntinfo>
+    </metc>
+    <metstdn>FGDC Biological Data Profile of the Content Standard for Digital Geospatial Metadata</metstdn>
+    <metstdv>FGDC-STD-001.1-1999</metstdv>
+  </metainfo>
+</metadata>

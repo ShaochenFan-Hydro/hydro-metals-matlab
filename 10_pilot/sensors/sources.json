@@ -1,0 +1,303 @@
+[
+  {
+    "file": "usgs_catalog.rdb",
+    "source": "https://waterservices.usgs.gov/nwis/site/?format=rdb&sites=12324200,12324400,12323800,12340500&seriesCatalogOutput=true&parameterCd=00060,63680&siteStatus=all",
+    "bytes": 109966,
+    "sha256": "a5c5dd3692519e11585b23716c6566c1add8b09924ab45fd002a035370366234",
+    "saved_utc": "2026-12-27T15:23:12.272602+00:00"
+  },
+  {
+    "file": "FY24.json",
+    "source": "https://www.sciencebase.gov/catalog/item/693b3f60d4be0227fbb5a07b?format=json",
+    "bytes": 10348,
+    "sha256": "339009dbedbc4c800f0cb4e5001eb12f4d2c1abeda18b00a3ae4ef2b77e551db",
+    "saved_utc": "2026-12-27T15:23:35.603229+00:00"
+  },
+  {
+    "file": "Ellison.json",
+    "source": "https://www.sciencebase.gov/catalog/item/64879df5d34ef77fcafe1cd1?format=json",
+    "bytes": 12348,
+    "sha256": "2c8693c049a6db26a343d78b3c10b2989a7e8989596115bbc56a6e1fece2812a",
+    "saved_utc": "2026-12-27T15:23:35.481092+00:00"
+  },
+  {
+    "file": "12324200_2021.rdb.gz",
+    "source": "https://nwis.waterservices.usgs.gov/nwis/iv/?format=rdb&sites=12324200&startDT=2020-10-01&endDT=2021-09-30&parameterCd=00060,63680&siteStatus=all",
+    "bytes": 90539,
+    "sha256": "fbb7647df99f5d7697dba9c803c0bc9d98a96f93755e9b5eee6150e9a36d757b",
+    "saved_utc": "2026-12-27T15:23:43.464721+00:00"
+  },
+  {
+    "file": "12324400_2021.rdb.gz",
+    "source": "https://nwis.waterservices.usgs.gov/nwis/iv/?format=rdb&sites=12324400&startDT=2020-10-01&endDT=2021-09-30&parameterCd=00060,63680&siteStatus=all",
+    "bytes": 76955,
+    "sha256": "6a304c17af3f6107564d4f4f394163b8f3f8a79220f34e7ffea21d27b5cb5e4a",
+    "saved_utc": "2026-12-27T15:23:43.597347+00:00"
+  },
+  {
+    "file": "12323800_2021.rdb.gz",
+    "source": "https://nwis.waterservices.usgs.gov/nwis/iv/?format=rdb&sites=12323800&startDT=2020-10-01&endDT=2021-09-30&parameterCd=00060,63680&siteStatus=all",
+    "bytes": 89734,
+    "sha256": "9aa3f4a201cb4e8e4ab94065d7204cb0dd1b09cccf9d99c8e1b2805b19619dbf",
+    "saved_utc": "2026-12-27T15:23:55.568713+00:00"
+  },
+  {
+    "file": "12340500_2021.rdb.gz",
+    "source": "https://nwis.waterservices.usgs.gov/nwis/iv/?format=rdb&sites=12340500&startDT=2020-10-01&endDT=2021-09-30&parameterCd=00060,63680&siteStatus=all",
+    "bytes": 96381,
+    "sha256": "dc028ac82804dae6a6c789fd75a44b7cb6d83a9f4f0bc1820498afeae2ee30fd",
+    "saved_utc": "2026-12-27T15:23:45.983001+00:00"
+  },
+  {
+    "file": "12324200_2022.rdb.gz",
+    "source": "https://nwis.waterservices.usgs.gov/nwis/iv/?format=rdb&sites=12324200&startDT=2021-10-01&endDT=2022-09-30&parameterCd=00060,63680&siteStatus=all",
+    "bytes": 106510,
+    "sha256": "f3f42e42753a1b598bda8cb2896a6fc787f80fe3b301dfe7a98dde2f0c6c2081",
+    "saved_utc": "2026-12-27T15:23:58.270337+00:00"
+  },
+  {
+    "file": "12324400_2022.rdb.gz",
+    "source": "https://nwis.waterservices.usgs.gov/nwis/iv/?format=rdb&sites=12324400&startDT=2021-10-01&endDT=2022-09-30&parameterCd=00060,63680&siteStatus=all",
+    "bytes": 101144,
+    "sha256": "3b159ca09433baa676f00b9f75974742a42db5988bce5a01a77c070a95239472",
+    "saved_utc": "2026-12-27T15:24:04.105215+00:00"
+  },
+  {
+    "file": "12323800_2022.rdb.gz",
+    "source": "https://nwis.waterservices.usgs.gov/nwis/iv/?format=rdb&sites=12323800&startDT=2021-10-01&endDT=2022-09-30&parameterCd=00060,63680&siteStatus=all",
+    "bytes": 107830,
+    "sha256": "257ab987a27362341890c0945ab301de4a93ae47907881f2ff79a8129f8d9f37",
+    "saved_utc": "2026-12-27T15:23:57.594054+00:00"
+  },
+  {
+    "file": "12340500_2022.rdb.gz",
+    "source": "https://nwis.waterservices.usgs.gov/nwis/iv/?format=rdb&sites=12340500&startDT=2021-10-01&endDT=2022-09-30&parameterCd=00060,63680&siteStatus=all",
+    "bytes": 116656,
+    "sha256": "a178f03a6ed0d36c7a53baf548022313a81e6a12d4510a4a99f969e91fbe5f23",
+    "saved_utc": "2026-12-27T15:24:09.090157+00:00"
+  },
+  {
+    "file": "12324200_2023.rdb.gz",
+    "source": "https://nwis.waterservices.usgs.gov/nwis/iv/?format=rdb&sites=12324200&startDT=2022-10-01&endDT=2023-09-30&parameterCd=00060,63680&siteStatus=all",
+    "bytes": 114106,
+    "sha256": "17a56f7a77941eb23a8a663e678cb0a9ce5956d3d7ac25cb2f2107c93060a1d0",
+    "saved_utc": "2026-12-27T15:24:13.690068+00:00"
+  },
+  {
+    "file": "12324400_2023.rdb.gz",
+    "source": "https://nwis.waterservices.usgs.gov/nwis/iv/?format=rdb&sites=12324400&startDT=2022-10-01&endDT=2023-09-30&parameterCd=00060,63680&siteStatus=all",
+    "bytes": 99753,
+    "sha256": "053368fa50bab7d263f014db80e9f8758e4e770b529938deaa814fc9f33533f4",
+    "saved_utc": "2026-12-27T15:24:16.856900+00:00"
+  },
+  {
+    "file": "12323800_2023.rdb.gz",
+    "source": "https://nwis.waterservices.usgs.gov/nwis/iv/?format=rdb&sites=12323800&startDT=2022-10-01&endDT=2023-09-30&parameterCd=00060,63680&siteStatus=all",
+    "bytes": 105750,
+    "sha256": "6df5a76b82a5ab475644cd81fa08d7d1316fac1b27edb65141bfb745fa082430",
+    "saved_utc": "2026-12-27T15:24:16.347794+00:00"
+  },
+  {
+    "file": "12340500_2023.rdb.gz",
+    "source": "https://nwis.waterservices.usgs.gov/nwis/iv/?format=rdb&sites=12340500&startDT=2022-10-01&endDT=2023-09-30&parameterCd=00060,63680&siteStatus=all",
+    "bytes": 126622,
+    "sha256": "ac938eebf546e805daf19fbaae6560f362a21475a746ef882f45d6c5bb0e3daa",
+    "saved_utc": "2026-12-27T15:24:29.243553+00:00"
+  },
+  {
+    "file": "12324200_2024.rdb.gz",
+    "source": "https://nwis.waterservices.usgs.gov/nwis/iv/?format=rdb&sites=12324200&startDT=2023-10-01&endDT=2024-09-30&parameterCd=00060,63680&siteStatus=all",
+    "bytes": 126424,
+    "sha256": "ba5f26d451b7bcfee6f0ce7e161e5d31132d3403c6ddf45a937e66e372e8b3c4",
+    "saved_utc": "2026-12-27T15:24:29.038801+00:00"
+  },
+  {
+    "file": "12324400_2024.rdb.gz",
+    "source": "https://nwis.waterservices.usgs.gov/nwis/iv/?format=rdb&sites=12324400&startDT=2023-10-01&endDT=2024-09-30&parameterCd=00060,63680&siteStatus=all",
+    "bytes": 111210,
+    "sha256": "208390195b3ce4e53fd84cef3864b823783b641ea99f21212dd6e4c86d95e80d",
+    "saved_utc": "2026-12-27T15:24:35.122094+00:00"
+  },
+  {
+    "file": "12323800_2024.rdb.gz",
+    "source": "https://nwis.waterservices.usgs.gov/nwis/iv/?format=rdb&sites=12323800&startDT=2023-10-01&endDT=2024-09-30&parameterCd=00060,63680&siteStatus=all",
+    "bytes": 118204,
+    "sha256": "af7ed2ce148541501a4df76ed97f3b3eb88c4fb84c5019ee06953dd0a241fdb5",
+    "saved_utc": "2026-12-27T15:24:34.734252+00:00"
+  },
+  {
+    "file": "12340500_2024.rdb.gz",
+    "source": "https://nwis.waterservices.usgs.gov/nwis/iv/?format=rdb&sites=12340500&startDT=2023-10-01&endDT=2024-09-30&parameterCd=00060,63680&siteStatus=all",
+    "bytes": 123961,
+    "sha256": "a1749d0a83747fb87db2af96c0dccecb941f74c04340da8021f36c15bb21360d",
+    "saved_utc": "2026-12-27T15:24:40.587573+00:00"
+  },
+  {
+    "file": "12324200_2019.rdb.gz",
+    "source": "https://nwis.waterservices.usgs.gov/nwis/iv/?format=rdb&sites=12324200&startDT=2018-10-01&endDT=2019-09-30&parameterCd=00060,63680&siteStatus=all",
+    "bytes": 159542,
+    "sha256": "aa5aed40c0d5cfc0929af6dc6803626a0a2bc39c171748acd57165bc43c00bd6",
+    "saved_utc": "2026-12-27T15:24:56.392890+00:00"
+  },
+  {
+    "file": "12324400_2019.rdb.gz",
+    "source": "https://nwis.waterservices.usgs.gov/nwis/iv/?format=rdb&sites=12324400&startDT=2018-10-01&endDT=2019-09-30&parameterCd=00060,63680&siteStatus=all",
+    "bytes": 156451,
+    "sha256": "384a241d1b2c0778f528d62a1c140a96e366f21b36ff6db120c6687c8cea884a",
+    "saved_utc": "2026-12-27T15:24:54.136486+00:00"
+  },
+  {
+    "file": "12323800_2019.rdb.gz",
+    "source": "https://nwis.waterservices.usgs.gov/nwis/iv/?format=rdb&sites=12323800&startDT=2018-10-01&endDT=2019-09-30&parameterCd=00060,63680&siteStatus=all",
+    "bytes": 85563,
+    "sha256": "f3c4f6a14ca2bbd580f46044383f305785eee1213e2a64faab685825b4a80ab9",
+    "saved_utc": "2026-12-27T15:24:46.729895+00:00"
+  },
+  {
+    "file": "12340500_2019.rdb.gz",
+    "source": "https://nwis.waterservices.usgs.gov/nwis/iv/?format=rdb&sites=12340500&startDT=2018-10-01&endDT=2019-09-30&parameterCd=00060,63680&siteStatus=all",
+    "bytes": 92030,
+    "sha256": "445198696c716495aa25b739cd4cedcc35ad8475701cea0048a1a82a0883f071",
+    "saved_utc": "2026-12-27T15:24:51.339533+00:00"
+  },
+  {
+    "file": "12324200_2020.rdb.gz",
+    "source": "https://nwis.waterservices.usgs.gov/nwis/iv/?format=rdb&sites=12324200&startDT=2019-10-01&endDT=2020-09-30&parameterCd=00060,63680&siteStatus=all",
+    "bytes": 138440,
+    "sha256": "c00bd6735623a50a6d22831db3e172cc7f9aa73879005279a57532143719cfe2",
+    "saved_utc": "2026-12-27T15:25:02.246642+00:00"
+  },
+  {
+    "file": "12324400_2020.rdb.gz",
+    "source": "https://nwis.waterservices.usgs.gov/nwis/iv/?format=rdb&sites=12324400&startDT=2019-10-01&endDT=2020-09-30&parameterCd=00060,63680&siteStatus=all",
+    "bytes": 125464,
+    "sha256": "96237bc34718e8acb270c877eedba39b4a4136a7b31c4c6007d384cca5c6f3cf",
+    "saved_utc": "2026-12-27T15:25:02.177828+00:00"
+  },
+  {
+    "file": "12323800_2020.rdb.gz",
+    "source": "https://nwis.waterservices.usgs.gov/nwis/iv/?format=rdb&sites=12323800&startDT=2019-10-01&endDT=2020-09-30&parameterCd=00060,63680&siteStatus=all",
+    "bytes": 92955,
+    "sha256": "e355cbb749620c52428b27ccbf8ab04a10d639a89c69da59138fccb310f096ef",
+    "saved_utc": "2026-12-27T15:25:05.062168+00:00"
+  },
+  {
+    "file": "12340500_2020.rdb.gz",
+    "source": "https://nwis.waterservices.usgs.gov/nwis/iv/?format=rdb&sites=12340500&startDT=2019-10-01&endDT=2020-09-30&parameterCd=00060,63680&siteStatus=all",
+    "bytes": 104625,
+    "sha256": "5a23a9c70e47343ece07a72784ec51592b1ed57b34df850e088a50bf84e33265",
+    "saved_utc": "2026-12-27T15:25:14.483229+00:00"
+  },
+  {
+    "file": "12324200_2018.rdb.gz",
+    "source": "https://nwis.waterservices.usgs.gov/nwis/iv/?format=rdb&sites=12324200&startDT=2017-10-01&endDT=2018-09-30&parameterCd=00060,63680&siteStatus=all",
+    "bytes": 97489,
+    "sha256": "c8c415f92c858fb662333f2fe3f70183959179a34e5ba882a4806022f0880e1f",
+    "saved_utc": "2026-12-27T15:25:23.298604+00:00"
+  },
+  {
+    "file": "12324400_2018.rdb.gz",
+    "source": "https://nwis.waterservices.usgs.gov/nwis/iv/?format=rdb&sites=12324400&startDT=2017-10-01&endDT=2018-09-30&parameterCd=00060,63680&siteStatus=all",
+    "bytes": 93434,
+    "sha256": "89a524024b8fda11c60eb5740ba6f7c344c8d47ff922d1d24fde01066a59f7e4",
+    "saved_utc": "2026-12-27T15:25:12.420109+00:00"
+  },
+  {
+    "file": "12323800_2018.rdb.gz",
+    "source": "https://nwis.waterservices.usgs.gov/nwis/iv/?format=rdb&sites=12323800&startDT=2017-10-01&endDT=2018-09-30&parameterCd=00060,63680&siteStatus=all",
+    "bytes": 89114,
+    "sha256": "aec8cec5126cc66ef466a032f034059a3922510a842710db6b6dfdcfbd611233",
+    "saved_utc": "2026-12-27T15:25:15.631522+00:00"
+  },
+  {
+    "file": "12340500_2018.rdb.gz",
+    "source": "https://nwis.waterservices.usgs.gov/nwis/iv/?format=rdb&sites=12340500&startDT=2017-10-01&endDT=2018-09-30&parameterCd=00060,63680&siteStatus=all",
+    "bytes": 102534,
+    "sha256": "b11256e5607dcc6a389894ba2d1c95f90d9f64e2bfb753bebb1fea05e1cd20bb",
+    "saved_utc": "2026-12-27T15:25:22.736055+00:00"
+  },
+  {
+    "file": "12324200_2017.rdb.gz",
+    "source": "https://nwis.waterservices.usgs.gov/nwis/iv/?format=rdb&sites=12324200&startDT=2016-10-01&endDT=2017-09-30&parameterCd=00060,63680&siteStatus=all",
+    "bytes": 101298,
+    "sha256": "8f530a5fb8cef7ac7cd26a38695144fff0beda15c2b2f8572bcbeb3c3cafd9f0",
+    "saved_utc": "2026-12-27T15:25:32.142837+00:00"
+  },
+  {
+    "file": "12324400_2017.rdb.gz",
+    "source": "https://nwis.waterservices.usgs.gov/nwis/iv/?format=rdb&sites=12324400&startDT=2016-10-01&endDT=2017-09-30&parameterCd=00060,63680&siteStatus=all",
+    "bytes": 85620,
+    "sha256": "e446adfc8a116a6a5dfd68e4e1df35e3cb8b5f55dcd2abdb6fb12f0494c1b31a",
+    "saved_utc": "2026-12-27T15:25:25.987094+00:00"
+  },
+  {
+    "file": "12323800_2017.rdb.gz",
+    "source": "https://nwis.waterservices.usgs.gov/nwis/iv/?format=rdb&sites=12323800&startDT=2016-10-01&endDT=2017-09-30&parameterCd=00060,63680&siteStatus=all",
+    "bytes": 83121,
+    "sha256": "cfd5c4616406c389beb008e708403fba2ad7652eb4cbfa5b5a6774ecf221e55c",
+    "saved_utc": "2026-12-27T15:25:49.816097+00:00"
+  },
+  {
+    "file": "12340500_2017.rdb.gz",
+    "source": "https://nwis.waterservices.usgs.gov/nwis/iv/?format=rdb&sites=12340500&startDT=2016-10-01&endDT=2017-09-30&parameterCd=00060,63680&siteStatus=all",
+    "bytes": 84051,
+    "sha256": "a6958598cdd8b6acf522a3abf95155a5fc309d05f561595f065a1bfe0a610be5",
+    "saved_utc": "2026-12-27T15:25:40.883121+00:00"
+  },
+  {
+    "file": "12324200_2016.rdb.gz",
+    "source": "https://nwis.waterservices.usgs.gov/nwis/iv/?format=rdb&sites=12324200&startDT=2015-10-01&endDT=2016-09-30&parameterCd=00060,63680&siteStatus=all",
+    "bytes": 90989,
+    "sha256": "1214cbb3a988356cd10db86115a8a6d3c32447b8ff9c13909f0a121ef6866730",
+    "saved_utc": "2026-12-27T15:26:01.406477+00:00"
+  },
+  {
+    "file": "12324400_2016.rdb.gz",
+    "source": "https://nwis.waterservices.usgs.gov/nwis/iv/?format=rdb&sites=12324400&startDT=2015-10-01&endDT=2016-09-30&parameterCd=00060,63680&siteStatus=all",
+    "bytes": 84503,
+    "sha256": "482ea232c6bc343bff48f1c41744b1ea10538dd0ef08b7b7a50e1c514ed864de",
+    "saved_utc": "2026-12-27T15:25:45.329760+00:00"
+  },
+  {
+    "file": "12323800_2016.rdb.gz",
+    "source": "https://nwis.waterservices.usgs.gov/nwis/iv/?format=rdb&sites=12323800&startDT=2015-10-01&endDT=2016-09-30&parameterCd=00060,63680&siteStatus=all",
+    "bytes": 87165,
+    "sha256": "b12e7bb7190359ce18be3ca0a561f1cf112deae52af1bd310c5163b5cd8886f6",
+    "saved_utc": "2026-12-27T15:25:51.647686+00:00"
+  },
+  {
+    "file": "12340500_2016.rdb.gz",
+    "source": "https://nwis.waterservices.usgs.gov/nwis/iv/?format=rdb&sites=12340500&startDT=2015-10-01&endDT=2016-09-30&parameterCd=00060,63680&siteStatus=all",
+    "bytes": 90928,
+    "sha256": "569dae9708f8291882e2dc20555451f4b9c91f09991d819266d5b95db32e76a9",
+    "saved_utc": "2026-12-27T15:26:10.269529+00:00"
+  },
+  {
+    "file": "FY24_FY24_Clark_Fork_Metadata.xml",
+    "source": "https://www.sciencebase.gov/catalog/file/get/693b3f60d4be0227fbb5a07b?f=__disk__d3%2F2d%2F39%2Fd32d39f34a5801ee23f0047de4cd41da57f13ae9",
+    "bytes": 62497,
+    "sha256": "fc3f7adec1e7216d3a2124bc12c299ef3117a2c9fcd29777b0be3be708c8b822",
+    "saved_utc": "2026-12-27T15:25:52.241353+00:00"
+  },
+  {
+    "file": "FY24_FY24_Clark_Fork_Water_Quality_Data.csv",
+    "source": "https://www.sciencebase.gov/catalog/file/get/693b3f60d4be0227fbb5a07b?f=__disk__50%2Fd5%2F0a%2F50d50a7ed2ac6df6b2242084032061a927ff6ec4",
+    "bytes": 59631,
+    "sha256": "fe463ec3e018afeb89d2a628545a0dafdd661e1776417490eda7b9613a44c732",
+    "saved_utc": "2026-12-27T15:25:53.097668+00:00"
+  },
+  {
+    "file": "Ellison_GrantKohrsWaterQualityDataSet.csv",
+    "source": "https://www.sciencebase.gov/catalog/file/get/64879df5d34ef77fcafe1cd1?f=__disk__5b%2F68%2F5f%2F5b685f90b9698f24b7b97e9a6c391c04838e3fdc",
+    "bytes": 7896,
+    "sha256": "0601efb94f2676c7043e339f5afa3f75b120314bbe5b631dedec1bc5261dbb2f",
+    "saved_utc": "2026-12-27T15:27:26.159887+00:00"
+  },
+  {
+    "file": "Ellison_GrantKohrsWaterQualityDataset.xml",
+    "source": "https://www.sciencebase.gov/catalog/file/get/64879df5d34ef77fcafe1cd1?f=__disk__8f%2F8d%2F56%2F8f8d564ff013105e55281ebca23a2bc61f60ff4a",
+    "bytes": 34136,
+    "sha256": "b4d21f8c6a14bd28a83c8623873d41138a3c4cb165c93b86bc0f113c08ef166b",
+    "saved_utc": "2026-12-27T15:25:54.286044+00:00"
+  }
+]

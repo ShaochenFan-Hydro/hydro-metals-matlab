@@ -1,0 +1,2192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata>
+  <idinfo>
+    <citation>
+      <citeinfo>
+        <origin>Hornberger, Michelle I.</origin>
+        <origin>Short, Terry M.</origin>
+        <pubdate>2022</pubdate>
+        <title>Metal concentrations in seston and water in the Clark Fork River, MT</title>
+        <geoform>tabular digital data</geoform>
+        <pubinfo>
+          <pubplace>Menlo Park, CA</pubplace>
+          <publish>U.S. Geological Survey</publish>
+        </pubinfo>
+        <onlink>https://doi.org/10.5066/P9C9549V</onlink>
+      </citeinfo>
+    </citation>
+    <descript>
+      <abstract>Legacy mine waste from the Clark Fork River in Western Montana has contributed 100 million tons of tailings into the watershed between 1880 and 1982 (E.D. Andrews, Longitudinal dispersion of metals in the Clark Fork River, Montana, Lewis Publishers, 1987). Tailings deposited along the floodplain, streambanks and river channel continue to contribute metal contaminated material into the river in the form of metal-enriched particulate matter or seston, comprising a mixture of organic and inorganic materials (J.N. Moore and S.N. Luoma, Hazardous wastes from large-scale metal extraction: A case study. Environmental Science and Technology, v.24:1278-1285, 1990). Metal enriched seston poses a dietary exposure risk to filter-feeding macroinvertebrates that entrap and ingest suspended materials as a primary food source. Suspended particulate material and dissolved and total recoverable water samples were collected along a metal contamination gradient in 2017 and 2018 in the Clark Fork River and analyzed for metal concentrations to include the highly toxic metals arsenic, cadmium, and copper. Concentrations of seston arsenic (As), cadmium (Cd), and copper (Cu) ranged from 20.7–242 ug As/g, 2.7–16.2 ug Cd/g, and 129–1260 ug Cu/g.  Dissolved (filtered) stream water concentrations ranged from 3.5–21.7 ug As/L, 0.1–0.38 ug Cd/L, and 1.5–12.5 ug Cu/L. Total recoverable (unfiltered) water concentrations ranged from 2.7–22.8 ug As/L, 0.1–0.35 ug Cd/L, and 2.0–14.9 ug Cu/L.  Data presented here represent metal concentrations in water and seston from a mining-impacted river and provide insight to potential exposure of toxic metals to resident filter-feeding aquatic invertebrates.</abstract>
+      <purpose>The Clark Fork River in western Montana has been heavily contaminated by historic mining activities and mine-waste deposits. Metal concentrations in water and suspended particulate material (seston) represent two environmental compartments that could potentially put aquatic species at risk from dissolved or dietary metal exposure. Data presented here represent metal concentrations in water and seston from a mining-impacted river and provide insight to potential exposure of toxic metals to resident filter-feeding aquatic invertebrates.</purpose>
+    </descript>
+    <timeperd>
+      <timeinfo>
+        <mdattim>
+          <sngdate>
+            <caldate>20170804</caldate>
+          </sngdate>
+          <sngdate>
+            <caldate>20170805</caldate>
+          </sngdate>
+          <sngdate>
+            <caldate>20170806</caldate>
+          </sngdate>
+          <sngdate>
+            <caldate>20170807</caldate>
+          </sngdate>
+          <sngdate>
+            <caldate>20170808</caldate>
+          </sngdate>
+          <sngdate>
+            <caldate>20170809</caldate>
+          </sngdate>
+          <sngdate>
+            <caldate>20180802</caldate>
+          </sngdate>
+          <sngdate>
+            <caldate>20180803</caldate>
+          </sngdate>
+          <sngdate>
+            <caldate>20180804</caldate>
+          </sngdate>
+        </mdattim>
+      </timeinfo>
+      <current>ground condition</current>
+    </timeperd>
+    <status>
+      <progress>Complete</progress>
+      <update>None planned</update>
+    </status>
+    <spdom>
+      <bounding>
+        <westbc>-113.9322</westbc>
+        <eastbc>-112.7346</eastbc>
+        <northbc>46.8825</northbc>
+        <southbc>46.2086</southbc>
+      </bounding>
+    </spdom>
+    <keywords>
+      <theme>
+        <themekt>USGS Thesaurus</themekt>
+        <themekey>Water</themekey>
+        <themekey>seston</themekey>
+        <themekey>Metals</themekey>
+        <themekey>Trace-element</themekey>
+      </theme>
+      <theme>
+        <themekt>USGS Metadata Identifier</themekt>
+        <themekey>USGS:61f05417d34e8b818adc32d5</themekey>
+      </theme>
+      <place>
+        <placekt>Getty Thesaurus of Geographic Names</placekt>
+        <placekey>Clark Fork River</placekey>
+      </place>
+      <stratum>
+        <stratkt>USGS Thesaurus</stratkt>
+        <stratkey>Surface Water</stratkey>
+      </stratum>
+      <temporal>
+        <tempkt>USGS Thesaurus: Time Periods</tempkt>
+        <tempkey>Modern</tempkey>
+      </temporal>
+    </keywords>
+    <accconst>none</accconst>
+    <useconst>none</useconst>
+    <ptcontac>
+      <cntinfo>
+        <cntperp>
+          <cntper>Michelle I Hornberger</cntper>
+          <cntorg>WATER: ESP HEIB</cntorg>
+        </cntperp>
+        <cntpos>Physical Scientist</cntpos>
+        <cntaddr>
+          <addrtype>mailing and physical</addrtype>
+          <address>Mail Stop 496, 345 Middlefield Road</address>
+          <city>Menlo Park</city>
+          <state>CA</state>
+          <postal>94025</postal>
+          <country>US</country>
+        </cntaddr>
+        <cntvoice>650-329-4467</cntvoice>
+        <cntemail>mhornber@usgs.gov</cntemail>
+      </cntinfo>
+    </ptcontac>
+    <native>Compiled on a Windows 10 PC using MS Office Excel 16.</native>
+  </idinfo>
+  <dataqual>
+    <attracc>
+      <attraccr>Standard reference materials with known properties were processed in parallel with field samples to determine percent recoveries of each reported element.</attraccr>
+    </attracc>
+    <logic>Replicate samples were used to identify data anomalies and characterize variability. Outliers were fully reexamined to either correct or ensure legitimacy.</logic>
+    <complete>Data set is considered complete for the information presented, as described in the abstract. Users are advised to read the rest of the metadata record carefully for additional details.</complete>
+    <posacc>
+      <horizpa>
+        <horizpar>Field sites were located by GPS and checked by plotting in Google Earth.</horizpar>
+      </horizpa>
+      <vertacc>
+        <vertaccr>No formal positional accuracy tests were conducted</vertaccr>
+      </vertacc>
+    </posacc>
+    <lineage>
+      <procstep>
+        <procdesc>FIELD:
+Seston samples were collected at 10 sites in the Clark Fork River watershed including 2 sites in Silver Bow Creek, 7 sites in the mainstem of the Clark Fork River and 1 site in the Blackfoot River (Fig. 1). The confluence of Warm Springs and Silver Bow Creeks marks the beginning of the Clark Fork River and is designated as River km 0 (Table 1). Seston was collected using a sampling device consisting of a PVC frame supporting a 10.2 cm diameter PVC pipe oriented parallel to the flow of stream water.  A fitted compression sleeve was attached to the downstream end of the pipe and used to hold in place an acid-washed 200um mesh Nitex screen which trapped suspended materials flowing through the pipe (Fig. 2). Prior to deployment the bottom of the intake pipe on each sampler was adjusted to a height of 5 cm above the stream bottom. At each site three samplers were deployed in the stream channel near the head of the riffle targeted for collection of filter-feeding macroinvertebrates. Samplers were positioned to best represent flow conditions immediately upstream of the invertebrate sampling area; accordingly, sampler dispersal distances varied among sites depending upon riffle size. Each sampler was held in place with stakes. 
+Depth of water and time of sampler deployment were recorded for each sampler (Table 1). Flow velocity (m/s) was measured 20cm upstream of the mouth of the inlet pipe immediately after deployment and just prior to removal using an acoustic flow meter. Flow velocities were determined at 15 second intervals and averaged over a 2-minute period.  Sampler deployment times ranged from 50-75 minutes and adjusted on a site-specific bases to allow capture of sufficient material for analysis and minimize clogging of the screens. 
+At the end of each deployment period, samplers were removed from the stream and screens with attached seston removed from the holder, folded to avoid sample loss, placed in a pre-labeled plastic bag and frozen using dry ice. Whole water samples were collected upstream of each sampler location using an inverted acid-cleaned 500mL Nalgene bottle and composited into a single sample. Three 20mL sub-samples were collected from the composite water sample and each filtered using a 0.45 um syringe filter into a pre-acidified vial. In addition, three 20mL sub-samples of whole water samples (unfiltered) were removed from the composite water sample and placed in pre-acidified vials.</procdesc>
+        <procdate>20180804</procdate>
+      </procstep>
+      <procstep>
+        <procdesc>ANALYSIS:
+In the laboratory, individual seston samples (one for each of the three samplers per site) were processed by thawing the frozen screen samples at room temperature, rinsing with ultrapure Milli-Q water into a pre-weighted acid washed petri dish, drying at 40C, and reweighing to determine the amount of seston captured.  Amount of seston accumulated as a function of sampler deployment time and flow velocity was used to calculate particulate matter accumulation rate (mg dry wt./minute) and concentration (µg dry wt./liter) (Table 5).  Subsequently, the dried seston was homogenized by grinding using a mortar and pestle and stored in scintillation vials for additional analyses. 
+Two portions of dried seston were removed from each vial, one for determination of organic matter content (ash-free dry mass or AFDM) and a second for determination of seston metal concentrations.  The portion selected for AFDM was placed in pre-weighed porcelain crucibles, re-dried to a constant weight at 70C, and heated in a muffle furnace at 500oC for 2 hours using a modification of AFDM methods described by Baird and Bridgewater (Baird, R. and Bridgewater, L. 2017. Standard methods for the examination of water and wastewater. 23rd edition. Washington, D.C.:  American Public Health Association. The samples were then allowed to cool in a desiccator, re-wetted with a few drops of distilled water to reintroduce water loss due to hydration of clay and other minerals, dried to a constant weight, and weighed to the nearest 0.01 mg. 
+The portion of dried seston used for determination of metal concentrations was processed using a modification of the procedure described by Cain and others (Cain, D.J., Luoma, S.N., Carter, J.L., and Fend, S.V., 1992, Aquatic insects as bioindicators of trace element contamination in cobble-bottom rivers and streams: Canadian Journal of Fisheries and Aquatic Sciences, v. 49, no.10, p. 2141-2154.1992). The sample was first placed in pre-weighed scintillation vials, dried for 12 hours at 40oC, cooled at room temperature in a desiccator and re-weighed to the nearest 0.01 mg. Ten mL of Ultrex nitric acid (HNO3) were dispensed into each vial and heated at low temperature with reflux for a period of 5 days or until a clear liquid remained.  Following digestion, samples were evaporated to dryness, reconstituted with dilute hydrochloric acid (0.5N HCl), and filtered into clean vessels using a 0.45 m membrane syringe filter.  Samples were diluted 1:10 with ultra-pure water prior to analysis by Inductively Coupled Plasma Optical Emission Spectroscopy (ICP-OES). Procedural blanks and standard reference material (SRM 2711a, Montana Soil) were routinely analyzed along with the field samples (Table 6). Acidified water samples were analyzed directly by ICP-OES without additional sample preparation. Concentrations of arsenic, cadmium, copper, iron, manganese nickel, lead, and zinc in seston, dissolved water and unfiltered water samples are reported in Tables 2,3 and 4, respectively.</procdesc>
+        <procdate>2018</procdate>
+      </procstep>
+      <procstep>
+        <procdesc>Datasets transcribed from physical notes into tabular form using MS Excel.</procdesc>
+        <procdate>2022</procdate>
+      </procstep>
+    </lineage>
+  </dataqual>
+  <spdoinfo>
+    <indspref>Geographic Names Information System (GNIS) placenames</indspref>
+    <direct>Point</direct>
+    <ptvctinf>
+      <sdtsterm>
+        <sdtstype>Point</sdtstype>
+        <ptvctcnt>10</ptvctcnt>
+      </sdtsterm>
+    </ptvctinf>
+  </spdoinfo>
+  <spref>
+    <horizsys>
+      <geograph>
+        <latres>1.0E-4</latres>
+        <longres>1.0E-4</longres>
+        <geogunit>Decimal degrees</geogunit>
+      </geograph>
+      <geodetic>
+        <horizdn>World Geodetic System 1984 (WGS84)</horizdn>
+        <ellips>World Geodetic System 1984 (WGS84)</ellips>
+        <semiaxis>6378137.0</semiaxis>
+        <denflat>298.257223563</denflat>
+      </geodetic>
+    </horizsys>
+  </spref>
+  <eainfo>
+    <detailed>
+      <enttyp>
+        <enttypl>Table_1_Site_Parameters.csv</enttypl>
+        <enttypd>Comma Separated Value (CSV) file containing data.</enttypd>
+        <enttypds>Producer defined</enttypds>
+      </enttyp>
+      <attr>
+        <attrlabl>Station Name</attrlabl>
+        <attrdef>Names of stations where collections occurred.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>Silver Bow Creek at Opportunity</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Silver Bow Creek at Warm Springs</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Clark Fork near Galen</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Clark Fork at Deer Lodge</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Clark Fork above Little Blackfoot, near Garrison</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Clark Fork at Goldcreek</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Clark Fork near Drummond</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Clark Fork at Turah Bridge</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Blackfoot River</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Clark Fork above Missoula</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>USGS Staion ID</attrlabl>
+        <attrdef>Monitoring location codes.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>12323600</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12323750</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12323800</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12324200</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12324590</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12324680</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12331800</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12334550</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12340000</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12340500</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>River Km</attrlabl>
+        <attrdef>Distance in kilometers downstream from Warm Springs Creek.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>-14</rdommin>
+            <rdommax>200</rdommax>
+            <attrunit>Kilimeters</attrunit>
+            <attrmres>1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Latitude</attrlabl>
+        <attrdef>Latitudinal coordinate of station.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <udom>Decimal degrees North.</udom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Longitude</attrlabl>
+        <attrdef>Longitudinal coordinate of station.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <udom>Decimal degrees West.</udom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Sample code</attrlabl>
+        <attrdef>Unique ID given to each sample rep.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <udom>Initials of site location followed by sample rep number and type.</udom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Collection date</attrlabl>
+        <attrdef>Date of field sampling.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <udom>MM/DD/YYYY</udom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Mesh size (µm)</attrlabl>
+        <attrdef>Porosity measurement of filtering collection mesh.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>200</rdommin>
+            <rdommax>200</rdommax>
+            <attrunit>Micrometers</attrunit>
+            <attrmres>1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Mesh diameter (cm)</attrlabl>
+        <attrdef>Size of circular filtering mesh used for collecting seston.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>10.2</rdommin>
+            <rdommax>10.2</rdommax>
+            <attrunit>Centemeters</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Main (m) or side (s) channel</attrlabl>
+        <attrdef>Where along the river the collection device was deployed.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>m</edomv>
+            <edomvd>Main channel</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>s</edomv>
+            <edomvd>Side channel</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Sampler placement (left, mid, right channel)</attrlabl>
+        <attrdef>Where in the river the collection device was deployed.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>right</edomv>
+            <edomvd>Right side of channel.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>mid</edomv>
+            <edomvd>Middle of channel.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>left</edomv>
+            <edomvd>Left side of channel.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Deployment time (minutes)</attrlabl>
+        <attrdef>How long the device was deployed for each sample collection.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>46</rdommin>
+            <rdommax>74</rdommax>
+            <attrunit>Minutes</attrunit>
+            <attrmres>1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Stream depth at sampler placement (cm)</attrlabl>
+        <attrdef>Water depth at sampling location.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>24</rdommin>
+            <rdommax>44</rdommax>
+            <attrunit>Centemeters</attrunit>
+            <attrmres>1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Sampler maximum dispersal distance (meters)</attrlabl>
+        <attrdef>Maximum distance sampler was dispersed.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>―</edomv>
+            <edomvd>N/A</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>3</rdommin>
+            <rdommax>18</rdommax>
+            <attrunit>Meters</attrunit>
+            <attrmres>0.5</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Velocity at sampler inlet (m/s)</attrlabl>
+        <attrdef>Water velocity at time of sampling.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.223</rdommin>
+            <rdommax>1.05</rdommax>
+            <attrunit>Meters per Second</attrunit>
+            <attrmres>0.001</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Flow volume (Liters/min)</attrlabl>
+        <attrdef>Amount of water flowing through device.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>104.8</rdommin>
+            <rdommax>494.3</rdommax>
+            <attrunit>Liters per Minute</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+    </detailed>
+    <detailed>
+      <enttyp>
+        <enttypl>Table_4_Seston_Metals.csv</enttypl>
+        <enttypd>Comma Separated Value (CSV) file containing data.</enttypd>
+        <enttypds>Producer defined</enttypds>
+      </enttyp>
+      <attr>
+        <attrlabl>Station Name</attrlabl>
+        <attrdef>Names of stations where collections occurred.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>Silver Bow Creek at Opportunity</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Silver Bow Creek at Warm Springs</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Clark Fork near Galen</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Clark Fork at Deer Lodge</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Clark Fork above Little Blackfoot, near Garrison</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Clark Fork at Goldcreek</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Clark Fork near Drummond</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Clark Fork at Turah Bridge</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Blackfoot River</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Clark Fork above Missoula</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>USGS Staion ID</attrlabl>
+        <attrdef>Monitoring location codes.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>12323600</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12323750</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12323800</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12324200</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12324590</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12324680</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12331800</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12334550</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12340000</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12340500</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>River Km</attrlabl>
+        <attrdef>Distance in kilometers downstream from Warm Springs Creek.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>-14</rdommin>
+            <rdommax>200</rdommax>
+            <attrunit>Kilometers</attrunit>
+            <attrmres>1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Latitude</attrlabl>
+        <attrdef>Latitudinal coordinate of station.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <udom>Decimal degrees North.</udom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Longitude</attrlabl>
+        <attrdef>Longitudinal coordinate of station.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <udom>Decimal degrees West.</udom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Sample code</attrlabl>
+        <attrdef>Unique ID given to each sample rep.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <udom>Initials of site location followed by sample rep number and type.</udom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Collection date</attrlabl>
+        <attrdef>Date of field sampling.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <udom>MM/DD/YYYY</udom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Sampler number</attrlabl>
+        <attrdef>Which sampler was used for collection.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>1</rdommin>
+            <rdommax>3</rdommax>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>As µg/g</attrlabl>
+        <attrdef>Arsenic content found.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>7.1</rdommin>
+            <rdommax>242.5</rdommax>
+            <attrunit>Micrograms per gram</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Cd µg/g</attrlabl>
+        <attrdef>Cadmium content found.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.04</rdommin>
+            <rdommax>16.22</rdommax>
+            <attrunit>Micrograms per gram</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Cu µg/g</attrlabl>
+        <attrdef>Copper content found.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>19.7</rdommin>
+            <rdommax>1343.0</rdommax>
+            <attrunit>Micrograms per gram</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Fe µg/g</attrlabl>
+        <attrdef>Iron content found.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>7569</rdommin>
+            <rdommax>25717</rdommax>
+            <attrunit>Micrograms per gram</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Mn µg/g</attrlabl>
+        <attrdef>Manganese content found.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>1269</rdommin>
+            <rdommax>18932</rdommax>
+            <attrunit>Micrograms per gram</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Ni µg/g</attrlabl>
+        <attrdef>Nickel content found.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>8.7</rdommin>
+            <rdommax>27.9</rdommax>
+            <attrunit>Micrograms per gram</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Pb µg/g</attrlabl>
+        <attrdef>Lead content found.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>9.5</rdommin>
+            <rdommax>163.0</rdommax>
+            <attrunit>Micrograms per gram</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Zn µg/g</attrlabl>
+        <attrdef>Zinc content found.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>72.6</rdommin>
+            <rdommax>2910.0</rdommax>
+            <attrunit>Micrograms per gram</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+    </detailed>
+    <detailed>
+      <enttyp>
+        <enttypl>Table_2_Seston.csv</enttypl>
+        <enttypd>Comma Separated Value (CSV) file containing data.</enttypd>
+        <enttypds>Producer defined</enttypds>
+      </enttyp>
+      <attr>
+        <attrlabl>Station Name</attrlabl>
+        <attrdef>Names of stations where collections occurred.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>Silver Bow Creek at Opportunity</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Silver Bow Creek at Warm Springs</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Clark Fork near Galen</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Clark Fork at Deer Lodge</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Clark Fork above Little Blackfoot, near Garrison</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Clark Fork at Goldcreek</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Clark Fork near Drummond</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Clark Fork at Turah Bridge</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Blackfoot River</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Clark Fork above Missoula</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>USGS Staion ID</attrlabl>
+        <attrdef>Monitoring location codes.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>12323600</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12323750</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12323800</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12324200</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12324590</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12324680</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12331800</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12334550</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12340000</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12340500</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>River Km</attrlabl>
+        <attrdef>Distance in kilometers downstream from Warm Springs Creek.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>-14</rdommin>
+            <rdommax>200</rdommax>
+            <attrunit>Kilometers</attrunit>
+            <attrmres>1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Latitude</attrlabl>
+        <attrdef>Latitudinal coordinate of station.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <udom>Decimal degrees North.</udom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Longitude</attrlabl>
+        <attrdef>Longitudinal coordinate of station.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <udom>Decimal degrees West.</udom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Sample code</attrlabl>
+        <attrdef>Unique ID given to each sample rep.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <udom>Initials of site location followed by sample rep number and type.</udom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Collection date</attrlabl>
+        <attrdef>Date of field sampling.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <udom>MM/DD/YYYY</udom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Sampler number</attrlabl>
+        <attrdef>Which sampler was used for collection.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>1</rdommin>
+            <rdommax>3</rdommax>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Particulate matter accumulation rate (mg dry wt./min)</attrlabl>
+        <attrdef>How rapidly seston accumulated onto sampling mesh.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.56</rdommin>
+            <rdommax>11.33</rdommax>
+            <attrunit>Miligrams per Minute</attrunit>
+            <attrmres>0.01</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Particulate matter concentration (µg dry wt./liter)</attrlabl>
+        <attrdef>Amount of solids measured in water.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>1.85</rdommin>
+            <rdommax>29.11</rdommax>
+            <attrunit>Micrograms per Liter</attrunit>
+            <attrmres>0.01</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Particulate matter organic content (% by wt.)</attrlabl>
+        <attrdef>Ratio in percent of organic matter collected in each sample.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>23.0</rdommin>
+            <rdommax>63.6</rdommax>
+            <attrunit>Percent</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Particulate matter inorganic content (% by wt.)</attrlabl>
+        <attrdef>Ratio in percent of inorganic matter collected in each sample.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>36.4</rdommin>
+            <rdommax>77.0</rdommax>
+            <attrunit>Percent</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+    </detailed>
+    <detailed>
+      <enttyp>
+        <enttypl>Table_6_Unfiltered_Water.csv</enttypl>
+        <enttypd>Comma Separated Value (CSV) file containing data.</enttypd>
+        <enttypds>Producer defined</enttypds>
+      </enttyp>
+      <attr>
+        <attrlabl>Station Name</attrlabl>
+        <attrdef>Names of stations where collections occurred.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>Silver Bow Creek at Opportunity</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Silver Bow Creek at Warm Springs</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Clark Fork near Galen</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Clark Fork at Deer Lodge</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Clark Fork above Little Blackfoot, near Garrison</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Clark Fork at Goldcreek</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Clark Fork near Drummond</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Clark Fork at Turah Bridge</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Blackfoot River</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Clark Fork above Missoula</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>USGS Staion ID</attrlabl>
+        <attrdef>Monitoring location codes.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>12323600</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12323750</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12323800</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12324200</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12324590</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12324680</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12331800</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12334550</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12340000</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12340500</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>River Km</attrlabl>
+        <attrdef>Distance in kilometers downstream from Warm Springs Creek.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>-14</rdommin>
+            <rdommax>200</rdommax>
+            <attrunit>Kilometers</attrunit>
+            <attrmres>1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Latitude</attrlabl>
+        <attrdef>Latitudinal coordinate of station.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <udom>Decimal degrees North.</udom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Longitude</attrlabl>
+        <attrdef>Longitudinal coordinate of station.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <udom>Decimal degrees West.</udom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Sample code</attrlabl>
+        <attrdef>Unique ID given to each sample rep.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <udom>Initials of site location followed by sample rep number and type.</udom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Collection date</attrlabl>
+        <attrdef>Date of field sampling.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <udom>MM/DD/YYYY</udom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Sample number</attrlabl>
+        <attrdef>Sample repetition number.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>1</rdommin>
+            <rdommax>6</rdommax>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>As µg/L</attrlabl>
+        <attrdef>Arsenic content found.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>1.3</rdommin>
+            <rdommax>22.8</rdommax>
+            <attrunit>Micrograms per Liter</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Cd µg/L</attrlabl>
+        <attrdef>Cadmium content found.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.06</rdommin>
+            <rdommax>0.5</rdommax>
+            <attrunit>Micrograms per Liter</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Cu µg/L</attrlabl>
+        <attrdef>Copper content found.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.3</rdommin>
+            <rdommax>15.1</rdommax>
+            <attrunit>Micrograms per Liter</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Fe µg/L</attrlabl>
+        <attrdef>Iron content found.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>21.2</rdommin>
+            <rdommax>147.0</rdommax>
+            <attrunit>Micrograms per Liter</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Mn µg/L</attrlabl>
+        <attrdef>Manganese content found.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>5.3</rdommin>
+            <rdommax>91.9</rdommax>
+            <attrunit>Micrograms per Liter</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Ni µg/L</attrlabl>
+        <attrdef>Nickel content found.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;0.05</edomv>
+            <edomvd>Less than 0.05 µg/L</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>0</rdommin>
+            <rdommax>1.2</rdommax>
+            <attrunit>Micrograms per Liter</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Pb µg/L</attrlabl>
+        <attrdef>Lead content found.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.49</rdommin>
+            <rdommax>4.53</rdommax>
+            <attrunit>Micrograms per Liter</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Zn µg/L</attrlabl>
+        <attrdef>Zinc content found.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>9.6</rdommin>
+            <rdommax>45.5</rdommax>
+            <attrunit>Micrograms per Liter</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+    </detailed>
+    <detailed>
+      <enttyp>
+        <enttypl>Table_5_Dissolved_Metals.csv</enttypl>
+        <enttypd>Comma Separated Value (CSV) file containing data.</enttypd>
+        <enttypds>Producer defined</enttypds>
+      </enttyp>
+      <attr>
+        <attrlabl>Station Name</attrlabl>
+        <attrdef>Names of stations where collections occurred.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>Silver Bow Creek at Opportunity</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Silver Bow Creek at Warm Springs</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Clark Fork near Galen</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Clark Fork at Deer Lodge</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Clark Fork above Little Blackfoot, near Garrison</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Clark Fork at Goldcreek</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Clark Fork near Drummond</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Clark Fork at Turah Bridge</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Blackfoot River</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Clark Fork above Missoula</edomv>
+            <edomvd>Official name of sampling site.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>USGS Staion ID</attrlabl>
+        <attrdef>Monitoring location codes.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>12323600</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12323750</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12323800</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12324200</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12324590</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12324680</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12331800</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12334550</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12340000</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>12340500</edomv>
+            <edomvd>Monitoring location code number.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>River Km</attrlabl>
+        <attrdef>Distance in kilometers downstream from Warm Springs Creek.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>-14</rdommin>
+            <rdommax>200</rdommax>
+            <attrunit>Kilometers</attrunit>
+            <attrmres>1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Latitude</attrlabl>
+        <attrdef>Latitudinal coordinate of station.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <udom>Decimal degrees North.</udom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Longitude</attrlabl>
+        <attrdef>Longitudinal coordinate of station.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <udom>Decimal degrees West.</udom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Sample code</attrlabl>
+        <attrdef>Unique ID given to each sample rep.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <udom>Initials of site location followed by sample rep number and type.</udom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Collection date</attrlabl>
+        <attrdef>Date of field sampling.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <udom>MM/DD/YYYY</udom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Sample number</attrlabl>
+        <attrdef>Sample repetition number.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>1</rdommin>
+            <rdommax>6</rdommax>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>As µg/L</attrlabl>
+        <attrdef>Arsenic content found.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>1.0</rdommin>
+            <rdommax>21.7</rdommax>
+            <attrunit>Micrograms per Liter</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Cd µg/L</attrlabl>
+        <attrdef>Cadmium content found.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.05</rdommin>
+            <rdommax>0.53</rdommax>
+            <attrunit>Micrograms per Liter</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Cu µg/L</attrlabl>
+        <attrdef>Copper content found.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.4</rdommin>
+            <rdommax>12.5</rdommax>
+            <attrunit>Micrograms per Liter</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Fe µg/L</attrlabl>
+        <attrdef>Iron content found.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>8.3</rdommin>
+            <rdommax>47.8</rdommax>
+            <attrunit>Micrograms per Liter</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Mn µg/L</attrlabl>
+        <attrdef>Manganese content found.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>2.0</rdommin>
+            <rdommax>46.0</rdommax>
+            <attrunit>Micrograms per Liter</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Ni µg/L</attrlabl>
+        <attrdef>Nickel content found.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;0.05</edomv>
+            <edomvd>Less than 0.05 µg/L</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.00</rdommin>
+            <rdommax>1.27</rdommax>
+            <attrunit>Micrograms per Liter</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Pb µg/L</attrlabl>
+        <attrdef>Lead content found.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.49</rdommin>
+            <rdommax>4.2</rdommax>
+            <attrunit>Micrograms per Liter</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Zn µg/L</attrlabl>
+        <attrdef>Zinc content found.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>6.6</rdommin>
+            <rdommax>34.3</rdommax>
+            <attrunit>Micrograms per Liter</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+    </detailed>
+    <detailed>
+      <enttyp>
+        <enttypl>Table_3_SRM.csv</enttypl>
+        <enttypd>Comma Separated Value (CSV) file containing data.</enttypd>
+        <enttypds>Producer defined</enttypds>
+      </enttyp>
+      <attr>
+        <attrlabl>Sample</attrlabl>
+        <attrdef>List of reference material test repetitions.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>SRM-1</edomv>
+            <edomvd>Standard Reference Material 2711a (Montana Soil) Rep 1</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>SRM-2</edomv>
+            <edomvd>Standard Reference Material 2711a (Montana Soil) Rep 2</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>SRM-3</edomv>
+            <edomvd>Standard Reference Material 2711a (Montana Soil) Rep 3</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>SRM-4</edomv>
+            <edomvd>Standard Reference Material 2711a (Montana Soil) Rep 4</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>SRM-5</edomv>
+            <edomvd>Standard Reference Material 2711a (Montana Soil) Rep 5</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Montana Soil SRM</attrlabl>
+        <attrdef>Type of Standard Reference Material tested.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>2711a</edomv>
+            <edomvd>NIST Montana II Soil with Moderately Elevated Trace Element Concentrations.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>As, Measured Concentration (ug/g)</attrlabl>
+        <attrdef>Arsenic content detected.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>93.0</rdommin>
+            <rdommax>98.0</rdommax>
+            <attrunit>Micrograms per gram</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>As, Certified Concentration (ug/g)</attrlabl>
+        <attrdef>Certified Arsenic concentration of SRM.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>107</rdommin>
+            <rdommax>107</rdommax>
+            <attrunit>Micrograms per gram</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>As, Percent Recovery (%)</attrlabl>
+        <attrdef>Percent of element recovered from SRM.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>86.8</rdommin>
+            <rdommax>91.6</rdommax>
+            <attrunit>Percent</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Cd, Measured Concentration (ug/g)</attrlabl>
+        <attrdef>Cadmium content detected.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>48.7</rdommin>
+            <rdommax>51.1</rdommax>
+            <attrunit>Micrograms per gram</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Cd, Certified Concentration (ug/g)</attrlabl>
+        <attrdef>Certified Cadmium concentration of SRM.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>54.1</rdommin>
+            <rdommax>54.1</rdommax>
+            <attrunit>Micrograms per gram</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Cd, Percent Recovery (%)</attrlabl>
+        <attrdef>Percent of element recovered from SRM.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>89.9</rdommin>
+            <rdommax>94.4</rdommax>
+            <attrunit>Percent</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Cu, Measured Concentration (ug/g)</attrlabl>
+        <attrdef>Copper content detected.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>115</rdommin>
+            <rdommax>121</rdommax>
+            <attrunit>Micrograms per gram</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Cu, Certified Concentration (ug/g)</attrlabl>
+        <attrdef>Certified Copper concentration of SRM.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>140</rdommin>
+            <rdommax>140</rdommax>
+            <attrunit>Micrograms per gram</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Cu, Percent Recovery (%)</attrlabl>
+        <attrdef>Percent of element recovered from SRM.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>82.3</rdommin>
+            <rdommax>86.6</rdommax>
+            <attrunit>Percent</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Fe, Measured Concentration (ug/g)</attrlabl>
+        <attrdef>Iron content detected.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>20845</rdommin>
+            <rdommax>24229</rdommax>
+            <attrunit>Micrograms per gram</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Fe, Certified Concentration (ug/g)</attrlabl>
+        <attrdef>Certified Iron concentration of SRM.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>28200</rdommin>
+            <rdommax>28200</rdommax>
+            <attrunit>Micrograms per gram</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Fe, Percent Recovery (%)</attrlabl>
+        <attrdef>Percent of element recovered from SRM.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>73.9</rdommin>
+            <rdommax>85.9</rdommax>
+            <attrunit>Percent</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Mn, Measured Concentration (ug/g)</attrlabl>
+        <attrdef>Manganese content detected.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>488</rdommin>
+            <rdommax>541</rdommax>
+            <attrunit>Micrograms per gram</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Mn, Certified Concentration (ug/g)</attrlabl>
+        <attrdef>Certified Manganese concentration of SRM.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>675</rdommin>
+            <rdommax>675</rdommax>
+            <attrunit>Micrograms per gram</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Mn, Percent Recovery (%)</attrlabl>
+        <attrdef>Percent of element recovered from SRM.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>72.3</rdommin>
+            <rdommax>80.1</rdommax>
+            <attrunit>Percent</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Ni, Measured Concentration (ug/g)</attrlabl>
+        <attrdef>Nickle content detected.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>17.0</rdommin>
+            <rdommax>19.1</rdommax>
+            <attrunit>Micrograms per gram</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Ni, Certified Concentration (ug/g)</attrlabl>
+        <attrdef>Certified Nickle concentration of SRM.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>22</rdommin>
+            <rdommax>22</rdommax>
+            <attrunit>Micrograms per gram</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Ni, Percent Recovery (%)</attrlabl>
+        <attrdef>Percent of element recovered from SRM.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>76.0</rdommin>
+            <rdommax>87.0</rdommax>
+            <attrunit>Percent</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Pb, Measured Concentration (ug/g)</attrlabl>
+        <attrdef>Lead content detected.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>1158</rdommin>
+            <rdommax>1353</rdommax>
+            <attrunit>Micrograms per gram</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Pb, Certified Concentration (ug/g)</attrlabl>
+        <attrdef>Certified Lead concentration of SRM.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>1400</rdommin>
+            <rdommax>1400</rdommax>
+            <attrunit>Micrograms per gram</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Pb, Percent Recovery (%)</attrlabl>
+        <attrdef>Percent of element recovered from SRM.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>82.7</rdommin>
+            <rdommax>96.6</rdommax>
+            <attrunit>Percent</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Zn, Measured Concentration (ug/g)</attrlabl>
+        <attrdef>Zinc content detected.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>348</rdommin>
+            <rdommax>384</rdommax>
+            <attrunit>Micrograms per gram</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Zn, Certified Concentration (ug/g)</attrlabl>
+        <attrdef>Certified Zinc concentration of SRM.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>414</rdommin>
+            <rdommax>414</rdommax>
+            <attrunit>Micrograms per gram</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Zn, Percent Recovery (%)</attrlabl>
+        <attrdef>Percent of element recovered from SRM.</attrdef>
+        <attrdefs>Producer defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>84.1</rdommin>
+            <rdommax>92.7</rdommax>
+            <attrunit>Percent</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+    </detailed>
+    <overview>
+      <eaover>USGS Thesaurus,
+Getty Thesaurus of Geographic Names</eaover>
+      <eadetcit>https://apps.usgs.gov/thesaurus/ 
+https://www.getty.edu/research/tools/vocabularies/tgn/</eadetcit>
+    </overview>
+  </eainfo>
+  <distinfo>
+    <distrib>
+      <cntinfo>
+        <cntperp>
+          <cntper>GS ScienceBase</cntper>
+        </cntperp>
+        <cntaddr>
+          <addrtype>mailing and physical</addrtype>
+          <address>Denver Federal Center, Building 810, Mail Stop 302</address>
+          <city>Denver</city>
+          <state>CO</state>
+          <postal>80225</postal>
+          <country>United States</country>
+        </cntaddr>
+        <cntvoice>1-888-275-8747</cntvoice>
+        <cntemail>sciencebase@usgs.gov</cntemail>
+      </cntinfo>
+    </distrib>
+    <distliab>Neither the U.S. Government, the Department of the Interior, nor the USGS, nor any of their employees, contractors, or subcontractors, make any warranty, express or implied, nor assume any legal liability or responsibility for the accuracy, completeness, or usefulness of any information, apparatus, product, or process disclosed, nor represent that its use would not infringe on privately owned rights.</distliab>
+    <stdorder>
+      <digform>
+        <digtinfo>
+          <formname>Digital Data</formname>
+        </digtinfo>
+        <digtopt>
+          <onlinopt>
+            <computer>
+              <networka>
+                <networkr>https://doi.org/10.5066/P9C9549V</networkr>
+              </networka>
+            </computer>
+          </onlinopt>
+        </digtopt>
+      </digform>
+      <fees>None</fees>
+    </stdorder>
+    <techpreq>No proprietary software is required to access this dataset.</techpreq>
+  </distinfo>
+  <metainfo>
+    <metd>20220526</metd>
+    <metc>
+      <cntinfo>
+        <cntperp>
+          <cntper>Eric J Hepler</cntper>
+          <cntorg>WATER: LASD PLB</cntorg>
+        </cntperp>
+        <cntpos>Biologist</cntpos>
+        <cntaddr>
+          <addrtype>mailing and physical</addrtype>
+          <address>Mail Stop 496, 345 Middlefield Road</address>
+          <city>Menlo Park</city>
+          <state>CA</state>
+          <postal>94025</postal>
+          <country>US</country>
+        </cntaddr>
+        <cntvoice>650-329-4471</cntvoice>
+        <cntemail>ehepler@usgs.gov</cntemail>
+      </cntinfo>
+    </metc>
+    <metstdn>Content Standard for Digital Geospatial Metadata</metstdn>
+    <metstdv>FGDC-STD-001-1998</metstdv>
+  </metainfo>
+</metadata>

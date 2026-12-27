@@ -1,0 +1,32 @@
+﻿id,date,time,zone,Q_day_cfs,Q_inst_cfs,U,F,SSC,site,wy,condition,collection,name,Q_day_m3s,Q_inst_m3s,U_lt_F,NWIS_day_cfs,NWIS_flag,Q,day_minus_WQP_m3s
+nwismt.01.01900009,2018-10-16,17:45:00,MDT,,342.0,14.3,5.7,8.0,12324200,2019,"Stable, normal stage",Equal width increment (ewi),Deer Lodge,,9.684361534464001,False,341,A,9.656044687872,-0.02831684659200029
+nwismt.01.01900038,2018-11-27,11:05:00,MST,,337.0,19.4,3.9,13.0,12324200,2019,"Stable, normal stage",Equal width increment (ewi),Deer Lodge,,9.542777301504,False,339,A,9.599410994688,0.05663369318400058
+nwismt.01.01900056,2019-03-26,14:30:00,MDT,,591.0,436.0,22.4,185.0,12324200,2019,"Stable, high stage",Equal width increment (ewi),Deer Lodge,,16.735256335872002,False,675,A,19.1138714496,2.3786151137279994
+nwismt.01.01900078,2019-04-23,16:15:00,MDT,,711.0,78.5,8.6,82.0,12324200,2019,"Stable, high stage",Equal discharge increment (edi),Deer Lodge,,20.133277926912,False,717,A,20.303179006464,0.16990107955199818
+nwismt.01.01900229,2019-05-17,10:40:00,MDT,,925.0,106.0,10.8,123.0,12324200,2019,Rising stage,Multiple verticals,Deer Lodge,,26.193083097600002,False,988,A,27.977044432896,1.7839613352959987
+nwismt.01.01900144,2019-05-21,15:25:00,MDT,,1010.0,87.4,11.8,93.0,12324200,2019,"Stable, high stage",Equal discharge increment (edi),Deer Lodge,,28.60001505792,False,1010,A,28.60001505792,0.0
+nwismt.01.01900169,2019-06-04,14:10:00,MDT,,1130.0,90.3,12.8,79.0,12324200,2019,"Stable, high stage",Equal discharge increment (edi),Deer Lodge,,31.99803664896,False,1120,A,31.71486818304,-0.28316846591999933
+nwismt.01.01900197,2019-07-16,15:10:00,MDT,,324.0,17.3,7.7,7.0,12324200,2019,"Stable, normal stage",Equal width increment (ewi),Deer Lodge,,9.174658295808,False,328,A,9.287925682176,0.11326738636800116
+nwismt.01.01900265,2019-09-09,13:30:00,MDT,,320.0,97.5,8.5,87.0,12324200,2019,Rising stage,Equal width increment (ewi),Deer Lodge,,9.06139090944,False,287,A,8.126934971904,-0.9344559375360006
+nwismt.01.01900266,2019-09-10,09:35:00,MDT,,275.0,37.7,10.2,23.0,12324200,2019,Falling stage,Equal width increment (ewi),Deer Lodge,,7.7871328128,False,282,A,7.985350738944001,0.19821792614400024
+nwismt.01.02000002,2019-10-08,13:40:00,MDT,,330.0,10.9,4.2,5.0,12324200,2020,"Stable, normal stage",Equal width increment (ewi),Deer Lodge,,9.344559375360001,False,330,A,9.344559375360001,0.0
+nwismt.01.02000235,2020-03-25,15:00:00,MDT,,285.0,16.6,3.5,11.0,12324200,2020,"Stable, normal stage",Equal width increment (ewi),Deer Lodge,,8.07030127872,False,284,A,8.041984432128,-0.02831684659200029
+nwismt.01.02000283,2020-04-14,14:55:00,MDT,,335.0,39.8,4.6,28.0,12324200,2020,Rising stage,Equal width increment (ewi),Deer Lodge,,9.48614360832,False,335,A,9.48614360832,0.0
+nwismt.01.02000343,2020-05-19,14:00:00,MDT,,490.0,108.0,6.9,88.0,12324200,2020,"Stable, high stage",Equal width increment (ewi),Deer Lodge,,13.875254830080001,False,491,A,13.903571676672,0.028316846591998512
+nwismt.01.02000398,2020-05-21,09:30:00,MDT,,1100.0,326.0,16.5,295.0,12324200,2020,"Stable, normal stage",USGS,Deer Lodge,,31.1485312512,False,1040,A,29.449520455680002,-1.6990107955199996
+nwismt.01.02000376,2020-06-02,13:25:00,MDT,,1010.0,108.0,10.8,98.0,12324200,2020,"Stable, high stage",Equal discharge increment (edi),Deer Lodge,,28.60001505792,False,1010,A,28.60001505792,0.0
+nwismt.01.02000415,2020-07-14,13:35:00,MDT,,566.0,24.2,7.3,12.0,12324200,2020,"Stable, high stage",Equal width increment (ewi),Deer Lodge,,16.027335171072,False,559,A,15.829117244928,-0.19821792614400024
+nwismt.01.02000450,2020-08-18,13:45:00,MDT,,172.0,12.2,6.2,3.0,12324200,2020,"Stable, normal stage",Equal width increment (ewi),Deer Lodge,,4.870497613824,False,171,A,4.8421807672320005,-0.0283168465919994
+nwismt.01.02100009,2020-10-14,13:55:00,MDT,,,22.3,4.2,8.0,12324200,2021,"Stable, normal stage",Equal width increment (ewi),Deer Lodge,,,False,388,A,10.986936477696,
+nwismt.01.02100062,2021-03-23,13:15:00,MDT,,,20.3,4.4,14.0,12324200,2021,"Stable, normal stage",Equal width increment (ewi),Deer Lodge,,,False,322,A,9.118024602624,
+nwismt.01.02100094,2021-04-13,14:05:00,MDT,,,24.7,3.8,15.0,12324200,2021,"Stable, normal stage",Equal width increment (ewi),Deer Lodge,,,False,284,A,8.041984432128,
+nwismt.01.02100260,2021-05-18,14:45:00,MDT,,,26.4,5.9,15.0,12324200,2021,"Stable, high stage",Equal width increment (ewi),Deer Lodge,,,False,255,A,7.22079588096,
+nwismt.01.02100284,2021-06-08,13:00:00,MDT,,,54.0,6.1,37.0,12324200,2021,"Stable, high stage",Equal width increment (ewi),Deer Lodge,,,False,396,A,11.213471250432,
+nwismt.01.02100349,2021-07-13,13:15:00,MDT,,,10.9,6.6,20.0,12324200,2021,"Stable, normal stage",Equal width increment (ewi),Deer Lodge,,,False,86.1,A,2.4380804915712,
+nwismt.01.02200062,2021-10-13,15:00:00,MST,218.0,,29.6,3.4,9.0,12324200,2022,"Stable, normal stage",Equal width increment (ewi),Deer Lodge,6.173072557056,,False,220,A,6.2297062502400005,0.05663369318400058
+nwismt.01.02200102,2022-03-23,13:45:00,MDT,,,24.4,6.1,15.0,12324200,2022,"Stable, normal stage",Equal width increment (ewi),Deer Lodge,,,False,215,A,6.08812201728,
+nwismt.01.02200134,2022-04-19,13:45:00,MDT,,,24.1,4.9,18.0,12324200,2022,"Stable, normal stage",Equal width increment (ewi),Deer Lodge,,,False,185,A,5.23861661952,
+nwismt.01.02200198,2022-05-25,13:30:00,MDT,,,11.6,7.0,10.0,12324200,2022,"Stable, normal stage",Equal width increment (ewi),Deer Lodge,,,False,116,A,3.284754204672,
+nwismt.01.02200260,2022-06-08,12:45:00,MDT,,,92.4,6.6,70.0,12324200,2022,"Stable, high stage",Equal width increment (ewi),Deer Lodge,,,False,439,A,12.431095653888,
+nwismt.01.02200313,2022-07-13,14:00:00,MDT,,,12.4,6.9,4.0,12324200,2022,"Stable, normal stage",Equal width increment (ewi),Deer Lodge,,,False,185,A,5.23861661952,
+nwismt.01.02200374,2022-08-17,14:45:00,MDT,49.0,,8.3,7.2,3.0,12324200,2022,"Stable, normal stage",Equal width increment (ewi),Deer Lodge,1.387525483008,,False,47.8,A,1.3535452670976,-0.0339802159103999

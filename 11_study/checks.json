@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "samples_tested": 35,
+  "days": 21,
+  "calibration_n": 37,
+  "tables": {
+    "diagnosis/comparison.csv": "d7dd5c39dfcd2ee289d359e5a421e03c1aac94fe8a2679bfb9df1d1af00badff",
+    "diagnosis/instruments.csv": "2699103ef2e6fea10b9d7890465ccf390e319655a9fef86e87a229727d7294c3",
+    "diagnosis/particles.csv": "e237dd99f2c75a29e0596c86651a02a0e7eee85e47f760e7ab32a1efe23d94dd",
+    "diagnosis/season.csv": "4bec96e14692f8740fc4896d6ef703ea575d4feacb70defc724fab535a7237c9",
+    "inference/balance.csv": "7b7bd66ba403dcbc69568dbc1bcbdd381f620517db8a5af3092e7a5ace184ebc",
+    "inference/coverage.csv": "8ba82372130a1b22be895c75d76b364006998d120c5fe06ee53a74e5d577cc94",
+    "inference/deletions.csv": "98302e5a561ee78e4d2c10a4e19eb634cb63c78bb67272d24eaa26621483abd0",
+    "inference/paired_errors.csv": "6cfeb6741d12057be951424dc847ffe5f763f5a63167dbd16e0cb6228d6093e8",
+    "inference/summary.csv": "d85002dad300adfd0e38c48024b5380a7ad9e3ac8e23f8072b091d63c6b7ed53",
+    "inference/year_draws.csv": "a0ff0ced5233d1a8e7a47a5370f144964b12e263d23e5e07a3a3bcc65271cd3b",
+    "results/four_sites.csv": "0dde6aa9d28d395267feb6bd68c16b21daae447570d69ff2a485d9f3fee8c290",
+    "results/robustness.csv": "10cd2c05264fc3f6bf6f136d801f12b583235ac14f445f1366ab63cfa6921a94",
+    "results/transfer_rows.csv": "3f62f39604b13bd0dd98b6cb16e6e9dd69da9928283831c956234374af3462dc",
+    "results/transfer_summary.csv": "39d7721206f378d32da5cc217f40db4cd6e052711611ca64e87734c70fd43938"
+  },
+  "scripts": {
+    "inference/paired_inference.py": "e0b2e91320419147230da5e7d23eb34f0c026bfcbc891406aef14e28596dbcfc",
+    "diagnosis/diagnose.py": "16bc8390b57be5401211f7f4e444896fb9b849f68b24b2a2ebb0b7f3a039a234",
+    "transfer.py": "f5d345fcdfb32e3ffcfca7d29bfefe5fa940df0a593d8692505bc17b6625f87f",
+    "graphics.py": "c95284ad46a96332ea33b45226459a2b3f9377cb38ab694b9777adadcff86d3d"
+  },
+  "text": "3aaea4e15fb90a4b6b41917509d10af4f79b117ecae7c44c76c03c4cafbc3441"
+}
